@@ -1,0 +1,2796 @@
+[
+  {
+    "id": "alzheimers-disease",
+    "en": "Alzheimer’s disease",
+    "fa": "بیماری آلزایمر",
+    "system": "neuro",
+    "scene": "neuron",
+    "organIds": [
+      "brain"
+    ],
+    "mechanismEn": "Abnormal amyloid deposits outside neurons and tau changes inside them accompany failure of synaptic communication and neuron loss. Memory networks are often affected early; the distribution of damage determines which cognitive functions become impaired.",
+    "mechanismFa": "رسوب غیرطبیعی آمیلوئید بیرون نورون‌ها و تغییرات تاو درون آن‌ها با اختلال ارتباط سیناپسی و از دست رفتن نورون همراه است. شبکه‌های حافظه اغلب زود درگیر می‌شوند؛ محل آسیب تعیین می‌کند کدام کارکردهای شناختی مختل شوند.",
+    "visual": {
+      "mode": "deposits",
+      "targetEn": "Amyloid and tau in memory networks",
+      "targetFa": "آمیلوئید و تاو در شبکه‌های حافظه"
+    },
+    "stages": [
+      {
+        "en": "Abnormal protein accumulation",
+        "fa": "تجمع غیرطبیعی پروتئین"
+      },
+      {
+        "en": "Synaptic communication weakens",
+        "fa": "ارتباط سیناپسی تضعیف می‌شود"
+      },
+      {
+        "en": "Memory networks lose neurons",
+        "fa": "شبکه‌های حافظه نورون از دست می‌دهند"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "brain",
+        "en": "Hippocampal and cortical networks lose connections and neurons.",
+        "fa": "شبکه‌های هیپوکامپ و قشر، ارتباطات و نورون‌ها را از دست می‌دهند."
+      }
+    ],
+    "question": {
+      "en": "Where are tau tangles located?",
+      "fa": "کلافه‌های تاو کجا قرار دارند؟",
+      "answerEn": "Inside neurons.",
+      "answerFa": "درون نورون‌ها."
+    },
+    "sources": [
+      {
+        "title": "NIA — What Happens to the Brain in Alzheimer’s Disease?",
+        "url": "https://www.nia.nih.gov/health/what-happens-brain-alzheimers-disease"
+      }
+    ]
+  },
+  {
+    "id": "parkinsons-disease",
+    "en": "Parkinson’s disease",
+    "fa": "بیماری پارکینسون",
+    "system": "neuro",
+    "scene": "neuron",
+    "organIds": [
+      "brain"
+    ],
+    "mechanismEn": "Loss of dopamine-producing neurons in the substantia nigra alters basal ganglia signaling. Movement becomes harder to initiate and scale. Other neural systems can also be involved, so the disorder is not limited to tremor.",
+    "mechanismFa": "از دست رفتن نورون‌های دوپامین‌ساز در مادهٔ سیاه، پیام‌رسانی عقده‌های قاعده‌ای را تغییر می‌دهد. آغاز حرکت و تنظیم دامنهٔ آن دشوار می‌شود. شبکه‌های عصبی دیگر هم ممکن است درگیر شوند؛ بنابراین بیماری به لرزش محدود نیست.",
+    "visual": {
+      "mode": "loss",
+      "targetEn": "Nigrostriatal dopamine signaling",
+      "targetFa": "پیام‌رسانی دوپامینی مسیر سیاه‌مخطط"
+    },
+    "stages": [
+      {
+        "en": "Nigral neurons are lost",
+        "fa": "نورون‌های مادهٔ سیاه از دست می‌روند"
+      },
+      {
+        "en": "Dopamine input declines",
+        "fa": "ورودی دوپامین کاهش می‌یابد"
+      },
+      {
+        "en": "Motor circuit output changes",
+        "fa": "خروجی مدار حرکتی تغییر می‌کند"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "brain",
+        "en": "Basal ganglia circuits receive less dopaminergic input.",
+        "fa": "مدارهای عقده‌های قاعده‌ای ورودی دوپامینی کمتری می‌گیرند."
+      }
+    ],
+    "question": {
+      "en": "Which transmitter declines in the motor pathway?",
+      "fa": "کدام پیام‌رسان در مسیر حرکتی کاهش می‌یابد؟",
+      "answerEn": "Dopamine.",
+      "answerFa": "دوپامین."
+    },
+    "sources": [
+      {
+        "title": "NINDS — Parkinson’s Disease",
+        "url": "https://www.ninds.nih.gov/current-research/focus-disorders/parkinsons-disease-research/parkinsons-disease-challenges-progress-and-promise"
+      }
+    ]
+  },
+  {
+    "id": "multiple-sclerosis",
+    "en": "Multiple sclerosis",
+    "fa": "مولتیپل اسکلروزیس؛ ام‌اس",
+    "system": "neuro",
+    "scene": "neuron",
+    "organIds": [
+      "brain",
+      "spinal-cord",
+      "eye"
+    ],
+    "mechanismEn": "Immune-mediated inflammation damages central nervous system myelin and sometimes axons. Signals slow or fail across affected pathways. Lesion location explains differing visual, sensory, or motor symptoms; episodes and progression vary substantially between people.",
+    "mechanismFa": "التهاب با واسطهٔ ایمنی به میلین دستگاه عصبی مرکزی و گاهی آکسون‌ها آسیب می‌زند. پیام در مسیر درگیر کند یا متوقف می‌شود. محل ضایعه تفاوت علائم بینایی، حسی و حرکتی را توضیح می‌دهد؛ حملات و پیشرفت میان افراد متفاوت است.",
+    "visual": {
+      "mode": "loss",
+      "targetEn": "Central myelin sheath",
+      "targetFa": "غلاف میلین مرکزی"
+    },
+    "stages": [
+      {
+        "en": "Immune activity targets CNS tissue",
+        "fa": "فعالیت ایمنی بافت عصبی مرکزی را هدف می‌گیرد"
+      },
+      {
+        "en": "Myelin insulation is disrupted",
+        "fa": "عایق میلین مختل می‌شود"
+      },
+      {
+        "en": "Conduction becomes unreliable",
+        "fa": "هدایت عصبی نامطمئن می‌شود"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "brain",
+        "en": "Demyelinating lesions interrupt central pathways.",
+        "fa": "ضایعات دمیلینه مسیرهای مرکزی را مختل می‌کنند."
+      },
+      {
+        "organId": "spinal-cord",
+        "en": "Cord lesions can affect movement and sensation.",
+        "fa": "ضایعات نخاع می‌توانند حرکت و حس را مختل کنند."
+      },
+      {
+        "organId": "eye",
+        "en": "Optic nerve involvement can impair vision.",
+        "fa": "درگیری عصب بینایی می‌تواند دید را مختل کند."
+      }
+    ],
+    "question": {
+      "en": "Does MS primarily target central or peripheral myelin?",
+      "fa": "ام‌اس عمدتاً میلین مرکزی را هدف می‌گیرد یا محیطی؟",
+      "answerEn": "Central nervous system myelin.",
+      "answerFa": "میلین دستگاه عصبی مرکزی."
+    },
+    "sources": [
+      {
+        "title": "NIH — Multiple Sclerosis",
+        "url": "https://health.nih.gov/health-topics-a-z/ms"
+      }
+    ]
+  },
+  {
+    "id": "epilepsy",
+    "en": "Epilepsy",
+    "fa": "صرع",
+    "system": "neuro",
+    "scene": "neuron",
+    "organIds": [
+      "brain"
+    ],
+    "mechanismEn": "Epilepsy involves a persistent tendency toward seizures. During a seizure, abnormal synchronized activity in neural networks disrupts normal signaling. Effects depend on the networks involved and may alter awareness, sensation, behavior, or movement without necessarily causing convulsions.",
+    "mechanismFa": "صرع با استعداد پایدار برای بروز تشنج همراه است. هنگام تشنج، فعالیت هم‌زمان غیرطبیعی شبکه‌های عصبی پیام‌رسانی عادی را مختل می‌کند. اثر آن به شبکهٔ درگیر بستگی دارد و ممکن است آگاهی، حس، رفتار یا حرکت را بدون حرکات تشنجی آشکار تغییر دهد.",
+    "visual": {
+      "mode": "irregular",
+      "targetEn": "Synchronized cortical discharges",
+      "targetFa": "تخلیه‌های هم‌زمان قشری"
+    },
+    "stages": [
+      {
+        "en": "Network excitability is altered",
+        "fa": "تحریک‌پذیری شبکه تغییر می‌کند"
+      },
+      {
+        "en": "Abnormal activity synchronizes",
+        "fa": "فعالیت غیرطبیعی هم‌زمان می‌شود"
+      },
+      {
+        "en": "Network function is interrupted",
+        "fa": "کارکرد شبکه موقتاً مختل می‌شود"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "brain",
+        "en": "Seizure activity disrupts functions of the recruited networks.",
+        "fa": "فعالیت تشنجی کارکرد شبکه‌های درگیر را مختل می‌کند."
+      }
+    ],
+    "question": {
+      "en": "Must every seizure cause shaking?",
+      "fa": "آیا هر تشنج باید با تکان خوردن همراه باشد؟",
+      "answerEn": "No; some chiefly alter awareness or sensation.",
+      "answerFa": "خیر؛ برخی عمدتاً آگاهی یا حس را تغییر می‌دهند."
+    },
+    "sources": [
+      {
+        "title": "NINDS — Epilepsy and Seizures",
+        "url": "https://www.ninds.nih.gov/health-information/disorders/epilepsy-and-seizures?search-term=seizures"
+      }
+    ]
+  },
+  {
+    "id": "amyotrophic-lateral-sclerosis",
+    "en": "Amyotrophic lateral sclerosis",
+    "fa": "اسکلروز جانبی آمیوتروفیک؛ ALS",
+    "system": "neuro",
+    "scene": "neuron",
+    "organIds": [
+      "brain",
+      "spinal-cord",
+      "upper-limb"
+    ],
+    "mechanismEn": "Degeneration of upper and lower motor neurons progressively disconnects voluntary muscles from effective neural control. Denervated muscle fibers weaken and waste. Bulbar or respiratory muscles may become involved; the pattern and rate of progression differ.",
+    "mechanismFa": "تخریب نورون‌های حرکتی فوقانی و تحتانی به‌تدریج کنترل عصبی مؤثر عضلات ارادی را کاهش می‌دهد. تارهای عضلانی عصب‌زدایی‌شده ضعیف و تحلیل می‌روند. عضلات بولبار یا تنفسی نیز ممکن است درگیر شوند؛ الگو و سرعت پیشرفت متفاوت است.",
+    "visual": {
+      "mode": "loss",
+      "targetEn": "Upper and lower motor neurons",
+      "targetFa": "نورون‌های حرکتی فوقانی و تحتانی"
+    },
+    "stages": [
+      {
+        "en": "Motor neurons degenerate",
+        "fa": "نورون‌های حرکتی تخریب می‌شوند"
+      },
+      {
+        "en": "Muscles lose neural input",
+        "fa": "عضلات ورودی عصبی را از دست می‌دهند"
+      },
+      {
+        "en": "Weakness and atrophy develop",
+        "fa": "ضعف و تحلیل عضله ایجاد می‌شود"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "brain",
+        "en": "Motor cortical neurons can degenerate.",
+        "fa": "نورون‌های حرکتی قشر ممکن است تخریب شوند."
+      },
+      {
+        "organId": "spinal-cord",
+        "en": "Lower motor neuron loss reduces muscle innervation.",
+        "fa": "کاهش نورون‌های حرکتی تحتانی عصب‌رسانی عضله را کم می‌کند."
+      },
+      {
+        "organId": "upper-limb",
+        "en": "Denervated arm muscles may weaken and atrophy.",
+        "fa": "عضلات عصب‌زدایی‌شدهٔ بازو ممکن است ضعیف و تحلیل‌رفته شوند."
+      }
+    ],
+    "question": {
+      "en": "Is the initial defect simply within muscle fibers?",
+      "fa": "آیا نقص اصلی صرفاً در تارهای عضلانی است؟",
+      "answerEn": "No; motor neuron degeneration disrupts their neural supply.",
+      "answerFa": "خیر؛ تخریب نورون حرکتی عصب‌رسانی آن‌ها را مختل می‌کند."
+    },
+    "sources": [
+      {
+        "title": "NIH — Amyotrophic Lateral Sclerosis",
+        "url": "https://health.nih.gov/health-topics-a-z/als"
+      }
+    ]
+  },
+  {
+    "id": "migraine",
+    "en": "Migraine",
+    "fa": "میگرن",
+    "system": "neuro",
+    "scene": "neuron",
+    "organIds": [
+      "brain",
+      "head-region"
+    ],
+    "mechanismEn": "Migraine attacks involve altered sensory processing and activation of trigeminal pain pathways around meningeal vessels. Chemical messengers including CGRP participate. Some attacks include aura, but aura and structural brain injury are not necessary for migraine.",
+    "mechanismFa": "حملات میگرن با تغییر پردازش حسی و فعال شدن مسیرهای درد سه‌قلو پیرامون رگ‌های مننژ همراه‌اند. پیام‌رسان‌هایی از جمله CGRP مشارکت دارند. بعضی حملات اورا دارند، اما اورا و آسیب ساختاری مغز برای وجود میگرن ضروری نیستند.",
+    "visual": {
+      "mode": "overactivity",
+      "targetEn": "Trigeminal pain signaling",
+      "targetFa": "پیام‌رسانی درد سه‌قلو"
+    },
+    "stages": [
+      {
+        "en": "Sensory networks become susceptible",
+        "fa": "شبکه‌های حسی مستعد می‌شوند"
+      },
+      {
+        "en": "Trigeminal pathways activate",
+        "fa": "مسیرهای سه‌قلو فعال می‌شوند"
+      },
+      {
+        "en": "Pain signals are amplified",
+        "fa": "پیام‌های درد تقویت می‌شوند"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "brain",
+        "en": "Sensory and pain processing changes during attacks.",
+        "fa": "پردازش حس و درد هنگام حمله تغییر می‌کند."
+      },
+      {
+        "organId": "head-region",
+        "en": "Meningeal trigeminal afferents contribute to head pain.",
+        "fa": "آوران‌های سه‌قلوی مننژ در درد سر نقش دارند."
+      }
+    ],
+    "question": {
+      "en": "Is aura present in every migraine attack?",
+      "fa": "آیا همهٔ حملات میگرن اورا دارند؟",
+      "answerEn": "No.",
+      "answerFa": "خیر."
+    },
+    "sources": [
+      {
+        "title": "NIH — Migraine",
+        "url": "https://health.nih.gov/health-topics-a-z/migraine"
+      }
+    ]
+  },
+  {
+    "id": "huntingtons-disease",
+    "en": "Huntington’s disease",
+    "fa": "بیماری هانتینگتون",
+    "system": "neuro",
+    "scene": "neuron",
+    "organIds": [
+      "brain"
+    ],
+    "mechanismEn": "An expanded CAG repeat in the HTT gene produces an altered huntingtin protein. Vulnerable neurons, especially in striatal circuits, progressively malfunction and die. Movement control, behavior, and cognition can change, with variable timing and severity.",
+    "mechanismFa": "گسترش تکرار CAG در ژن HTT پروتئین هانتینگتین تغییریافته ایجاد می‌کند. نورون‌های آسیب‌پذیر، به‌ویژه در مدارهای جسم مخطط، به‌تدریج دچار اختلال و مرگ می‌شوند. کنترل حرکت، رفتار و شناخت ممکن است با زمان‌بندی و شدت متفاوت تغییر کنند.",
+    "visual": {
+      "mode": "loss",
+      "targetEn": "Striatal neurons",
+      "targetFa": "نورون‌های جسم مخطط"
+    },
+    "stages": [
+      {
+        "en": "HTT repeat is expanded",
+        "fa": "تکرار ژن HTT گسترش یافته است"
+      },
+      {
+        "en": "Altered protein disrupts neurons",
+        "fa": "پروتئین تغییریافته نورون را مختل می‌کند"
+      },
+      {
+        "en": "Striatal circuits lose cells",
+        "fa": "مدارهای جسم مخطط سلول از دست می‌دهند"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "brain",
+        "en": "Striatal neuron loss alters motor and cognitive circuits.",
+        "fa": "کاهش نورون‌های جسم مخطط مدارهای حرکتی و شناختی را تغییر می‌دهد."
+      }
+    ],
+    "question": {
+      "en": "Which gene is associated with the repeat expansion?",
+      "fa": "گسترش تکرار به کدام ژن مربوط است؟",
+      "answerEn": "HTT.",
+      "answerFa": "ژن HTT."
+    },
+    "sources": [
+      {
+        "title": "NCBI Gene — HTT",
+        "url": "https://www.ncbi.nlm.nih.gov/gene/3064"
+      }
+    ]
+  },
+  {
+    "id": "bacterial-meningitis",
+    "en": "Bacterial meningitis",
+    "fa": "مننژیت باکتریایی",
+    "system": "neuro",
+    "scene": "neuron",
+    "organIds": [
+      "brain",
+      "spinal-cord"
+    ],
+    "mechanismEn": "Bacteria trigger inflammation in the protective meninges surrounding the brain and spinal cord. The inflammatory response can disrupt nearby nervous system function. This affects the coverings rather than being defined as inflammation of brain tissue itself.",
+    "mechanismFa": "باکتری‌ها التهاب پرده‌های محافظ اطراف مغز و نخاع را برمی‌انگیزند. پاسخ التهابی می‌تواند کارکرد دستگاه عصبی مجاور را مختل کند. محل تعریف‌کنندهٔ بیماری پرده‌هاست، نه خود بافت مغز.",
+    "visual": {
+      "mode": "inflammation",
+      "targetEn": "Meningeal coverings",
+      "targetFa": "پرده‌های مننژ"
+    },
+    "stages": [
+      {
+        "en": "Bacteria reach meningeal spaces",
+        "fa": "باکتری به فضاهای مننژی می‌رسد"
+      },
+      {
+        "en": "Protective coverings become inflamed",
+        "fa": "پرده‌های محافظ ملتهب می‌شوند"
+      },
+      {
+        "en": "Neurologic function may be disturbed",
+        "fa": "کارکرد عصبی ممکن است مختل شود"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "brain",
+        "en": "Inflammation affects the meninges around the brain.",
+        "fa": "التهاب پرده‌های اطراف مغز را درگیر می‌کند."
+      },
+      {
+        "organId": "spinal-cord",
+        "en": "The continuous spinal meninges may also be inflamed.",
+        "fa": "پرده‌های پیوستهٔ اطراف نخاع نیز ممکن است ملتهب شوند."
+      }
+    ],
+    "question": {
+      "en": "Which layer defines meningitis?",
+      "fa": "درگیری کدام لایه مننژیت را تعریف می‌کند؟",
+      "answerEn": "The meninges.",
+      "answerFa": "پرده‌های مننژ."
+    },
+    "sources": [
+      {
+        "title": "CDC — Bacterial Meningitis",
+        "url": "https://www.cdc.gov/meningitis/about/bacterial-meningitis.html"
+      }
+    ]
+  },
+  {
+    "id": "encephalitis",
+    "en": "Encephalitis",
+    "fa": "انسفالیت",
+    "system": "neuro",
+    "scene": "neuron",
+    "organIds": [
+      "brain"
+    ],
+    "mechanismEn": "Encephalitis is inflammation within brain tissue, caused by infections or immune-mediated processes. Inflamed neural networks can lose their normal function, producing altered awareness, seizures, or focal deficits. The affected regions and lasting consequences vary by cause.",
+    "mechanismFa": "انسفالیت التهاب درون بافت مغز است و از عفونت یا فرایندهای ایمنی ناشی می‌شود. شبکه‌های ملتهب ممکن است کارکرد عادی را از دست بدهند و اختلال آگاهی، تشنج یا نقص موضعی ایجاد کنند. نواحی درگیر و پیامدهای ماندگار به علت بستگی دارند.",
+    "visual": {
+      "mode": "inflammation",
+      "targetEn": "Brain parenchyma",
+      "targetFa": "پارانشیم مغز"
+    },
+    "stages": [
+      {
+        "en": "An infectious or immune trigger acts",
+        "fa": "عامل عفونی یا ایمنی اثر می‌گذارد"
+      },
+      {
+        "en": "Brain tissue becomes inflamed",
+        "fa": "بافت مغز ملتهب می‌شود"
+      },
+      {
+        "en": "Neural network function changes",
+        "fa": "کارکرد شبکهٔ عصبی تغییر می‌کند"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "brain",
+        "en": "Parenchymal inflammation may disturb awareness and neural signaling.",
+        "fa": "التهاب پارانشیم می‌تواند آگاهی و پیام‌رسانی عصبی را مختل کند."
+      }
+    ],
+    "question": {
+      "en": "How does encephalitis differ from meningitis?",
+      "fa": "انسفالیت چه تفاوتی با مننژیت دارد؟",
+      "answerEn": "It involves brain tissue itself.",
+      "answerFa": "خود بافت مغز را درگیر می‌کند."
+    },
+    "sources": [
+      {
+        "title": "NIH — Meningitis and Encephalitis",
+        "url": "https://health.nih.gov/health-topics-a-z/meningitis-and-encephalitis"
+      }
+    ]
+  },
+  {
+    "id": "myasthenia-gravis",
+    "en": "Myasthenia gravis",
+    "fa": "میاستنی گراویس",
+    "system": "neuro",
+    "scene": "neuron",
+    "organIds": [
+      "eye",
+      "upper-limb",
+      "thymus"
+    ],
+    "mechanismEn": "Autoantibodies interfere with neuromuscular junction proteins, often acetylcholine receptors. Nerve impulses then activate muscle fibers less reliably, causing fatigable weakness. Eye movement and eyelid muscles are commonly involved; generalized disease can affect other skeletal muscles.",
+    "mechanismFa": "خودپادتن‌ها عملکرد پروتئین‌های محل اتصال عصب و عضله، اغلب گیرنده‌های استیل‌کولین، را مختل می‌کنند. پیام عصبی با اطمینان کمتری تار عضلانی را فعال می‌کند و ضعف خستگی‌پذیر ایجاد می‌شود. عضلات چشم و پلک شایعاً درگیرند؛ نوع منتشر عضلات اسکلتی دیگر را هم درگیر می‌کند.",
+    "visual": {
+      "mode": "weakness",
+      "targetEn": "Postsynaptic neuromuscular junction",
+      "targetFa": "بخش پس‌سیناپسی اتصال عصب و عضله"
+    },
+    "stages": [
+      {
+        "en": "Autoantibodies target junction proteins",
+        "fa": "خودپادتن پروتئین‌های اتصال را هدف می‌گیرد"
+      },
+      {
+        "en": "Transmission safety margin falls",
+        "fa": "حاشیهٔ اطمینان انتقال کاهش می‌یابد"
+      },
+      {
+        "en": "Repeated activity reveals weakness",
+        "fa": "فعالیت تکراری ضعف را آشکار می‌کند"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "eye",
+        "en": "Extraocular and eyelid muscles may develop fatigable weakness.",
+        "fa": "عضلات خارج‌چشمی و پلک ممکن است ضعف خستگی‌پذیر پیدا کنند."
+      },
+      {
+        "organId": "upper-limb",
+        "en": "Skeletal muscle activation becomes less reliable.",
+        "fa": "فعال‌سازی عضلهٔ اسکلتی نامطمئن‌تر می‌شود."
+      },
+      {
+        "organId": "thymus",
+        "en": "Thymic abnormalities occur in some patients, not all.",
+        "fa": "ناهنجاری تیموس در بعضی بیماران وجود دارد، نه همه."
+      }
+    ],
+    "question": {
+      "en": "Is the key defect central myelin loss?",
+      "fa": "آیا نقص اصلی از دست رفتن میلین مرکزی است؟",
+      "answerEn": "No; it is impaired neuromuscular transmission.",
+      "answerFa": "خیر؛ انتقال عصب به عضله مختل است."
+    },
+    "sources": [
+      {
+        "title": "NINDS — Myasthenia Gravis",
+        "url": "https://www.ninds.nih.gov/sites/default/files/2025-05/myasthenia-gravis.pdf"
+      }
+    ]
+  },
+  {
+    "id": "guillain-barre-syndrome",
+    "en": "Guillain–Barré syndrome",
+    "fa": "سندرم گیلن‌باره",
+    "system": "neuro",
+    "scene": "neuron",
+    "organIds": [
+      "upper-limb",
+      "lower-limb"
+    ],
+    "mechanismEn": "An immune response damages peripheral nerves, often after an infection. Depending on the subtype, myelin or axons are primarily affected. Poor conduction produces weakness and reduced reflexes; sensory and autonomic fibers may also be involved.",
+    "mechanismFa": "یک پاسخ ایمنی، اغلب پس از عفونت، به اعصاب محیطی آسیب می‌زند. بسته به زیرنوع، میلین یا آکسون بیشتر درگیر می‌شود. هدایت ناکارآمد ضعف و کاهش رفلکس ایجاد می‌کند؛ رشته‌های حسی و خودکار نیز ممکن است درگیر شوند.",
+    "visual": {
+      "mode": "loss",
+      "targetEn": "Peripheral myelin or axons",
+      "targetFa": "میلین یا آکسون محیطی"
+    },
+    "stages": [
+      {
+        "en": "Immune response targets peripheral nerves",
+        "fa": "پاسخ ایمنی اعصاب محیطی را هدف می‌گیرد"
+      },
+      {
+        "en": "Myelin or axons are damaged",
+        "fa": "میلین یا آکسون آسیب می‌بیند"
+      },
+      {
+        "en": "Conduction and reflexes weaken",
+        "fa": "هدایت و رفلکس‌ها ضعیف می‌شوند"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "lower-limb",
+        "en": "Peripheral nerve dysfunction can produce leg weakness.",
+        "fa": "اختلال عصب محیطی می‌تواند ضعف پا ایجاد کند."
+      },
+      {
+        "organId": "upper-limb",
+        "en": "Arm nerves may also lose efficient conduction.",
+        "fa": "اعصاب دست نیز ممکن است هدایت مؤثر را از دست بدهند."
+      }
+    ],
+    "question": {
+      "en": "Are all GBS subtypes purely demyelinating?",
+      "fa": "آیا همهٔ زیرنوع‌های گیلن‌باره فقط دمیلینه هستند؟",
+      "answerEn": "No; some primarily damage axons.",
+      "answerFa": "خیر؛ برخی عمدتاً به آکسون آسیب می‌زنند."
+    },
+    "sources": [
+      {
+        "title": "NINDS — Guillain–Barré Syndrome",
+        "url": "https://www.ninds.nih.gov/health-information/disorders/guillain-barre-syndrome"
+      }
+    ]
+  },
+  {
+    "id": "peripheral-neuropathy",
+    "en": "Peripheral neuropathy",
+    "fa": "نوروپاتی محیطی",
+    "system": "neuro",
+    "scene": "neuron",
+    "organIds": [
+      "lower-limb",
+      "upper-limb"
+    ],
+    "mechanismEn": "Peripheral nerve injury disrupts communication outside the brain and spinal cord. Damage may involve sensory, motor, or autonomic fibers and has many causes. Distal sensory loss, neuropathic pain, or weakness depends on which fibers are affected.",
+    "mechanismFa": "آسیب عصب محیطی ارتباطات بیرون مغز و نخاع را مختل می‌کند. رشته‌های حسی، حرکتی یا خودکار ممکن است با علل گوناگون درگیر شوند. کاهش حس انتهای اندام، درد نوروپاتیک یا ضعف به نوع رشتهٔ آسیب‌دیده بستگی دارد.",
+    "visual": {
+      "mode": "loss",
+      "targetEn": "Peripheral nerve fibers",
+      "targetFa": "رشته‌های عصب محیطی"
+    },
+    "stages": [
+      {
+        "en": "A peripheral nerve is injured",
+        "fa": "عصب محیطی آسیب می‌بیند"
+      },
+      {
+        "en": "Fiber signaling is disrupted",
+        "fa": "پیام‌رسانی رشته مختل می‌شود"
+      },
+      {
+        "en": "Sensation or strength changes",
+        "fa": "حس یا قدرت تغییر می‌کند"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "lower-limb",
+        "en": "Distal nerve injury can reduce foot sensation.",
+        "fa": "آسیب اعصاب انتهایی می‌تواند حس پا را کاهش دهد."
+      },
+      {
+        "organId": "upper-limb",
+        "en": "Hand sensation or strength may be affected.",
+        "fa": "حس یا قدرت دست ممکن است مختل شود."
+      }
+    ],
+    "question": {
+      "en": "Does peripheral neuropathy always affect motor fibers?",
+      "fa": "آیا نوروپاتی محیطی همیشه رشتهٔ حرکتی را درگیر می‌کند؟",
+      "answerEn": "No; sensory or autonomic fibers may predominate.",
+      "answerFa": "خیر؛ ممکن است رشته‌های حسی یا خودکار غالب باشند."
+    },
+    "sources": [
+      {
+        "title": "NINDS — Peripheral Neuropathy",
+        "url": "https://www.ninds.nih.gov/health-information/disorders/peripheral-neuropathy"
+      }
+    ]
+  },
+  {
+    "id": "cataract",
+    "en": "Cataract",
+    "fa": "آب‌مروارید",
+    "system": "eye",
+    "scene": "eye",
+    "organIds": [
+      "eye"
+    ],
+    "mechanismEn": "A cataract is clouding of the crystalline lens. Changes in lens proteins scatter light instead of transmitting it cleanly toward the retina. The resulting blur and glare arise in an optical structure, not from an opaque retina.",
+    "mechanismFa": "آب‌مروارید کدر شدن عدسی چشم است. تغییرات پروتئین‌های عدسی نور را به‌جای عبور شفاف به سوی شبکیه پراکنده می‌کند. تاری دید و خیرگی حاصل از یک ساختار اپتیکی است، نه کدر شدن شبکیه.",
+    "visual": {
+      "mode": "deposits",
+      "targetEn": "Crystalline lens opacity",
+      "targetFa": "کدورت عدسی"
+    },
+    "stages": [
+      {
+        "en": "Lens proteins change",
+        "fa": "پروتئین‌های عدسی تغییر می‌کنند"
+      },
+      {
+        "en": "Lens transparency falls",
+        "fa": "شفافیت عدسی کاهش می‌یابد"
+      },
+      {
+        "en": "Light is scattered",
+        "fa": "نور پراکنده می‌شود"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "eye",
+        "en": "Lens opacity reduces image clarity and increases glare.",
+        "fa": "کدورت عدسی وضوح تصویر را کم و خیرگی را بیشتر می‌کند."
+      }
+    ],
+    "question": {
+      "en": "Which structure becomes cloudy?",
+      "fa": "کدام ساختار کدر می‌شود؟",
+      "answerEn": "The crystalline lens.",
+      "answerFa": "عدسی چشم."
+    },
+    "sources": [
+      {
+        "title": "NEI — Cataract",
+        "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/cataracts"
+      }
+    ]
+  },
+  {
+    "id": "glaucoma",
+    "en": "Glaucoma",
+    "fa": "گلوکوم؛ آب‌سیاه",
+    "system": "eye",
+    "scene": "eye",
+    "organIds": [
+      "eye"
+    ],
+    "mechanismEn": "Glaucoma damages the optic nerve and its retinal ganglion cell connections. Elevated intraocular pressure is an important risk factor, but damage can occur at apparently normal pressure. Peripheral visual field loss often develops before obvious central impairment.",
+    "mechanismFa": "گلوکوم به عصب بینایی و ارتباطات سلول‌های گانگلیونی شبکیه آسیب می‌زند. فشار بالای داخل چشم عامل خطر مهمی است، اما آسیب با فشار ظاهراً طبیعی نیز رخ می‌دهد. کاهش میدان دید محیطی اغلب پیش از اختلال واضح دید مرکزی ایجاد می‌شود.",
+    "visual": {
+      "mode": "loss",
+      "targetEn": "Optic nerve axons",
+      "targetFa": "آکسون‌های عصب بینایی"
+    },
+    "stages": [
+      {
+        "en": "Optic nerve becomes vulnerable",
+        "fa": "عصب بینایی آسیب‌پذیر می‌شود"
+      },
+      {
+        "en": "Nerve fibers are damaged",
+        "fa": "رشته‌های عصبی آسیب می‌بینند"
+      },
+      {
+        "en": "Visual field sensitivity falls",
+        "fa": "حساسیت میدان دید کاهش می‌یابد"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "eye",
+        "en": "Progressive optic nerve damage can reduce the visual field.",
+        "fa": "آسیب پیشروندهٔ عصب بینایی می‌تواند میدان دید را کاهش دهد."
+      }
+    ],
+    "question": {
+      "en": "Is high eye pressure required in every case?",
+      "fa": "آیا فشار بالای چشم در همهٔ موارد ضروری است؟",
+      "answerEn": "No; glaucoma can occur with normal-range pressure.",
+      "answerFa": "خیر؛ گلوکوم با فشار در محدودهٔ طبیعی هم رخ می‌دهد."
+    },
+    "sources": [
+      {
+        "title": "NEI — Glaucoma",
+        "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/glaucoma"
+      }
+    ]
+  },
+  {
+    "id": "diabetic-retinopathy",
+    "en": "Diabetic retinopathy",
+    "fa": "رتینوپاتی دیابتی",
+    "system": "eye",
+    "scene": "eye",
+    "organIds": [
+      "eye"
+    ],
+    "mechanismEn": "Long-standing high blood glucose damages small retinal vessels. Leakage can cause retinal swelling, while vessel closure reduces oxygen delivery. Some eyes develop fragile new vessels that may bleed; these complications do not occur uniformly in every person.",
+    "mechanismFa": "قند خون بالا در طولانی‌مدت به عروق کوچک شبکیه آسیب می‌زند. نشت می‌تواند ورم شبکیه ایجاد کند و بسته شدن عروق اکسیژن‌رسانی را کاهش دهد. در بعضی چشم‌ها رگ‌های جدید شکننده با احتمال خونریزی ایجاد می‌شوند؛ این پیامدها در همه یکسان نیستند.",
+    "visual": {
+      "mode": "leak",
+      "targetEn": "Retinal microvessels",
+      "targetFa": "ریزعروق شبکیه"
+    },
+    "stages": [
+      {
+        "en": "Retinal capillaries are damaged",
+        "fa": "مویرگ‌های شبکیه آسیب می‌بینند"
+      },
+      {
+        "en": "Leakage or closure develops",
+        "fa": "نشت یا انسداد ایجاد می‌شود"
+      },
+      {
+        "en": "Swelling or new vessels may follow",
+        "fa": "ممکن است ورم یا رگ‌زایی رخ دهد"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "eye",
+        "en": "Leakage can thicken the macula; ischemia can promote neovascularization.",
+        "fa": "نشت می‌تواند ماکولا را ضخیم کند؛ ایسکمی می‌تواند رگ‌زایی را تحریک کند."
+      }
+    ],
+    "question": {
+      "en": "Are new retinal vessels necessarily beneficial?",
+      "fa": "آیا رگ‌های جدید شبکیه الزاماً مفیدند؟",
+      "answerEn": "No; they can be fragile and bleed.",
+      "answerFa": "خیر؛ ممکن است شکننده باشند و خونریزی کنند."
+    },
+    "sources": [
+      {
+        "title": "NEI — Diabetic retinopathy",
+        "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/diabetic-retinopathy"
+      }
+    ]
+  },
+  {
+    "id": "age-related-macular-degeneration",
+    "en": "Age-related macular degeneration",
+    "fa": "دژنراسیون ماکولای وابسته به سن",
+    "system": "eye",
+    "scene": "eye",
+    "organIds": [
+      "eye"
+    ],
+    "mechanismEn": "Age-related macular degeneration damages the macula used for detailed central vision. Dry forms involve tissue thinning and degeneration; wet forms involve abnormal vessels that leak. Central vision can deteriorate while peripheral vision remains relatively preserved.",
+    "mechanismFa": "دژنراسیون ماکولای وابسته به سن به ماکولای مسئول دید دقیق مرکزی آسیب می‌زند. نوع خشک با نازک شدن و تخریب بافت همراه است؛ نوع تر با رگ‌های غیرطبیعی نشت‌کننده. دید مرکزی ممکن است افت کند در حالی که دید محیطی نسبتاً حفظ شود.",
+    "visual": {
+      "mode": "loss",
+      "targetEn": "Macular tissue",
+      "targetFa": "بافت ماکولا"
+    },
+    "stages": [
+      {
+        "en": "Macular tissue becomes abnormal",
+        "fa": "بافت ماکولا غیرطبیعی می‌شود"
+      },
+      {
+        "en": "Atrophy or vascular leakage occurs",
+        "fa": "آتروفی یا نشت عروقی رخ می‌دهد"
+      },
+      {
+        "en": "Central detail vision declines",
+        "fa": "دید دقیق مرکزی افت می‌کند"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "eye",
+        "en": "Macular dysfunction affects reading and recognizing fine detail.",
+        "fa": "اختلال ماکولا خواندن و تشخیص جزئیات ظریف را دشوار می‌کند."
+      }
+    ],
+    "question": {
+      "en": "Which part of vision is chiefly affected?",
+      "fa": "کدام بخش بینایی عمدتاً آسیب می‌بیند؟",
+      "answerEn": "Detailed central vision.",
+      "answerFa": "دید دقیق مرکزی."
+    },
+    "sources": [
+      {
+        "title": "NEI — Age-related macular degeneration",
+        "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/age-related-macular-degeneration"
+      }
+    ]
+  },
+  {
+    "id": "retinal-detachment",
+    "en": "Retinal detachment",
+    "fa": "جداشدگی شبکیه",
+    "system": "eye",
+    "scene": "eye",
+    "organIds": [
+      "eye"
+    ],
+    "mechanismEn": "In retinal detachment, the sensory retina separates from its normal position against supporting tissues. Tears, traction, or fluid accumulation can cause separation. Detached photoreceptors lose normal support, so the affected visual field can deteriorate.",
+    "mechanismFa": "در جداشدگی شبکیه، شبکیهٔ حسی از جایگاه طبیعی در کنار بافت‌های پشتیبان جدا می‌شود. پارگی، کشش یا تجمع مایع می‌تواند این جدایی را ایجاد کند. گیرنده‌های نوری جداشده پشتیبانی طبیعی را از دست می‌دهند و میدان دید مربوط ممکن است افت کند.",
+    "visual": {
+      "mode": "loss",
+      "targetEn": "Retinal attachment",
+      "targetFa": "اتصال شبکیه"
+    },
+    "stages": [
+      {
+        "en": "A tear, traction, or fluid develops",
+        "fa": "پارگی، کشش یا تجمع مایع ایجاد می‌شود"
+      },
+      {
+        "en": "Sensory retina separates",
+        "fa": "شبکیهٔ حسی جدا می‌شود"
+      },
+      {
+        "en": "Photoreceptor function is threatened",
+        "fa": "کارکرد گیرندهٔ نوری به خطر می‌افتد"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "eye",
+        "en": "Separation disrupts support of the affected retinal area.",
+        "fa": "جدایی، پشتیبانی ناحیهٔ درگیر شبکیه را مختل می‌کند."
+      }
+    ],
+    "question": {
+      "en": "Does every detachment require a retinal tear?",
+      "fa": "آیا هر جداشدگی به پارگی شبکیه نیاز دارد؟",
+      "answerEn": "No; tractional and exudative forms also occur.",
+      "answerFa": "خیر؛ انواع کششی و اگزوداتیو نیز وجود دارند."
+    },
+    "sources": [
+      {
+        "title": "NEI — Retinal detachment",
+        "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/retinal-detachment"
+      }
+    ]
+  },
+  {
+    "id": "retinitis-pigmentosa",
+    "en": "Retinitis pigmentosa",
+    "fa": "رتینیت پیگمانتوزا",
+    "system": "eye",
+    "scene": "eye",
+    "organIds": [
+      "eye"
+    ],
+    "mechanismEn": "Retinitis pigmentosa comprises inherited retinal disorders that progressively damage photoreceptors. Rod dysfunction commonly causes night vision problems first; peripheral field loss often follows. Cone involvement can later reduce central or color vision, with considerable variation between genetic forms.",
+    "mechanismFa": "رتینیت پیگمانتوزا گروهی از بیماری‌های ارثی شبکیه است که به‌تدریج گیرنده‌های نوری را آسیب می‌زنند. اختلال سلول‌های میله‌ای معمولاً ابتدا دید شب را مختل می‌کند؛ اغلب میدان محیطی کاهش می‌یابد. درگیری مخروط‌ها می‌تواند بعداً دید مرکزی یا رنگی را کاهش دهد و انواع ژنتیکی متفاوت‌اند.",
+    "visual": {
+      "mode": "loss",
+      "targetEn": "Rod and cone photoreceptors",
+      "targetFa": "گیرنده‌های نوری میله‌ای و مخروطی"
+    },
+    "stages": [
+      {
+        "en": "A genetic defect affects retinal cells",
+        "fa": "نقص ژنتیکی بر سلول شبکیه اثر می‌گذارد"
+      },
+      {
+        "en": "Photoreceptor function declines",
+        "fa": "کارکرد گیرنده‌های نوری افت می‌کند"
+      },
+      {
+        "en": "Night or field vision is lost",
+        "fa": "دید شب یا میدان بینایی کاهش می‌یابد"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "eye",
+        "en": "Progressive photoreceptor loss affects night and peripheral vision.",
+        "fa": "کاهش پیشروندهٔ گیرنده‌های نوری دید شب و محیطی را مختل می‌کند."
+      }
+    ],
+    "question": {
+      "en": "Which photoreceptors support dim-light vision?",
+      "fa": "کدام گیرنده‌ها دید در نور کم را پشتیبانی می‌کنند؟",
+      "answerEn": "Rods.",
+      "answerFa": "سلول‌های میله‌ای."
+    },
+    "sources": [
+      {
+        "title": "MedlinePlus Genetics — Retinitis pigmentosa",
+        "url": "https://medlineplus.gov/genetics/condition/retinitis-pigmentosa/"
+      }
+    ]
+  },
+  {
+    "id": "keratoconus",
+    "en": "Keratoconus",
+    "fa": "قوز قرنیه",
+    "system": "eye",
+    "scene": "eye",
+    "organIds": [
+      "eye"
+    ],
+    "mechanismEn": "Keratoconus involves progressive thinning and protrusion of the cornea. The changing curvature creates irregular refraction, so light no longer forms a sharply focused retinal image. The two eyes can be affected to different degrees.",
+    "mechanismFa": "قوز قرنیه با نازک شدن و برجسته شدن پیشروندهٔ قرنیه همراه است. تغییر انحنا شکست نامنظم نور ایجاد می‌کند؛ بنابراین تصویر روی شبکیه به‌خوبی متمرکز نمی‌شود. شدت درگیری دو چشم ممکن است متفاوت باشد.",
+    "visual": {
+      "mode": "weakness",
+      "targetEn": "Corneal curvature and thickness",
+      "targetFa": "انحنا و ضخامت قرنیه"
+    },
+    "stages": [
+      {
+        "en": "Corneal tissue thins",
+        "fa": "بافت قرنیه نازک می‌شود"
+      },
+      {
+        "en": "The cornea protrudes irregularly",
+        "fa": "قرنیه نامنظم برجسته می‌شود"
+      },
+      {
+        "en": "Refraction becomes distorted",
+        "fa": "شکست نور دچار اعوجاج می‌شود"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "eye",
+        "en": "Irregular corneal curvature causes distorted focus.",
+        "fa": "انحنای نامنظم قرنیه تمرکز تصویر را دچار اعوجاج می‌کند."
+      }
+    ],
+    "question": {
+      "en": "Is the primary deformation in the lens?",
+      "fa": "آیا تغییر شکل اصلی در عدسی است؟",
+      "answerEn": "No; it is in the cornea.",
+      "answerFa": "خیر؛ در قرنیه است."
+    },
+    "sources": [
+      {
+        "title": "NEI — Keratoconus",
+        "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/corneal-conditions/corneal-dystrophies"
+      }
+    ]
+  },
+  {
+    "id": "uveitis",
+    "en": "Uveitis",
+    "fa": "یووئیت",
+    "system": "eye",
+    "scene": "eye",
+    "organIds": [
+      "eye"
+    ],
+    "mechanismEn": "Uveitis refers to intraocular inflammation that may involve different portions of the uveal tract and adjacent tissues. Immune disease, infection, or an unidentified trigger can be responsible. The affected location determines whether anterior or posterior structures dominate.",
+    "mechanismFa": "یووئیت به التهاب داخل چشم گفته می‌شود که بخش‌های متفاوت دستگاه یووه و بافت‌های مجاور را درگیر می‌کند. بیماری ایمنی، عفونت یا عامل ناشناخته می‌تواند مسئول باشد. محل درگیری تعیین می‌کند ساختارهای قدامی یا خلفی بیشتر آسیب ببینند.",
+    "visual": {
+      "mode": "inflammation",
+      "targetEn": "Uveal and adjacent ocular tissues",
+      "targetFa": "یووه و بافت‌های چشمی مجاور"
+    },
+    "stages": [
+      {
+        "en": "An inflammatory trigger acts",
+        "fa": "محرک التهابی اثر می‌گذارد"
+      },
+      {
+        "en": "Intraocular inflammation develops",
+        "fa": "التهاب داخل چشمی ایجاد می‌شود"
+      },
+      {
+        "en": "Affected tissues disrupt vision",
+        "fa": "بافت‌های درگیر بینایی را مختل می‌کنند"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "eye",
+        "en": "Inflammation may affect iris, ciliary body, choroid, or adjacent retina.",
+        "fa": "التهاب ممکن است عنبیه، جسم مژگانی، مشیمیه یا شبکیهٔ مجاور را درگیر کند."
+      }
+    ],
+    "question": {
+      "en": "Is uveitis restricted to the iris?",
+      "fa": "آیا یووئیت فقط به عنبیه محدود است؟",
+      "answerEn": "No; location varies across uveitis types.",
+      "answerFa": "خیر؛ محل درگیری در انواع مختلف متفاوت است."
+    },
+    "sources": [
+      {
+        "title": "NEI — Uveitis",
+        "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/uveitis"
+      }
+    ]
+  },
+  {
+    "id": "dry-eye-disease",
+    "en": "Dry eye disease",
+    "fa": "بیماری خشکی چشم",
+    "system": "eye",
+    "scene": "eye",
+    "organIds": [
+      "eye"
+    ],
+    "mechanismEn": "The tear film fails to keep the ocular surface adequately lubricated when tear production is insufficient, evaporation is excessive, or tear quality is abnormal. Surface irritation and unstable optics can cause discomfort and fluctuating vision.",
+    "mechanismFa": "وقتی تولید اشک کافی نیست، تبخیر بیش از حد است یا کیفیت اشک غیرطبیعی است، لایهٔ اشکی سطح چشم را به‌اندازهٔ کافی مرطوب نگه نمی‌دارد. تحریک سطح و ناپایداری اپتیکی می‌توانند ناراحتی و دید متغیر ایجاد کنند.",
+    "visual": {
+      "mode": "loss",
+      "targetEn": "Protective tear film",
+      "targetFa": "لایهٔ اشکی محافظ"
+    },
+    "stages": [
+      {
+        "en": "Tear supply or quality is inadequate",
+        "fa": "مقدار یا کیفیت اشک ناکافی است"
+      },
+      {
+        "en": "The tear film becomes unstable",
+        "fa": "لایهٔ اشکی ناپایدار می‌شود"
+      },
+      {
+        "en": "The surface becomes irritated",
+        "fa": "سطح چشم تحریک می‌شود"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "eye",
+        "en": "Tear film instability exposes the corneal surface to drying.",
+        "fa": "ناپایداری اشک سطح قرنیه را در معرض خشکی می‌گذارد."
+      }
+    ],
+    "question": {
+      "en": "Can rapid evaporation cause dry eye?",
+      "fa": "آیا تبخیر سریع می‌تواند خشکی چشم ایجاد کند؟",
+      "answerEn": "Yes, even when some tears are produced.",
+      "answerFa": "بله، حتی وقتی مقداری اشک تولید می‌شود."
+    },
+    "sources": [
+      {
+        "title": "NEI — Dry eye disease",
+        "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/dry-eye"
+      }
+    ]
+  },
+  {
+    "id": "amblyopia",
+    "en": "Amblyopia",
+    "fa": "آمبلیوپی؛ تنبلی چشم",
+    "system": "eye",
+    "scene": "eye",
+    "organIds": [
+      "eye",
+      "brain"
+    ],
+    "mechanismEn": "During childhood, unequal or degraded visual input can prevent normal development of vision in one eye. The brain relies more on the stronger input. Reduced vision therefore reflects altered visual development rather than simply weak eye muscles.",
+    "mechanismFa": "در کودکی، ورودی بینایی نابرابر یا بی‌کیفیت می‌تواند رشد طبیعی دید یک چشم را مختل کند. مغز بیشتر به ورودی قوی‌تر متکی می‌شود. بنابراین کاهش دید حاصل تغییر تکامل بینایی است و صرفاً ضعف عضلات چشم نیست.",
+    "visual": {
+      "mode": "weakness",
+      "targetEn": "Developing visual connections",
+      "targetFa": "ارتباطات بینایی در حال تکامل"
+    },
+    "stages": [
+      {
+        "en": "Visual inputs are unequal or blurred",
+        "fa": "ورودی‌های دید نابرابر یا تارند"
+      },
+      {
+        "en": "The brain favors the clearer input",
+        "fa": "مغز ورودی واضح‌تر را ترجیح می‌دهد"
+      },
+      {
+        "en": "Weaker-eye vision develops poorly",
+        "fa": "دید چشم ضعیف‌تر خوب تکامل نمی‌یابد"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "eye",
+        "en": "The affected eye provides less useful visual input.",
+        "fa": "چشم درگیر ورودی بینایی کم‌کیفیت‌تری فراهم می‌کند."
+      },
+      {
+        "organId": "brain",
+        "en": "Developing visual pathways give unequal weight to the two eyes.",
+        "fa": "مسیرهای بینایی در حال رشد به دو چشم وزن نابرابر می‌دهند."
+      }
+    ],
+    "question": {
+      "en": "Is amblyopia primarily a childhood visual-development disorder?",
+      "fa": "آیا آمبلیوپی عمدتاً اختلال تکامل بینایی در کودکی است؟",
+      "answerEn": "Yes.",
+      "answerFa": "بله."
+    },
+    "sources": [
+      {
+        "title": "NEI — Amblyopia",
+        "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/amblyopia-lazy-eye"
+      }
+    ]
+  },
+  {
+    "id": "type-1-diabetes",
+    "en": "Type 1 diabetes",
+    "fa": "دیابت نوع یک",
+    "system": "endocrine",
+    "scene": "metabolic",
+    "organIds": [
+      "pancreas",
+      "liver"
+    ],
+    "mechanismEn": "Immune destruction of pancreatic beta cells produces severe insulin deficiency. Glucose regulation fails because insulin-dependent tissues cannot use glucose normally and hepatic fuel output is insufficiently restrained. Fat breakdown may increase ketone production when insulin is markedly lacking.",
+    "mechanismFa": "تخریب ایمنی سلول‌های بتای پانکراس کمبود شدید انسولین ایجاد می‌کند. تنظیم قند مختل می‌شود، زیرا بافت‌های وابسته به انسولین گلوکز را به‌طور طبیعی مصرف نمی‌کنند و تولید سوخت کبد به‌اندازهٔ کافی مهار نمی‌شود. کمبود شدید انسولین می‌تواند کتونسازی ناشی از تجزیهٔ چربی را افزایش دهد.",
+    "visual": {
+      "mode": "loss",
+      "targetEn": "Pancreatic beta cells and insulin",
+      "targetFa": "سلول‌های بتا و انسولین"
+    },
+    "stages": [
+      {
+        "en": "Beta cells are attacked",
+        "fa": "سلول‌های بتا هدف حمله قرار می‌گیرند"
+      },
+      {
+        "en": "Insulin secretion declines",
+        "fa": "ترشح انسولین کاهش می‌یابد"
+      },
+      {
+        "en": "Blood glucose rises",
+        "fa": "گلوکز خون افزایش می‌یابد"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "pancreas",
+        "en": "Beta-cell loss reduces endogenous insulin.",
+        "fa": "کاهش سلول بتا انسولین درون‌زاد را کم می‌کند."
+      },
+      {
+        "organId": "liver",
+        "en": "Insulin deficiency permits excessive glucose and ketone production.",
+        "fa": "کمبود انسولین اجازهٔ تولید بیش از حد گلوکز و کتون می‌دهد."
+      }
+    ],
+    "question": {
+      "en": "Which pancreatic cells are primarily lost?",
+      "fa": "کدام سلول‌های پانکراس عمدتاً از دست می‌روند؟",
+      "answerEn": "Insulin-producing beta cells.",
+      "answerFa": "سلول‌های بتای تولیدکنندهٔ انسولین."
+    },
+    "sources": [
+      {
+        "title": "NIDDK — Type 1 diabetes",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-1-diabetes"
+      }
+    ]
+  },
+  {
+    "id": "type-2-diabetes",
+    "en": "Type 2 diabetes",
+    "fa": "دیابت نوع دو",
+    "system": "endocrine",
+    "scene": "metabolic",
+    "organIds": [
+      "pancreas",
+      "liver",
+      "lower-limb"
+    ],
+    "mechanismEn": "Insulin resistance reduces the response of muscle, fat, and liver to insulin. Pancreatic beta cells initially compensate but may not sustain adequate secretion. Glucose then remains elevated, and long-term exposure can injure vessels and nerves.",
+    "mechanismFa": "مقاومت به انسولین پاسخ عضله، چربی و کبد را به انسولین کاهش می‌دهد. سلول‌های بتای پانکراس ابتدا جبران می‌کنند، اما ممکن است نتوانند ترشح کافی را حفظ کنند. سپس گلوکز بالا می‌ماند و مواجههٔ طولانی می‌تواند به رگ‌ها و اعصاب آسیب بزند.",
+    "visual": {
+      "mode": "weakness",
+      "targetEn": "Tissue response to insulin",
+      "targetFa": "پاسخ بافت به انسولین"
+    },
+    "stages": [
+      {
+        "en": "Tissues resist insulin",
+        "fa": "بافت‌ها به انسولین مقاوم می‌شوند"
+      },
+      {
+        "en": "Beta-cell compensation becomes insufficient",
+        "fa": "جبران سلول بتا ناکافی می‌شود"
+      },
+      {
+        "en": "Persistent hyperglycemia develops",
+        "fa": "افزایش پایدار قند خون ایجاد می‌شود"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "pancreas",
+        "en": "Insulin secretion becomes inadequate for the level of resistance.",
+        "fa": "ترشح انسولین برای میزان مقاومت ناکافی می‌شود."
+      },
+      {
+        "organId": "liver",
+        "en": "Insulin less effectively suppresses hepatic glucose output.",
+        "fa": "انسولین تولید گلوکز کبدی را کمتر مهار می‌کند."
+      },
+      {
+        "organId": "lower-limb",
+        "en": "Long-term hyperglycemia can contribute to distal nerve injury.",
+        "fa": "افزایش طولانی قند می‌تواند به آسیب اعصاب انتهایی کمک کند."
+      }
+    ],
+    "question": {
+      "en": "Can insulin be present despite high glucose?",
+      "fa": "آیا با وجود قند بالا ممکن است انسولین وجود داشته باشد؟",
+      "answerEn": "Yes; tissues can respond poorly to it.",
+      "answerFa": "بله؛ بافت‌ها ممکن است پاسخ ضعیفی به آن بدهند."
+    },
+    "sources": [
+      {
+        "title": "NIDDK — Type 2 diabetes",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/type-2-diabetes"
+      }
+    ]
+  },
+  {
+    "id": "graves-disease",
+    "en": "Graves’ disease",
+    "fa": "بیماری گریوز",
+    "system": "endocrine",
+    "scene": "metabolic",
+    "organIds": [
+      "thyroid",
+      "heart",
+      "eye"
+    ],
+    "mechanismEn": "Stimulating autoantibodies activate thyroid hormone production beyond normal control. Excess thyroid hormone increases metabolic activity and can accelerate the heart. A separate autoimmune process can inflame orbital tissues in some patients; eye involvement is not universal.",
+    "mechanismFa": "خودپادتن‌های تحریک‌کننده تولید هورمون تیروئید را فراتر از کنترل طبیعی فعال می‌کنند. هورمون اضافی فعالیت متابولیک را زیاد و ضربان قلب را تند می‌کند. فرایند خودایمنی دیگری می‌تواند بافت‌های حدقه را در برخی بیماران ملتهب کند؛ درگیری چشم همگانی نیست.",
+    "visual": {
+      "mode": "overactivity",
+      "targetEn": "Thyroid hormone production",
+      "targetFa": "تولید هورمون تیروئید"
+    },
+    "stages": [
+      {
+        "en": "Stimulating antibodies activate thyroid",
+        "fa": "پادتن‌های محرک تیروئید را فعال می‌کنند"
+      },
+      {
+        "en": "Hormone output becomes excessive",
+        "fa": "تولید هورمون بیش از حد می‌شود"
+      },
+      {
+        "en": "Metabolic and cardiac activity increases",
+        "fa": "فعالیت متابولیک و قلبی افزایش می‌یابد"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "thyroid",
+        "en": "Autoimmune stimulation raises thyroid hormone output.",
+        "fa": "تحریک خودایمنی تولید هورمون تیروئید را افزایش می‌دهد."
+      },
+      {
+        "organId": "heart",
+        "en": "Excess hormone can increase heart rate.",
+        "fa": "هورمون اضافی می‌تواند ضربان را افزایش دهد."
+      },
+      {
+        "organId": "eye",
+        "en": "Some patients develop inflammation of orbital tissues.",
+        "fa": "در بعضی بیماران بافت‌های حدقه ملتهب می‌شوند."
+      }
+    ],
+    "question": {
+      "en": "Does Graves’ autoimmunity usually reduce thyroid output?",
+      "fa": "آیا خودایمنی گریوز معمولاً تولید تیروئید را کم می‌کند؟",
+      "answerEn": "No; it stimulates excessive production.",
+      "answerFa": "خیر؛ تولید بیش از حد را تحریک می‌کند."
+    },
+    "sources": [
+      {
+        "title": "NIDDK — Graves’ disease",
+        "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/graves-disease"
+      }
+    ]
+  },
+  {
+    "id": "hashimotos-thyroiditis",
+    "en": "Hashimoto’s thyroiditis",
+    "fa": "تیروئیدیت هاشیموتو",
+    "system": "endocrine",
+    "scene": "metabolic",
+    "organIds": [
+      "thyroid",
+      "heart"
+    ],
+    "mechanismEn": "Autoimmune inflammation damages thyroid tissue and can reduce hormone production. As functional capacity falls, metabolic processes may slow. Early disease can retain normal function, and brief hormone release from damaged cells can sometimes precede hypothyroidism.",
+    "mechanismFa": "التهاب خودایمنی به بافت تیروئید آسیب می‌زند و می‌تواند تولید هورمون را کاهش دهد. با افت ظرفیت عملکردی، فرایندهای متابولیک ممکن است کند شوند. در مراحل اولیه عملکرد می‌تواند طبیعی باشد و گاهی آزاد شدن گذرای هورمون از سلول‌های آسیب‌دیده پیش از کم‌کاری رخ می‌دهد.",
+    "visual": {
+      "mode": "inflammation",
+      "targetEn": "Thyroid follicles",
+      "targetFa": "فولیکول‌های تیروئید"
+    },
+    "stages": [
+      {
+        "en": "Immune cells infiltrate thyroid",
+        "fa": "سلول‌های ایمنی وارد تیروئید می‌شوند"
+      },
+      {
+        "en": "Follicular function is damaged",
+        "fa": "کارکرد فولیکولی آسیب می‌بیند"
+      },
+      {
+        "en": "Hormone output may decline",
+        "fa": "تولید هورمون ممکن است کاهش یابد"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "thyroid",
+        "en": "Chronic immune injury can lead to hypothyroidism.",
+        "fa": "آسیب مزمن ایمنی می‌تواند به کم‌کاری تیروئید برسد."
+      },
+      {
+        "organId": "heart",
+        "en": "Established hypothyroidism may slow heart rate.",
+        "fa": "کم‌کاری تثبیت‌شده ممکن است ضربان قلب را کند کند."
+      }
+    ],
+    "question": {
+      "en": "Must early Hashimoto’s already cause low hormone levels?",
+      "fa": "آیا هاشیموتوی اولیه الزاماً با هورمون پایین همراه است؟",
+      "answerEn": "No; thyroid function can initially be normal.",
+      "answerFa": "خیر؛ عملکرد تیروئید در ابتدا می‌تواند طبیعی باشد."
+    },
+    "sources": [
+      {
+        "title": "NIDDK — Hashimoto’s thyroiditis",
+        "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hashimotos-disease"
+      }
+    ]
+  },
+  {
+    "id": "cushings-syndrome",
+    "en": "Cushing’s syndrome",
+    "fa": "سندرم کوشینگ",
+    "system": "endocrine",
+    "scene": "metabolic",
+    "organIds": [
+      "adrenal",
+      "upper-limb",
+      "liver"
+    ],
+    "mechanismEn": "Prolonged excess glucocorticoid exposure changes glucose metabolism and protein turnover. Muscle and skin can become thinner while fat distribution changes. Endogenous cortisol excess and exposure to glucocorticoid medicines have different origins but can produce overlapping tissue effects.",
+    "mechanismFa": "مواجههٔ طولانی با گلوکوکورتیکوئید اضافی، سوخت‌وساز گلوکز و گردش پروتئین را تغییر می‌دهد. عضله و پوست ممکن است نازک شوند و توزیع چربی تغییر کند. افزایش کورتیزول درون‌زاد و مصرف داروی گلوکوکورتیکوئیدی منشأ متفاوت دارند، اما اثرات بافتی مشترک ایجاد می‌کنند.",
+    "visual": {
+      "mode": "overactivity",
+      "targetEn": "Glucocorticoid signaling",
+      "targetFa": "پیام‌رسانی گلوکوکورتیکوئیدی"
+    },
+    "stages": [
+      {
+        "en": "Glucocorticoid exposure is excessive",
+        "fa": "مواجهه با گلوکوکورتیکوئید بیش از حد است"
+      },
+      {
+        "en": "Protein and glucose metabolism shifts",
+        "fa": "متابولیسم پروتئین و گلوکز تغییر می‌کند"
+      },
+      {
+        "en": "Muscle weakness and tissue changes develop",
+        "fa": "ضعف عضله و تغییرات بافتی ایجاد می‌شوند"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "adrenal",
+        "en": "Endogenous cortisol comes from the adrenal cortex; the excess source varies.",
+        "fa": "کورتیزول درون‌زاد از قشر آدرنال می‌آید؛ منشأ افزایش متفاوت است."
+      },
+      {
+        "organId": "upper-limb",
+        "en": "Muscle protein loss can cause proximal weakness.",
+        "fa": "کاهش پروتئین عضله می‌تواند ضعف پروگزیمال ایجاد کند."
+      },
+      {
+        "organId": "liver",
+        "en": "Glucocorticoid excess promotes increased glucose availability.",
+        "fa": "گلوکوکورتیکوئید اضافی فراهمی گلوکز را افزایش می‌دهد."
+      }
+    ],
+    "question": {
+      "en": "Does every case originate in an adrenal tumor?",
+      "fa": "آیا همهٔ موارد از تومور آدرنال منشأ می‌گیرند؟",
+      "answerEn": "No; several endogenous and medicine-related causes exist.",
+      "answerFa": "خیر؛ علل درون‌زاد و دارویی گوناگون وجود دارند."
+    },
+    "sources": [
+      {
+        "title": "NIDDK — Cushing’s syndrome",
+        "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/cushings-syndrome"
+      }
+    ]
+  },
+  {
+    "id": "addisons-disease",
+    "en": "Addison’s disease",
+    "fa": "بیماری آدیسون",
+    "system": "endocrine",
+    "scene": "metabolic",
+    "organIds": [
+      "adrenal",
+      "kidneys"
+    ],
+    "mechanismEn": "Primary adrenal cortical failure reduces cortisol and often aldosterone. Cortisol deficiency weakens the stress response, while aldosterone deficiency reduces renal sodium retention. Salt and water loss can lower circulating volume; this differs from secondary pituitary adrenal insufficiency.",
+    "mechanismFa": "نارسایی اولیهٔ قشر آدرنال کورتیزول و اغلب آلدوسترون را کاهش می‌دهد. کمبود کورتیزول پاسخ به استرس را تضعیف می‌کند و کمبود آلدوسترون حفظ سدیم در کلیه را کم می‌کند. از دست رفتن نمک و آب می‌تواند حجم گردش خون را کاهش دهد؛ این با نارسایی ثانویهٔ هیپوفیزی متفاوت است.",
+    "visual": {
+      "mode": "loss",
+      "targetEn": "Adrenal cortical hormones",
+      "targetFa": "هورمون‌های قشر آدرنال"
+    },
+    "stages": [
+      {
+        "en": "Adrenal cortex loses function",
+        "fa": "قشر آدرنال کارکردش را از دست می‌دهد"
+      },
+      {
+        "en": "Cortisol and often aldosterone fall",
+        "fa": "کورتیزول و اغلب آلدوسترون کاهش می‌یابند"
+      },
+      {
+        "en": "Stress and salt balance are impaired",
+        "fa": "پاسخ استرس و تعادل نمک مختل می‌شوند"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "adrenal",
+        "en": "Cortical hormone production is deficient.",
+        "fa": "تولید هورمون‌های قشر ناکافی است."
+      },
+      {
+        "organId": "kidneys",
+        "en": "Low aldosterone can increase urinary sodium loss.",
+        "fa": "آلدوسترون پایین می‌تواند دفع ادراری سدیم را افزایش دهد."
+      }
+    ],
+    "question": {
+      "en": "Which mineral-regulating hormone is often deficient?",
+      "fa": "کدام هورمون تنظیم‌کنندهٔ املاح اغلب کم می‌شود؟",
+      "answerEn": "Aldosterone.",
+      "answerFa": "آلدوسترون."
+    },
+    "sources": [
+      {
+        "title": "NIDDK — Addison’s disease",
+        "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/adrenal-insufficiency-addisons-disease"
+      }
+    ]
+  },
+  {
+    "id": "acromegaly",
+    "en": "Acromegaly",
+    "fa": "آکرومگالی",
+    "system": "endocrine",
+    "scene": "metabolic",
+    "organIds": [
+      "pituitary",
+      "liver",
+      "upper-limb"
+    ],
+    "mechanismEn": "Excess growth hormone after growth plate closure raises IGF-1 signaling, usually because of a pituitary adenoma. Soft tissues and selected bones enlarge rather than producing ordinary linear growth. Hands, feet, and facial structures can change.",
+    "mechanismFa": "هورمون رشد اضافی پس از بسته شدن صفحات رشد، معمولاً به‌علت آدنوم هیپوفیز، پیام‌رسانی IGF-1 را افزایش می‌دهد. بافت نرم و برخی استخوان‌ها بزرگ می‌شوند، نه اینکه رشد قدی معمول رخ دهد. دست، پا و ساختارهای صورت می‌توانند تغییر کنند.",
+    "visual": {
+      "mode": "overactivity",
+      "targetEn": "Growth hormone–IGF-1 axis",
+      "targetFa": "محور هورمون رشد و IGF-1"
+    },
+    "stages": [
+      {
+        "en": "Growth hormone secretion is excessive",
+        "fa": "ترشح هورمون رشد بیش از حد است"
+      },
+      {
+        "en": "IGF-1 signaling increases",
+        "fa": "پیام‌رسانی IGF-1 افزایش می‌یابد"
+      },
+      {
+        "en": "Soft tissue and bone enlarge",
+        "fa": "بافت نرم و استخوان بزرگ می‌شوند"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "pituitary",
+        "en": "A pituitary adenoma is the usual source of growth hormone excess.",
+        "fa": "آدنوم هیپوفیز منشأ معمول هورمون رشد اضافی است."
+      },
+      {
+        "organId": "liver",
+        "en": "Growth hormone stimulates increased IGF-1 production.",
+        "fa": "هورمون رشد تولید بیشتر IGF-1 را تحریک می‌کند."
+      },
+      {
+        "organId": "upper-limb",
+        "en": "Hands and soft tissues may enlarge.",
+        "fa": "دست‌ها و بافت نرم ممکن است بزرگ شوند."
+      }
+    ],
+    "question": {
+      "en": "Why is adult acromegaly different from gigantism?",
+      "fa": "چرا آکرومگالی بزرگسال با ژیگانتیسم فرق دارد؟",
+      "answerEn": "Adult growth plates have already closed.",
+      "answerFa": "صفحات رشد بزرگسال پیش‌تر بسته شده‌اند."
+    },
+    "sources": [
+      {
+        "title": "NIDDK — Acromegaly",
+        "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/acromegaly"
+      }
+    ]
+  },
+  {
+    "id": "prolactinoma",
+    "en": "Prolactinoma",
+    "fa": "پرولاکتینوما",
+    "system": "endocrine",
+    "scene": "metabolic",
+    "organIds": [
+      "pituitary",
+      "testes",
+      "brain"
+    ],
+    "mechanismEn": "A usually benign pituitary tumor secretes excess prolactin. Elevated prolactin suppresses reproductive hormone signaling and can reduce gonadal function. Larger tumors may also compress nearby structures, including the optic chiasm; hormonal and compression effects are distinct.",
+    "mechanismFa": "توموری معمولاً خوش‌خیم در هیپوفیز پرولاکتین اضافی ترشح می‌کند. پرولاکتین بالا پیام‌رسانی هورمونی تولیدمثل را مهار و عملکرد غدد جنسی را کاهش می‌دهد. تومور بزرگ‌تر ممکن است ساختارهای مجاور، از جمله کیاسمای بینایی، را بفشارد؛ اثر هورمونی و فشاری جدا هستند.",
+    "visual": {
+      "mode": "overactivity",
+      "targetEn": "Pituitary prolactin secretion",
+      "targetFa": "ترشح پرولاکتین هیپوفیز"
+    },
+    "stages": [
+      {
+        "en": "A lactotroph tumor secretes prolactin",
+        "fa": "تومور لاکتوتروف پرولاکتین ترشح می‌کند"
+      },
+      {
+        "en": "Reproductive hormone signaling is suppressed",
+        "fa": "پیام‌رسانی هورمون‌های تولیدمثل مهار می‌شود"
+      },
+      {
+        "en": "Gonadal function may decline",
+        "fa": "عملکرد غدد جنسی ممکن است افت کند"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "pituitary",
+        "en": "Excess prolactin originates from lactotroph tumor cells.",
+        "fa": "پرولاکتین اضافی از سلول‌های توموری لاکتوتروف منشأ می‌گیرد."
+      },
+      {
+        "organId": "testes",
+        "en": "Suppressed hormonal drive can reduce testosterone and fertility.",
+        "fa": "کاهش تحریک هورمونی می‌تواند تستوسترون و باروری را کاهش دهد."
+      },
+      {
+        "organId": "brain",
+        "en": "A large tumor may compress the optic chiasm.",
+        "fa": "تومور بزرگ ممکن است کیاسمای بینایی را بفشارد."
+      }
+    ],
+    "question": {
+      "en": "Can a large tumor compress visual pathways?",
+      "fa": "آیا تومور بزرگ می‌تواند مسیر بینایی را بفشارد؟",
+      "answerEn": "Yes, particularly the nearby optic chiasm.",
+      "answerFa": "بله، به‌ویژه کیاسمای بینایی مجاور."
+    },
+    "sources": [
+      {
+        "title": "NIDDK — Prolactinoma",
+        "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/prolactinoma"
+      }
+    ]
+  },
+  {
+    "id": "central-diabetes-insipidus",
+    "en": "Central diabetes insipidus",
+    "fa": "دیابت بی‌مزهٔ مرکزی",
+    "system": "endocrine",
+    "scene": "metabolic",
+    "organIds": [
+      "brain",
+      "pituitary",
+      "kidneys"
+    ],
+    "mechanismEn": "Inadequate vasopressin production or release reduces the kidney’s water-conserving signal. Collecting ducts reabsorb less water, producing large volumes of dilute urine. This water-balance disorder differs from diabetes mellitus, where blood glucose is elevated.",
+    "mechanismFa": "تولید یا آزادسازی ناکافی وازوپرسین پیام حفظ آب در کلیه را کاهش می‌دهد. مجاری جمع‌کننده آب کمتری بازجذب می‌کنند و حجم زیادی ادرار رقیق تولید می‌شود. این اختلال تعادل آب با دیابت شیرین که در آن قند خون بالا است تفاوت دارد.",
+    "visual": {
+      "mode": "loss",
+      "targetEn": "Vasopressin signal to collecting ducts",
+      "targetFa": "پیام وازوپرسین به مجاری جمع‌کننده"
+    },
+    "stages": [
+      {
+        "en": "Vasopressin supply is insufficient",
+        "fa": "تأمین وازوپرسین ناکافی است"
+      },
+      {
+        "en": "Kidneys conserve less water",
+        "fa": "کلیه‌ها آب کمتری حفظ می‌کنند"
+      },
+      {
+        "en": "Dilute urine volume increases",
+        "fa": "حجم ادرار رقیق افزایش می‌یابد"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "brain",
+        "en": "Hypothalamic vasopressin production may be impaired.",
+        "fa": "تولید وازوپرسین در هیپوتالاموس ممکن است مختل باشد."
+      },
+      {
+        "organId": "pituitary",
+        "en": "Posterior pituitary release may be disrupted.",
+        "fa": "آزادسازی از هیپوفیز خلفی ممکن است مختل شود."
+      },
+      {
+        "organId": "kidneys",
+        "en": "Reduced hormonal signaling impairs urinary concentration.",
+        "fa": "کاهش پیام هورمونی تغلیظ ادرار را مختل می‌کند."
+      }
+    ],
+    "question": {
+      "en": "Is excess blood glucose the defining mechanism?",
+      "fa": "آیا قند خون اضافی سازوکار تعریف‌کننده است؟",
+      "answerEn": "No; deficient vasopressin signaling causes water loss.",
+      "answerFa": "خیر؛ کمبود پیام وازوپرسین باعث اتلاف آب می‌شود."
+    },
+    "sources": [
+      {
+        "title": "NIDDK — Central diabetes insipidus",
+        "url": "https://www.niddk.nih.gov/health-information/kidney-disease/diabetes-insipidus"
+      }
+    ]
+  },
+  {
+    "id": "pheochromocytoma",
+    "en": "Pheochromocytoma",
+    "fa": "فئوکروموسیتوما",
+    "system": "endocrine",
+    "scene": "metabolic",
+    "organIds": [
+      "adrenal",
+      "heart"
+    ],
+    "mechanismEn": "A tumor of adrenal medullary chromaffin cells may release excess catecholamines. These signals increase cardiac activity and constrict blood vessels, causing sustained or episodic hypertension. Some tumors produce little hormone, so secretory behavior is not identical in every case.",
+    "mechanismFa": "تومور سلول‌های کرومافین مدولای آدرنال ممکن است کاتکول‌آمین اضافی آزاد کند. این پیام‌ها فعالیت قلب را افزایش و عروق را منقبض می‌کنند و فشار خون پایدار یا حمله‌ای ایجاد می‌شود. برخی تومورها هورمون اندکی می‌سازند؛ رفتار ترشحی همهٔ موارد یکسان نیست.",
+    "visual": {
+      "mode": "overactivity",
+      "targetEn": "Adrenal catecholamine release",
+      "targetFa": "آزادسازی کاتکول‌آمین آدرنال"
+    },
+    "stages": [
+      {
+        "en": "Chromaffin tumor cells form",
+        "fa": "سلول‌های توموری کرومافین شکل می‌گیرند"
+      },
+      {
+        "en": "Catecholamines may be excessive",
+        "fa": "کاتکول‌آمین ممکن است بیش از حد شود"
+      },
+      {
+        "en": "Cardiac and vascular activity rises",
+        "fa": "فعالیت قلبی و عروقی افزایش می‌یابد"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "adrenal",
+        "en": "Medullary tumor cells can secrete excess catecholamines.",
+        "fa": "سلول‌های توموری مدولا می‌توانند کاتکول‌آمین اضافی ترشح کنند."
+      },
+      {
+        "organId": "heart",
+        "en": "Adrenergic stimulation can accelerate or disturb the heartbeat.",
+        "fa": "تحریک آدرنرژیک می‌تواند ضربان را تند یا نامنظم کند."
+      }
+    ],
+    "question": {
+      "en": "Does this tumor arise in adrenal cortex or medulla?",
+      "fa": "این تومور از قشر آدرنال منشأ می‌گیرد یا مدولا؟",
+      "answerEn": "The medulla.",
+      "answerFa": "مدولا."
+    },
+    "sources": [
+      {
+        "title": "NCI — Pheochromocytoma",
+        "url": "https://www.cancer.gov/types/pheochromocytoma/patient/pheochromocytoma-treatment-pdq"
+      }
+    ]
+  },
+  {
+    "id": "systemic-lupus-erythematosus",
+    "en": "Systemic lupus erythematosus",
+    "fa": "لوپوس اریتماتوز سیستمیک",
+    "system": "immune",
+    "scene": "immune",
+    "organIds": [
+      "kidneys",
+      "upper-limb",
+      "heart"
+    ],
+    "mechanismEn": "Loss of immune tolerance allows inflammatory injury to the body’s own tissues. Lupus can affect skin, joints, kidneys, or other organs in different combinations. Flares and quieter periods vary; involvement of one organ does not imply every organ is damaged.",
+    "mechanismFa": "از دست رفتن تحمل ایمنی اجازهٔ آسیب التهابی به بافت‌های خود بدن را می‌دهد. لوپوس می‌تواند پوست، مفاصل، کلیه یا اعضای دیگر را با ترکیب‌های متفاوت درگیر کند. شعله‌وری و دوره‌های آرام متفاوت‌اند؛ درگیری یک عضو به معنی آسیب همهٔ اعضا نیست.",
+    "visual": {
+      "mode": "inflammation",
+      "targetEn": "Immune injury to self tissues",
+      "targetFa": "آسیب ایمنی به بافت خودی"
+    },
+    "stages": [
+      {
+        "en": "Immune tolerance is disturbed",
+        "fa": "تحمل ایمنی مختل می‌شود"
+      },
+      {
+        "en": "Self tissues become inflammatory targets",
+        "fa": "بافت خودی هدف التهاب می‌شود"
+      },
+      {
+        "en": "Selected organs develop dysfunction",
+        "fa": "اعضای خاص دچار اختلال می‌شوند"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "kidneys",
+        "en": "Renal involvement can inflame filtration structures.",
+        "fa": "درگیری کلیه می‌تواند ساختارهای تصفیه را ملتهب کند."
+      },
+      {
+        "organId": "upper-limb",
+        "en": "Skin and joints may develop inflammatory lesions.",
+        "fa": "پوست و مفاصل ممکن است ضایعات التهابی پیدا کنند."
+      },
+      {
+        "organId": "heart",
+        "en": "Some patients develop inflammation of the cardiac lining.",
+        "fa": "در بعضی بیماران پوشش قلب ملتهب می‌شود."
+      }
+    ],
+    "question": {
+      "en": "Must all organs be affected in lupus?",
+      "fa": "آیا در لوپوس همهٔ اعضا باید درگیر باشند؟",
+      "answerEn": "No; organ involvement varies.",
+      "answerFa": "خیر؛ درگیری اعضا متفاوت است."
+    },
+    "sources": [
+      {
+        "title": "NIAMS — Systemic Lupus Erythematosus",
+        "url": "https://www.niams.nih.gov/health-topics/lupus"
+      }
+    ]
+  },
+  {
+    "id": "anaphylaxis",
+    "en": "Anaphylaxis",
+    "fa": "آنافیلاکسی",
+    "system": "immune",
+    "scene": "immune",
+    "organIds": [
+      "lungs",
+      "larynx",
+      "heart"
+    ],
+    "mechanismEn": "A severe systemic hypersensitivity reaction releases mediators from immune effector cells. Vessels can dilate and leak, while airways may narrow or swell. The resulting combination can impair oxygen delivery, although the pattern of organ involvement differs between reactions.",
+    "mechanismFa": "واکنش شدید و سیستمیک حساسیت مفرط، میانجی‌ها را از سلول‌های مؤثر ایمنی آزاد می‌کند. عروق ممکن است گشاد و نشت‌کننده شوند و راه هوایی تنگ یا متورم شود. این ترکیب می‌تواند اکسیژن‌رسانی را مختل کند، هرچند الگوی درگیری اعضا در واکنش‌ها متفاوت است.",
+    "visual": {
+      "mode": "leak",
+      "targetEn": "Systemic mediator release",
+      "targetFa": "آزادسازی سیستمیک میانجی‌ها"
+    },
+    "stages": [
+      {
+        "en": "Immune effector cells are activated",
+        "fa": "سلول‌های مؤثر ایمنی فعال می‌شوند"
+      },
+      {
+        "en": "Mediators alter vessels and airways",
+        "fa": "میانجی‌ها عروق و راه هوایی را تغییر می‌دهند"
+      },
+      {
+        "en": "Circulation or breathing is impaired",
+        "fa": "گردش خون یا تنفس مختل می‌شود"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "lungs",
+        "en": "Bronchial narrowing can restrict airflow.",
+        "fa": "تنگی برونش می‌تواند جریان هوا را محدود کند."
+      },
+      {
+        "organId": "larynx",
+        "en": "Upper airway swelling may obstruct airflow.",
+        "fa": "تورم راه هوایی فوقانی ممکن است عبور هوا را ببندد."
+      },
+      {
+        "organId": "heart",
+        "en": "Reduced circulating volume can impair cardiac filling.",
+        "fa": "کاهش حجم در گردش می‌تواند پرشدن قلب را مختل کند."
+      }
+    ],
+    "question": {
+      "en": "Why can blood pressure fall rapidly?",
+      "fa": "چرا فشار خون ممکن است سریع افت کند؟",
+      "answerEn": "Vasodilation and vascular leakage reduce effective circulation.",
+      "answerFa": "گشادشدن و نشت عروقی گردش مؤثر را کاهش می‌دهند."
+    },
+    "sources": [
+      {
+        "title": "NIH — Unexpected role for the nervous system in anaphylaxis",
+        "url": "https://www.nih.gov/news-events/nih-research-matters/unexpected-role-nervous-system-anaphylaxis"
+      }
+    ]
+  },
+  {
+    "id": "hiv-infection",
+    "en": "HIV infection",
+    "fa": "عفونت اچ‌آی‌وی",
+    "system": "immune",
+    "scene": "immune",
+    "organIds": [
+      "spleen"
+    ],
+    "mechanismEn": "HIV infects immune cells, especially CD4 T lymphocytes, and progressively weakens immune coordination when viral replication is uncontrolled. Susceptibility to opportunistic infections increases as immune function declines. AIDS describes advanced immune damage rather than every stage of infection.",
+    "mechanismFa": "اچ‌آی‌وی سلول‌های ایمنی، به‌ویژه لنفوسیت‌های T دارای CD4، را آلوده می‌کند و در صورت تکثیر مهارنشده، هماهنگی ایمنی را به‌تدریج تضعیف می‌کند. با افت ایمنی حساسیت به عفونت‌های فرصت‌طلب بیشتر می‌شود. ایدز بیانگر آسیب پیشرفتهٔ ایمنی است، نه همهٔ مراحل عفونت.",
+    "visual": {
+      "mode": "loss",
+      "targetEn": "CD4 T lymphocytes",
+      "targetFa": "لنفوسیت‌های T دارای CD4"
+    },
+    "stages": [
+      {
+        "en": "HIV infects susceptible immune cells",
+        "fa": "اچ‌آی‌وی سلول‌های ایمنی حساس را آلوده می‌کند"
+      },
+      {
+        "en": "Viral replication impairs CD4 function",
+        "fa": "تکثیر ویروس کارکرد CD4 را مختل می‌کند"
+      },
+      {
+        "en": "Immune defenses can weaken",
+        "fa": "دفاع ایمنی ممکن است ضعیف شود"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "spleen",
+        "en": "Lymphoid tissue contains affected immune-cell populations.",
+        "fa": "بافت لنفاوی جمعیت‌های سلولی ایمنی درگیر را در خود دارد."
+      }
+    ],
+    "question": {
+      "en": "Is every HIV infection already AIDS?",
+      "fa": "آیا هر عفونت اچ‌آی‌وی از ابتدا ایدز است؟",
+      "answerEn": "No; AIDS is an advanced stage.",
+      "answerFa": "خیر؛ ایدز مرحلهٔ پیشرفته است."
+    },
+    "sources": [
+      {
+        "title": "HIV.gov — What Are HIV and AIDS?",
+        "url": "https://www.hiv.gov/hiv-basics/overview/about-hiv-and-aids/what-are-hiv-and-aids"
+      }
+    ]
+  },
+  {
+    "id": "severe-combined-immunodeficiency",
+    "en": "Severe combined immunodeficiency",
+    "fa": "نقص ایمنی مرکب شدید",
+    "system": "immune",
+    "scene": "immune",
+    "organIds": [
+      "thymus",
+      "spleen"
+    ],
+    "mechanismEn": "Inherited defects prevent effective development or function of key lymphocyte populations. T-cell immunity is profoundly impaired, and antibody responses are also ineffective. Different genetic forms have different B-cell and natural killer cell patterns, but severe infection susceptibility is shared.",
+    "mechanismFa": "نقص‌های ارثی مانع تکامل یا عملکرد مؤثر جمعیت‌های اصلی لنفوسیت می‌شوند. ایمنی سلول T به‌شدت مختل و پاسخ پادتنی نیز ناکارآمد است. انواع ژنتیکی، الگوهای متفاوت سلول B و کشندهٔ طبیعی دارند، اما حساسیت شدید به عفونت ویژگی مشترک است.",
+    "visual": {
+      "mode": "loss",
+      "targetEn": "Functional lymphocyte development",
+      "targetFa": "تکامل لنفوسیت‌های کارآمد"
+    },
+    "stages": [
+      {
+        "en": "A genetic immune defect is present",
+        "fa": "نقص ژنتیکی ایمنی وجود دارد"
+      },
+      {
+        "en": "Lymphocyte development or signaling fails",
+        "fa": "تکامل یا پیام‌رسانی لنفوسیت مختل می‌شود"
+      },
+      {
+        "en": "Combined immune defenses are inadequate",
+        "fa": "دفاع ایمنی مرکب ناکافی می‌شود"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "thymus",
+        "en": "Effective T-cell development or function is severely impaired.",
+        "fa": "تکامل یا کارکرد مؤثر سلول T شدیداً مختل است."
+      },
+      {
+        "organId": "spleen",
+        "en": "Lymphoid immune responses fail to provide normal protection.",
+        "fa": "پاسخ‌های ایمنی لنفاوی حفاظت طبیعی را فراهم نمی‌کنند."
+      }
+    ],
+    "question": {
+      "en": "Why is the deficiency called combined?",
+      "fa": "چرا این نقص ایمنی «مرکب» نام دارد؟",
+      "answerEn": "Both cellular and antibody-mediated protection are impaired.",
+      "answerFa": "حفاظت سلولی و حفاظت پادتن‌واسطه هر دو مختل‌اند."
+    },
+    "sources": [
+      {
+        "title": "NHGRI — Severe Combined Immunodeficiency",
+        "url": "https://www.genome.gov/Genetic-Disorders/Severe-Combined-Immunodeficiency"
+      }
+    ]
+  },
+  {
+    "id": "sjogrens-disease",
+    "en": "Sjögren’s disease",
+    "fa": "بیماری شوگرن",
+    "system": "immune",
+    "scene": "immune",
+    "organIds": [
+      "salivary",
+      "eye"
+    ],
+    "mechanismEn": "Autoimmune inflammation targets moisture-producing glands, especially salivary and lacrimal tissues. Reduced secretion weakens lubrication and surface protection in the mouth and eyes. Systemic features can occur, but dryness does not mean every gland or organ is equally damaged.",
+    "mechanismFa": "التهاب خودایمنی غدد تولیدکنندهٔ رطوبت، به‌ویژه بافت بزاقی و اشکی، را هدف می‌گیرد. کاهش ترشح، روان‌سازی و حفاظت سطحی دهان و چشم را تضعیف می‌کند. علائم سیستمیک ممکن است رخ دهند، اما خشکی به معنی آسیب یکسان همهٔ غدد یا اعضا نیست.",
+    "visual": {
+      "mode": "inflammation",
+      "targetEn": "Salivary and lacrimal glands",
+      "targetFa": "غدد بزاقی و اشکی"
+    },
+    "stages": [
+      {
+        "en": "Glandular tissue is targeted",
+        "fa": "بافت غده‌ای هدف قرار می‌گیرد"
+      },
+      {
+        "en": "Moisture secretion declines",
+        "fa": "ترشح رطوبت کاهش می‌یابد"
+      },
+      {
+        "en": "Ocular and oral surfaces dry",
+        "fa": "سطوح چشم و دهان خشک می‌شوند"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "salivary",
+        "en": "Reduced saliva decreases lubrication and oral protection.",
+        "fa": "کاهش بزاق روان‌سازی و حفاظت دهان را کم می‌کند."
+      },
+      {
+        "organId": "eye",
+        "en": "Reduced tears can destabilize the ocular surface.",
+        "fa": "کاهش اشک می‌تواند سطح چشم را ناپایدار کند."
+      }
+    ],
+    "question": {
+      "en": "Which two secretions commonly decrease?",
+      "fa": "کدام دو ترشح معمولاً کاهش می‌یابند؟",
+      "answerEn": "Tears and saliva.",
+      "answerFa": "اشک و بزاق."
+    },
+    "sources": [
+      {
+        "title": "NIAMS — Sjögren’s Disease",
+        "url": "https://www.niams.nih.gov/health-topics/sjogrens-disease"
+      }
+    ]
+  },
+  {
+    "id": "immune-thrombocytopenia",
+    "en": "Immune thrombocytopenia",
+    "fa": "ترومبوسیتوپنی ایمنی",
+    "system": "immune",
+    "scene": "immune",
+    "organIds": [
+      "spleen",
+      "upper-limb"
+    ],
+    "mechanismEn": "An immune process lowers platelet availability by increasing destruction and sometimes reducing production. Too few platelets weaken the initial plug that seals small vascular injuries. Bruising or mucosal bleeding can result, although some people have no visible bleeding.",
+    "mechanismFa": "فرایند ایمنی با افزایش تخریب و گاهی کاهش تولید، تعداد پلاکت در دسترس را کم می‌کند. کمبود پلاکت سد اولیهٔ آسیب‌های کوچک عروقی را تضعیف می‌کند. کبودی یا خونریزی مخاطی ممکن است ایجاد شود، هرچند بعضی افراد خونریزی قابل مشاهده ندارند.",
+    "visual": {
+      "mode": "loss",
+      "targetEn": "Circulating platelets",
+      "targetFa": "پلاکت‌های در گردش"
+    },
+    "stages": [
+      {
+        "en": "Immune platelet clearance increases",
+        "fa": "پاک‌سازی ایمنی پلاکت افزایش می‌یابد"
+      },
+      {
+        "en": "Platelet availability falls",
+        "fa": "تعداد پلاکت در دسترس کاهش می‌یابد"
+      },
+      {
+        "en": "Primary hemostasis becomes weaker",
+        "fa": "هموستاز اولیه ضعیف‌تر می‌شود"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "spleen",
+        "en": "Immune platelet clearance may occur in the spleen.",
+        "fa": "پاک‌سازی ایمنی پلاکت ممکن است در طحال رخ دهد."
+      },
+      {
+        "organId": "upper-limb",
+        "en": "Skin may show petechiae or bruising from small-vessel bleeding.",
+        "fa": "پوست ممکن است پتشی یا کبودی ناشی از خونریزی ریزعروقی نشان دهد."
+      }
+    ],
+    "question": {
+      "en": "Which blood component forms the early hemostatic plug?",
+      "fa": "کدام جزء خون سد اولیهٔ هموستاتیک را می‌سازد؟",
+      "answerEn": "Platelets.",
+      "answerFa": "پلاکت‌ها."
+    },
+    "sources": [
+      {
+        "title": "NHLBI — Immune Thrombocytopenia",
+        "url": "https://www.nhlbi.nih.gov/health/immune-thrombocytopenia"
+      }
+    ]
+  },
+  {
+    "id": "osteoarthritis",
+    "en": "Osteoarthritis",
+    "fa": "استئوآرتریت؛ آرتروز",
+    "system": "musculoskeletal",
+    "scene": "joint",
+    "organIds": [
+      "lower-limb",
+      "upper-limb"
+    ],
+    "mechanismEn": "Osteoarthritis involves changes across the whole joint, including cartilage breakdown, bone remodeling, and sometimes synovial inflammation. Altered mechanics can produce pain and stiffness. It is not simply inevitable friction from aging, and severity varies between joints.",
+    "mechanismFa": "استئوآرتریت شامل تغییرات کل مفصل، از جمله تخریب غضروف، بازسازی استخوان و گاهی التهاب سینوویوم است. تغییر مکانیک می‌تواند درد و خشکی ایجاد کند. این بیماری صرفاً اصطکاک اجتناب‌ناپذیر پیری نیست و شدت بین مفاصل متفاوت است.",
+    "visual": {
+      "mode": "loss",
+      "targetEn": "Articular cartilage and joint tissues",
+      "targetFa": "غضروف مفصلی و بافت‌های مفصل"
+    },
+    "stages": [
+      {
+        "en": "Joint tissue balance changes",
+        "fa": "تعادل بافت مفصل تغییر می‌کند"
+      },
+      {
+        "en": "Cartilage and bone remodel abnormally",
+        "fa": "غضروف و استخوان غیرطبیعی بازسازی می‌شوند"
+      },
+      {
+        "en": "Joint motion becomes painful or restricted",
+        "fa": "حرکت مفصل دردناک یا محدود می‌شود"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "lower-limb",
+        "en": "Knee or hip joint tissues can lose normal mechanical function.",
+        "fa": "بافت‌های مفصل زانو یا ران می‌توانند کارکرد مکانیکی طبیعی را از دست بدهند."
+      },
+      {
+        "organId": "upper-limb",
+        "en": "Hand joints may develop cartilage loss and bony enlargement.",
+        "fa": "مفاصل دست ممکن است کاهش غضروف و بزرگ‌شدن استخوانی پیدا کنند."
+      }
+    ],
+    "question": {
+      "en": "Is cartilage the only tissue involved?",
+      "fa": "آیا غضروف تنها بافت درگیر است؟",
+      "answerEn": "No; bone, synovium, and other joint tissues can change.",
+      "answerFa": "خیر؛ استخوان، سینوویوم و بافت‌های دیگر مفصل هم تغییر می‌کنند."
+    },
+    "sources": [
+      {
+        "title": "NIAMS — Osteoarthritis",
+        "url": "https://www.niams.nih.gov/health-topics/osteoarthritis"
+      }
+    ]
+  },
+  {
+    "id": "osteoporosis",
+    "en": "Osteoporosis",
+    "fa": "پوکی استخوان",
+    "system": "musculoskeletal",
+    "scene": "joint",
+    "organIds": [
+      "lower-limb",
+      "upper-limb",
+      "thorax-region"
+    ],
+    "mechanismEn": "Bone mass and internal architecture deteriorate when remodeling no longer maintains adequate strength. Thinner or less connected trabeculae and cortical changes increase fragility. Fractures may occur with relatively minor forces even when the condition previously caused no pain.",
+    "mechanismFa": "وقتی بازسازی استخوان استحکام کافی را حفظ نکند، توده و معماری درونی استخوان افت می‌کنند. نازک شدن یا کاهش اتصال ترابکول‌ها و تغییرات قشر، شکنندگی را افزایش می‌دهد. حتی بدون درد قبلی، نیروی نسبتاً کم ممکن است شکستگی ایجاد کند.",
+    "visual": {
+      "mode": "loss",
+      "targetEn": "Bone mass and microarchitecture",
+      "targetFa": "توده و ریزمعماری استخوان"
+    },
+    "stages": [
+      {
+        "en": "Bone maintenance becomes inadequate",
+        "fa": "حفظ استخوان ناکافی می‌شود"
+      },
+      {
+        "en": "Strength and architecture decline",
+        "fa": "استحکام و معماری افت می‌کنند"
+      },
+      {
+        "en": "Fracture susceptibility increases",
+        "fa": "آسیب‌پذیری به شکستگی افزایش می‌یابد"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "lower-limb",
+        "en": "Proximal femoral bone may become fragile.",
+        "fa": "استخوان بخش بالایی ران ممکن است شکننده شود."
+      },
+      {
+        "organId": "upper-limb",
+        "en": "Wrist bones can become fracture-prone.",
+        "fa": "استخوان‌های مچ می‌توانند مستعد شکستگی شوند."
+      },
+      {
+        "organId": "thorax-region",
+        "en": "Vertebral bone may undergo compression fractures.",
+        "fa": "استخوان مهره ممکن است دچار شکستگی فشاری شود."
+      }
+    ],
+    "question": {
+      "en": "Must osteoporosis cause pain before a fracture?",
+      "fa": "آیا پوکی استخوان پیش از شکستگی الزاماً درد دارد؟",
+      "answerEn": "No; it may be silent.",
+      "answerFa": "خیر؛ ممکن است بی‌علامت باشد."
+    },
+    "sources": [
+      {
+        "title": "NIAMS — Osteoporosis",
+        "url": "https://www.niams.nih.gov/health-topics/osteoporosis"
+      }
+    ]
+  },
+  {
+    "id": "gout",
+    "en": "Gout",
+    "fa": "نقرس",
+    "system": "musculoskeletal",
+    "scene": "joint",
+    "organIds": [
+      "lower-limb",
+      "upper-limb"
+    ],
+    "mechanismEn": "Monosodium urate crystals can accumulate in joints when urate remains elevated. Immune recognition of these crystals triggers intense local inflammation during a flare. High urate alone does not guarantee gout, and attacks may alternate with symptom-free periods.",
+    "mechanismFa": "وقتی اورات بالا بماند، بلورهای مونوسدیم اورات می‌توانند در مفصل تجمع یابند. شناسایی ایمنی بلورها هنگام حمله التهاب شدید موضعی ایجاد می‌کند. اورات بالا به‌تنهایی وقوع نقرس را تضمین نمی‌کند و حملات ممکن است با دوره‌های بی‌علامت جابه‌جا شوند.",
+    "visual": {
+      "mode": "deposits",
+      "targetEn": "Urate crystals in a joint",
+      "targetFa": "بلورهای اورات در مفصل"
+    },
+    "stages": [
+      {
+        "en": "Urate crystals accumulate",
+        "fa": "بلورهای اورات تجمع می‌یابند"
+      },
+      {
+        "en": "Immune cells react to crystals",
+        "fa": "سلول‌های ایمنی به بلورها واکنش می‌دهند"
+      },
+      {
+        "en": "A painful inflammatory flare occurs",
+        "fa": "حملهٔ التهابی دردناک رخ می‌دهد"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "lower-limb",
+        "en": "A toe, ankle, or knee joint may become acutely inflamed.",
+        "fa": "مفصل انگشت پا، مچ یا زانو ممکن است حاداً ملتهب شود."
+      },
+      {
+        "organId": "upper-limb",
+        "en": "Chronic crystal deposits may also affect hand joints.",
+        "fa": "رسوب مزمن بلور ممکن است مفاصل دست را نیز درگیر کند."
+      }
+    ],
+    "question": {
+      "en": "Does high urate always cause symptomatic gout?",
+      "fa": "آیا اورات بالا همیشه نقرس علامت‌دار ایجاد می‌کند؟",
+      "answerEn": "No.",
+      "answerFa": "خیر."
+    },
+    "sources": [
+      {
+        "title": "NIAMS — Gout",
+        "url": "https://www.niams.nih.gov/health-topics/gout"
+      }
+    ]
+  },
+  {
+    "id": "duchenne-muscular-dystrophy",
+    "en": "Duchenne muscular dystrophy",
+    "fa": "دیستروفی عضلانی دوشن",
+    "system": "musculoskeletal",
+    "scene": "joint",
+    "organIds": [
+      "lower-limb",
+      "upper-limb",
+      "heart"
+    ],
+    "mechanismEn": "DMD gene variants cause severe deficiency of functional dystrophin, weakening the link that stabilizes muscle fibers during contraction. Repeated mechanical stress damages skeletal and cardiac muscle cells. Progressive fiber loss produces weakness rather than a primary failure of nerve conduction.",
+    "mechanismFa": "تغییرات ژن DMD کمبود شدید دیستروفین کارآمد ایجاد و اتصال پایدارکنندهٔ تار عضلانی هنگام انقباض را تضعیف می‌کند. تنش مکانیکی تکراری به سلول‌های عضلهٔ اسکلتی و قلبی آسیب می‌زند. کاهش پیشروندهٔ تارها ضعف ایجاد می‌کند، نه نقص اولیهٔ هدایت عصب.",
+    "visual": {
+      "mode": "weakness",
+      "targetEn": "Dystrophin-supported muscle membrane",
+      "targetFa": "غشای عضله با حمایت دیستروفین"
+    },
+    "stages": [
+      {
+        "en": "Functional dystrophin is deficient",
+        "fa": "دیستروفین کارآمد کم است"
+      },
+      {
+        "en": "Contraction damages muscle membranes",
+        "fa": "انقباض به غشای عضله آسیب می‌زند"
+      },
+      {
+        "en": "Muscle fibers weaken and are lost",
+        "fa": "تارهای عضله ضعیف و از دست می‌روند"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "lower-limb",
+        "en": "Proximal leg muscles progressively weaken.",
+        "fa": "عضلات پروگزیمال پا به‌تدریج ضعیف می‌شوند."
+      },
+      {
+        "organId": "upper-limb",
+        "en": "Shoulder and arm muscles can also lose strength.",
+        "fa": "عضلات شانه و بازو نیز می‌توانند قدرت از دست بدهند."
+      },
+      {
+        "organId": "heart",
+        "en": "Cardiac muscle injury can cause cardiomyopathy.",
+        "fa": "آسیب عضلهٔ قلب می‌تواند کاردیومیوپاتی ایجاد کند."
+      }
+    ],
+    "question": {
+      "en": "Which structural protein is deficient?",
+      "fa": "کدام پروتئین ساختاری کمبود دارد؟",
+      "answerEn": "Dystrophin.",
+      "answerFa": "دیستروفین."
+    },
+    "sources": [
+      {
+        "title": "MedlinePlus Genetics — DMD gene",
+        "url": "https://medlineplus.gov/genetics/gene/dmd/"
+      }
+    ]
+  },
+  {
+    "id": "ankylosing-spondylitis",
+    "en": "Ankylosing spondylitis",
+    "fa": "اسپوندیلیت آنکیلوزان",
+    "system": "musculoskeletal",
+    "scene": "joint",
+    "organIds": [
+      "pelvis-region",
+      "thorax-region",
+      "eye"
+    ],
+    "mechanismEn": "Inflammation affects axial joints and ligament attachments, commonly around the sacroiliac joints and spine. Repair can produce new bone and, in some cases, fusion. This reduces flexibility; the degree of structural change differs between people.",
+    "mechanismFa": "التهاب مفاصل محوری و محل اتصال رباط‌ها، معمولاً اطراف مفاصل خاجی‌خاصره‌ای و ستون مهره، را درگیر می‌کند. ترمیم می‌تواند استخوان جدید و در برخی موارد جوش‌خوردگی ایجاد کند. انعطاف کاهش می‌یابد و میزان تغییر ساختاری بین افراد متفاوت است.",
+    "visual": {
+      "mode": "stiffness",
+      "targetEn": "Axial joints and ligament attachments",
+      "targetFa": "مفاصل محوری و اتصال رباط‌ها"
+    },
+    "stages": [
+      {
+        "en": "Axial tissues become inflamed",
+        "fa": "بافت‌های محوری ملتهب می‌شوند"
+      },
+      {
+        "en": "Repair may form new bone",
+        "fa": "ترمیم ممکن است استخوان جدید بسازد"
+      },
+      {
+        "en": "Spinal flexibility decreases",
+        "fa": "انعطاف ستون مهره کاهش می‌یابد"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "pelvis-region",
+        "en": "Sacroiliac joints can develop inflammation.",
+        "fa": "مفاصل خاجی‌خاصره‌ای ممکن است ملتهب شوند."
+      },
+      {
+        "organId": "thorax-region",
+        "en": "Spinal joints may become stiff or fused.",
+        "fa": "مفاصل ستون مهره ممکن است سفت یا جوش‌خورده شوند."
+      },
+      {
+        "organId": "eye",
+        "en": "Associated uveitis occurs in some patients.",
+        "fa": "یووئیت همراه در بعضی بیماران رخ می‌دهد."
+      }
+    ],
+    "question": {
+      "en": "Does spinal fusion happen in every patient?",
+      "fa": "آیا جوش‌خوردگی ستون مهره در همه رخ می‌دهد؟",
+      "answerEn": "No; structural progression varies.",
+      "answerFa": "خیر؛ پیشرفت ساختاری متفاوت است."
+    },
+    "sources": [
+      {
+        "title": "NIAMS — Ankylosing Spondylitis",
+        "url": "https://www.niams.nih.gov/health-topics/ankylosing-spondylitis"
+      }
+    ]
+  },
+  {
+    "id": "polymyositis",
+    "en": "Polymyositis",
+    "fa": "پلی‌میوزیت",
+    "system": "musculoskeletal",
+    "scene": "joint",
+    "organIds": [
+      "upper-limb",
+      "lower-limb",
+      "pharynx"
+    ],
+    "mechanismEn": "Immune-mediated inflammation injures skeletal muscle fibers, typically causing weakness near the trunk on both sides. Muscle force declines despite preserved intent to move. Other inflammatory and genetic myopathies can resemble this pattern, so the term describes a specific clinical category.",
+    "mechanismFa": "التهاب با واسطهٔ ایمنی به تارهای عضلهٔ اسکلتی آسیب می‌زند و معمولاً ضعف دوطرفه نزدیک تنه ایجاد می‌کند. نیروی عضله با وجود قصد حرکت کاهش می‌یابد. میوپاتی‌های التهابی و ژنتیکی دیگر می‌توانند مشابه باشند؛ بنابراین این نام به دستهٔ بالینی مشخصی اشاره دارد.",
+    "visual": {
+      "mode": "inflammation",
+      "targetEn": "Skeletal muscle fibers",
+      "targetFa": "تارهای عضلهٔ اسکلتی"
+    },
+    "stages": [
+      {
+        "en": "Muscle-directed inflammation develops",
+        "fa": "التهاب علیه عضله ایجاد می‌شود"
+      },
+      {
+        "en": "Muscle fibers are injured",
+        "fa": "تارهای عضلانی آسیب می‌بینند"
+      },
+      {
+        "en": "Proximal strength declines",
+        "fa": "قدرت عضلات پروگزیمال افت می‌کند"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "upper-limb",
+        "en": "Shoulder-girdle muscles may weaken.",
+        "fa": "عضلات کمربند شانه‌ای ممکن است ضعیف شوند."
+      },
+      {
+        "organId": "lower-limb",
+        "en": "Hip-girdle weakness can impair rising or climbing.",
+        "fa": "ضعف کمربند لگنی می‌تواند برخاستن یا بالا رفتن را دشوار کند."
+      },
+      {
+        "organId": "pharynx",
+        "en": "Swallowing muscles can be affected in some patients.",
+        "fa": "عضلات بلع در برخی بیماران ممکن است درگیر شوند."
+      }
+    ],
+    "question": {
+      "en": "Does the typical weakness mainly involve distal fingertips?",
+      "fa": "آیا ضعف معمول عمدتاً نوک انگشتان را درگیر می‌کند؟",
+      "answerEn": "No; proximal muscles are typically affected.",
+      "answerFa": "خیر؛ معمولاً عضلات پروگزیمال درگیرند."
+    },
+    "sources": [
+      {
+        "title": "NINDS — Inflammatory Myopathies",
+        "url": "https://www.ninds.nih.gov/health-information/disorders/inflammatory-myopathies"
+      }
+    ]
+  },
+  {
+    "id": "benign-prostatic-hyperplasia",
+    "en": "Benign prostatic hyperplasia",
+    "fa": "بزرگی خوش‌خیم پروستات",
+    "system": "reproductive",
+    "scene": "reproductive",
+    "organIds": [
+      "prostate",
+      "bladder"
+    ],
+    "mechanismEn": "Noncancerous growth of prostate tissue can compress the urethra passing through it. The bladder must generate greater pressure to empty against resistance. Obstruction and urinary retention vary, and prostate size alone does not reliably predict symptom severity.",
+    "mechanismFa": "رشد غیرسرطانی بافت پروستات می‌تواند مجرای ادرار عبوری از آن را بفشارد. مثانه برای تخلیه در برابر مقاومت باید فشار بیشتری ایجاد کند. میزان انسداد و احتباس متفاوت است و اندازهٔ پروستات به‌تنهایی شدت علائم را دقیق پیش‌بینی نمی‌کند.",
+    "visual": {
+      "mode": "obstruction",
+      "targetEn": "Prostatic urethra",
+      "targetFa": "مجرای ادرار پروستاتی"
+    },
+    "stages": [
+      {
+        "en": "Prostate tissue enlarges",
+        "fa": "بافت پروستات بزرگ می‌شود"
+      },
+      {
+        "en": "Urethral resistance increases",
+        "fa": "مقاومت مجرا افزایش می‌یابد"
+      },
+      {
+        "en": "Bladder emptying may be impaired",
+        "fa": "تخلیهٔ مثانه ممکن است مختل شود"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "prostate",
+        "en": "Benign tissue growth can narrow the urethral lumen.",
+        "fa": "رشد خوش‌خیم بافت می‌تواند فضای مجرا را تنگ کند."
+      },
+      {
+        "organId": "bladder",
+        "en": "Persistent outlet resistance can cause incomplete emptying.",
+        "fa": "مقاومت پایدار خروجی می‌تواند تخلیهٔ ناقص ایجاد کند."
+      }
+    ],
+    "question": {
+      "en": "Does benign hyperplasia mean prostate cancer?",
+      "fa": "آیا هیپرپلازی خوش‌خیم به معنی سرطان پروستات است؟",
+      "answerEn": "No.",
+      "answerFa": "خیر."
+    },
+    "sources": [
+      {
+        "title": "NIDDK — Enlarged Prostate",
+        "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/prostate-problems/enlarged-prostate-benign-prostatic-hyperplasia"
+      }
+    ]
+  },
+  {
+    "id": "acute-bacterial-prostatitis",
+    "en": "Acute bacterial prostatitis",
+    "fa": "پروستاتیت باکتریایی حاد",
+    "system": "reproductive",
+    "scene": "reproductive",
+    "organIds": [
+      "prostate",
+      "bladder"
+    ],
+    "mechanismEn": "Bacterial infection provokes acute inflammation within the prostate. Swollen tissue and local irritation can make urination painful and obstruct outflow. This infectious form differs from chronic pelvic pain syndromes, which do not necessarily have a bacterial cause.",
+    "mechanismFa": "عفونت باکتریایی التهاب حاد درون پروستات ایجاد می‌کند. تورم بافت و تحریک موضعی می‌توانند دفع ادرار را دردناک و مسیر خروج را مسدود کنند. این نوع عفونی با سندرم‌های درد مزمن لگن که الزاماً علت باکتریایی ندارند متفاوت است.",
+    "visual": {
+      "mode": "infection",
+      "targetEn": "Prostatic tissue",
+      "targetFa": "بافت پروستات"
+    },
+    "stages": [
+      {
+        "en": "Bacteria infect prostate tissue",
+        "fa": "باکتری بافت پروستات را آلوده می‌کند"
+      },
+      {
+        "en": "Acute inflammation causes swelling",
+        "fa": "التهاب حاد تورم ایجاد می‌کند"
+      },
+      {
+        "en": "Urination becomes painful or difficult",
+        "fa": "ادرار کردن دردناک یا دشوار می‌شود"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "prostate",
+        "en": "Infected tissue becomes acutely inflamed.",
+        "fa": "بافت آلوده به‌طور حاد ملتهب می‌شود."
+      },
+      {
+        "organId": "bladder",
+        "en": "Prostatic swelling may impede bladder emptying.",
+        "fa": "تورم پروستات ممکن است تخلیهٔ مثانه را دشوار کند."
+      }
+    ],
+    "question": {
+      "en": "Are all prostatitis-like pain syndromes bacterial?",
+      "fa": "آیا همهٔ سندرم‌های درد مشابه پروستاتیت باکتریایی‌اند؟",
+      "answerEn": "No; chronic pelvic pain can be nonbacterial.",
+      "answerFa": "خیر؛ درد مزمن لگن می‌تواند غیرباکتریایی باشد."
+    },
+    "sources": [
+      {
+        "title": "NIDDK — Prostatitis",
+        "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/prostate-problems/prostatitis-inflammation-prostate"
+      }
+    ]
+  },
+  {
+    "id": "testicular-torsion",
+    "en": "Testicular torsion",
+    "fa": "پیچ‌خوردگی بیضه",
+    "system": "reproductive",
+    "scene": "reproductive",
+    "organIds": [
+      "testes"
+    ],
+    "mechanismEn": "Rotation of the spermatic cord first impairs venous drainage and can then compromise arterial inflow. Congestion and ischemia threaten testicular tissue. The extent of injury depends on both the degree and duration of twisting.",
+    "mechanismFa": "چرخش طناب اسپرماتیک ابتدا تخلیهٔ وریدی را مختل می‌کند و سپس می‌تواند ورودی شریانی را کاهش دهد. احتقان و ایسکمی بافت بیضه را تهدید می‌کنند. میزان آسیب هم به درجه و هم مدت پیچ‌خوردگی بستگی دارد.",
+    "visual": {
+      "mode": "obstruction",
+      "targetEn": "Spermatic cord vessels",
+      "targetFa": "عروق طناب اسپرماتیک"
+    },
+    "stages": [
+      {
+        "en": "The spermatic cord twists",
+        "fa": "طناب اسپرماتیک می‌پیچد"
+      },
+      {
+        "en": "Venous and arterial flow are compromised",
+        "fa": "جریان وریدی و شریانی مختل می‌شوند"
+      },
+      {
+        "en": "Testicular tissue becomes ischemic",
+        "fa": "بافت بیضه ایسکمیک می‌شود"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "testes",
+        "en": "Vascular compromise threatens oxygen delivery and tissue viability.",
+        "fa": "اختلال عروقی اکسیژن‌رسانی و زنده‌مانی بافت را تهدید می‌کند."
+      }
+    ],
+    "question": {
+      "en": "Which flow is often obstructed first?",
+      "fa": "کدام جریان اغلب زودتر مسدود می‌شود؟",
+      "answerEn": "Venous drainage.",
+      "answerFa": "تخلیهٔ وریدی."
+    },
+    "sources": [
+      {
+        "title": "NLM MeSH — Spermatic Cord Torsion",
+        "url": "https://meshb.nlm.nih.gov/record/ui?dcmsLinks=true&ui=D013086"
+      }
+    ]
+  },
+  {
+    "id": "psoriasis",
+    "en": "Psoriasis",
+    "fa": "پسوریازیس",
+    "system": "skin",
+    "scene": "skin",
+    "organIds": [
+      "upper-limb",
+      "lower-limb"
+    ],
+    "mechanismEn": "Immune activation accelerates epidermal cell turnover and sustains skin inflammation. Cells accumulate into thickened, scaly plaques instead of following normal renewal. Distribution and extent vary, and joint disease occurs only in a subset of affected people.",
+    "mechanismFa": "فعال شدن ایمنی گردش سلول‌های اپیدرم را تند و التهاب پوست را پایدار می‌کند. سلول‌ها به‌جای نوسازی طبیعی در پلاک‌های ضخیم و پوسته‌دار تجمع می‌یابند. محل و وسعت متفاوت است و بیماری مفصلی تنها در بخشی از افراد رخ می‌دهد.",
+    "visual": {
+      "mode": "overactivity",
+      "targetEn": "Epidermal turnover",
+      "targetFa": "نوسازی اپیدرم"
+    },
+    "stages": [
+      {
+        "en": "Immune signaling becomes overactive",
+        "fa": "پیام‌رسانی ایمنی بیش‌فعال می‌شود"
+      },
+      {
+        "en": "Epidermal cells multiply rapidly",
+        "fa": "سلول‌های اپیدرم سریع تکثیر می‌شوند"
+      },
+      {
+        "en": "Scaly plaques accumulate",
+        "fa": "پلاک‌های پوسته‌دار تجمع می‌یابند"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "upper-limb",
+        "en": "Skin over elbows or other arm areas can form plaques.",
+        "fa": "پوست روی آرنج یا نواحی دیگر دست ممکن است پلاک بسازد."
+      },
+      {
+        "organId": "lower-limb",
+        "en": "Skin over knees may develop inflammatory plaques.",
+        "fa": "پوست روی زانو ممکن است پلاک التهابی پیدا کند."
+      }
+    ],
+    "question": {
+      "en": "Does every person with psoriasis have arthritis?",
+      "fa": "آیا همهٔ افراد مبتلا به پسوریازیس آرتریت دارند؟",
+      "answerEn": "No; joint involvement affects a subset.",
+      "answerFa": "خیر؛ درگیری مفصل در بخشی از افراد رخ می‌دهد."
+    },
+    "sources": [
+      {
+        "title": "NIAMS — Psoriasis",
+        "url": "https://www.niams.nih.gov/health-topics/psoriasis"
+      }
+    ]
+  },
+  {
+    "id": "atopic-dermatitis",
+    "en": "Atopic dermatitis",
+    "fa": "درماتیت آتوپیک",
+    "system": "skin",
+    "scene": "skin",
+    "organIds": [
+      "upper-limb",
+      "lower-limb"
+    ],
+    "mechanismEn": "Skin barrier dysfunction and immune inflammation reinforce each other in atopic dermatitis. The surface loses moisture and becomes itchy; scratching can further damage it. Genetic and environmental influences interact, and the disease is not spread by ordinary contact.",
+    "mechanismFa": "اختلال سد پوستی و التهاب ایمنی در درماتیت آتوپیک یکدیگر را تقویت می‌کنند. سطح پوست رطوبت از دست می‌دهد و خارش‌دار می‌شود؛ خاراندن می‌تواند آسیب را بیشتر کند. عوامل ژنتیکی و محیطی تعامل دارند و بیماری با تماس معمول منتقل نمی‌شود.",
+    "visual": {
+      "mode": "leak",
+      "targetEn": "Epidermal barrier",
+      "targetFa": "سد اپیدرمی"
+    },
+    "stages": [
+      {
+        "en": "Barrier and immune regulation are disturbed",
+        "fa": "تنظیم سد و ایمنی مختل می‌شود"
+      },
+      {
+        "en": "Dryness and inflammation increase",
+        "fa": "خشکی و التهاب افزایش می‌یابند"
+      },
+      {
+        "en": "Scratching can worsen barrier damage",
+        "fa": "خاراندن می‌تواند آسیب سد را بدتر کند"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "upper-limb",
+        "en": "Arm skin can become dry, itchy, and inflamed.",
+        "fa": "پوست دست ممکن است خشک، خارش‌دار و ملتهب شود."
+      },
+      {
+        "organId": "lower-limb",
+        "en": "Leg skin may develop irritated or thickened areas.",
+        "fa": "پوست پا ممکن است نواحی تحریک‌شده یا ضخیم پیدا کند."
+      }
+    ],
+    "question": {
+      "en": "Can scratching reinforce the disease process?",
+      "fa": "آیا خاراندن می‌تواند فرایند بیماری را تقویت کند؟",
+      "answerEn": "Yes; it can further injure the skin barrier.",
+      "answerFa": "بله؛ می‌تواند سد پوستی را بیشتر آسیب بزند."
+    },
+    "sources": [
+      {
+        "title": "NIAMS — Atopic Dermatitis",
+        "url": "https://www.niams.nih.gov/health-topics/atopic-dermatitis"
+      }
+    ]
+  },
+  {
+    "id": "acne-vulgaris",
+    "en": "Acne vulgaris",
+    "fa": "آکنهٔ ولگاریس",
+    "system": "skin",
+    "scene": "skin",
+    "organIds": [
+      "head-region",
+      "thorax-region"
+    ],
+    "mechanismEn": "A hair follicle becomes plugged by retained keratinocytes and sebum. The altered follicular environment promotes bacterial activity and inflammation. Lesions range from comedones to inflammatory nodules; blackheads are dark because of surface oxidation rather than embedded dirt.",
+    "mechanismFa": "فولیکول مو با کراتینوسیت‌های باقی‌مانده و سبوم مسدود می‌شود. محیط تغییریافتهٔ فولیکول فعالیت باکتری و التهاب را تقویت می‌کند. ضایعات از کومدون تا ندول التهابی متغیرند؛ تیرگی سرسیاه ناشی از اکسیدشدن سطحی است، نه آلودگی محبوس.",
+    "visual": {
+      "mode": "obstruction",
+      "targetEn": "Pilosebaceous follicle",
+      "targetFa": "فولیکول پیلوسباسه"
+    },
+    "stages": [
+      {
+        "en": "Sebum and cells plug the follicle",
+        "fa": "سبوم و سلول‌ها فولیکول را می‌بندند"
+      },
+      {
+        "en": "Follicular inflammation develops",
+        "fa": "التهاب فولیکول ایجاد می‌شود"
+      },
+      {
+        "en": "Comedones or inflamed lesions appear",
+        "fa": "کومدون یا ضایعهٔ التهابی ظاهر می‌شود"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "head-region",
+        "en": "Facial pilosebaceous units may form comedones and pimples.",
+        "fa": "واحدهای پیلوسباسهٔ صورت ممکن است کومدون و جوش بسازند."
+      },
+      {
+        "organId": "thorax-region",
+        "en": "Chest or back follicles can also become inflamed.",
+        "fa": "فولیکول‌های سینه یا پشت نیز ممکن است ملتهب شوند."
+      }
+    ],
+    "question": {
+      "en": "Are blackheads dark because of dirt?",
+      "fa": "آیا سرسیاه به‌علت کثیفی تیره است؟",
+      "answerEn": "No; surface material darkens on exposure to air.",
+      "answerFa": "خیر؛ مواد سطحی در تماس با هوا تیره می‌شوند."
+    },
+    "sources": [
+      {
+        "title": "NIAMS — Acne",
+        "url": "https://www.niams.nih.gov/health-topics/acne"
+      }
+    ]
+  }
+]

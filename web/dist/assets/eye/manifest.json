@@ -1,0 +1,1039 @@
+{
+  "title": "Human Reference Atlas: left male eye v1.3",
+  "model": "hra-eye.glb",
+  "verifiedDate": "2026-10-27",
+  "version": "1.3",
+  "creationDate": "2024-06-15",
+  "sex": "male",
+  "laterality": "left",
+  "source": {
+    "library": "https://humanatlas.io/3d-reference-library",
+    "repository": "https://github.com/hubmapconsortium/hra-kg",
+    "verifiedUrl": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/main/digital-objects/ref-organ/eye-male-left/v1.3/raw/3d-vh-m-eye-l.glb",
+    "gitBlobSha1": "73672e123890c7c88350cd5e5291bffb4034b934",
+    "repositoryTreeSha1": "29888dcc5f32dae28c7a07c41171c822275360c3",
+    "sourceSha256": "a918173575ed1b6dbf3d90344a144940b7f055590f40e119de0ad43abee50c64",
+    "doi": "https://doi.org/10.48539/HBM769.RWTZ.963",
+    "authors": [
+      "Kristen Browne",
+      "Heidi Schlehlein"
+    ]
+  },
+  "license": {
+    "id": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "file": {
+    "bytes": 22431104,
+    "sha256": "c97d659d8b6a3a93b08006437c8f33f23534ce18a716853e820fee1f25901334",
+    "format": "glTF 2.0 binary",
+    "compression": "none",
+    "textures": 0,
+    "processing": "Original vertex colors exactly represent normalized 8-bit RGBA. Repacked them to normalized UINT8 with bit-identical float32 recovery verified. Geometry, normals, topology, materials, metadata and coordinates preserved."
+  },
+  "counts": {
+    "meshNodes": 23,
+    "nodes": 25,
+    "vertices": 737137,
+    "triangles": 346630,
+    "materials": 20
+  },
+  "bounds": {
+    "min": [
+      0.0242494419,
+      0.798058331,
+      0.07124965
+    ],
+    "max": [
+      0.0487054959,
+      0.822470367,
+      0.0969980061
+    ],
+    "center": [
+      0.036477468900000004,
+      0.810264349,
+      0.08412382805
+    ],
+    "size": [
+      0.024456053999999998,
+      0.02441203599999997,
+      0.02574835610000001
+    ]
+  },
+  "coordinates": {
+    "units": "metres",
+    "allNodeTransforms": "identity",
+    "orientation": {
+      "+Y": "superior",
+      "+Z": "anterior",
+      "+X": "temporal/lateral for this left eye"
+    },
+    "orientationEvidence": "Inferred from source anatomy: cornea lies anterior to fovea along +Z; upper palpebral conjunctiva has larger Y than lower; optic disc lies nasal to fovea along -X. No added rotation needed for Three.js Y-up. Recenter at globe or whole-asset bounds and apply uniform scale.",
+    "suggestedScale": 80
+  },
+  "limitations": [
+    "Twenty-three selectable mesh nodes, not 437 structures or a microscopic reconstruction.",
+    "No optic-nerve shaft, extraocular muscles, retinal ten-layer meshes, individual cell geometry, lacrimal drainage or full eyelid layers in this GLB.",
+    "Model metadata describes changes to muscles and a ciliary artery, but these are absent from this actual GLB; manifest enumerates the actual file.",
+    "Pupil mesh visualizes an aperture and must not be described as a solid anatomical tissue.",
+    "Materials use illustrative colors/transparency; geometry does not prove photorealistic material appearance.",
+    "Male left-eye reference; do not claim a contralateral or sex-specific original model when mirroring for visualization."
+  ],
+  "meshes": [
+    {
+      "nodeIndex": 1,
+      "meshIndex": 0,
+      "nodeName": "VH_M_retina_L",
+      "label": "Left retina",
+      "ontologyId": "FMA:58303",
+      "bounds": {
+        "min": [
+          0.0254594311,
+          0.7992419,
+          0.0725363
+        ],
+        "max": [
+          0.04734734,
+          0.8212361,
+          0.0909508839
+        ],
+        "center": [
+          0.03640338555,
+          0.8102389999999999,
+          0.08174359195
+        ]
+      },
+      "vertices": 21561,
+      "triangles": 10778,
+      "materialIndices": [
+        0
+      ],
+      "children": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "nodeIndex": 2,
+      "meshIndex": 1,
+      "nodeName": "VH_M_fovea_L",
+      "label": "Left fovea centralis",
+      "ontologyId": "FMA:58663",
+      "bounds": {
+        "min": [
+          0.03597016,
+          0.809391737,
+          0.0728267357
+        ],
+        "max": [
+          0.0370516926,
+          0.810432553,
+          0.0733022243
+        ],
+        "center": [
+          0.036510926299999996,
+          0.809912145,
+          0.07306448
+        ]
+      },
+      "vertices": 482,
+      "triangles": 226,
+      "materialIndices": [
+        1
+      ],
+      "children": []
+    },
+    {
+      "nodeIndex": 3,
+      "meshIndex": 2,
+      "nodeName": "VH_M_macula_lutea_L",
+      "label": "Left macula lutea",
+      "ontologyId": "FMA:58639",
+      "bounds": {
+        "min": [
+          0.0343671441,
+          0.8078142,
+          0.07287094
+        ],
+        "max": [
+          0.03825303,
+          0.8116098,
+          0.07355197
+        ],
+        "center": [
+          0.036310087049999995,
+          0.809712,
+          0.073211455
+        ]
+      },
+      "vertices": 4594,
+      "triangles": 2224,
+      "materialIndices": [
+        2
+      ],
+      "children": []
+    },
+    {
+      "nodeIndex": 4,
+      "meshIndex": 3,
+      "nodeName": "VH_M_optic_disc_L",
+      "label": "Left optic disc",
+      "ontologyId": "FMA:58636",
+      "bounds": {
+        "min": [
+          0.0316575728,
+          0.8089352,
+          0.07282008
+        ],
+        "max": [
+          0.0340649858,
+          0.8116019,
+          0.07407098
+        ],
+        "center": [
+          0.032861279300000004,
+          0.81026855,
+          0.07344553
+        ]
+      },
+      "vertices": 24700,
+      "triangles": 12418,
+      "materialIndices": [
+        0
+      ],
+      "children": []
+    },
+    {
+      "nodeIndex": 6,
+      "meshIndex": 4,
+      "nodeName": "VH_M_palpebral_conjunctiva_of_upper_eyelid_L",
+      "label": "Palpebral conjunctiva of left upper eyelid",
+      "ontologyId": "FMA:223078",
+      "bounds": {
+        "min": [
+          0.02835468,
+          0.8105046,
+          0.09187378
+        ],
+        "max": [
+          0.0457631759,
+          0.8187558,
+          0.0968333855
+        ],
+        "center": [
+          0.03705892795,
+          0.8146302000000001,
+          0.09435358275
+        ]
+      },
+      "vertices": 17964,
+      "triangles": 8984,
+      "materialIndices": [
+        3
+      ],
+      "children": []
+    },
+    {
+      "nodeIndex": 7,
+      "meshIndex": 5,
+      "nodeName": "VH_M_palpebral_conjunctiva_of_lower_eyelid_L",
+      "label": "Palpebral conjunctiva of left lower eyelid",
+      "ontologyId": "FMA:223075",
+      "bounds": {
+        "min": [
+          0.0281433854,
+          0.8014192,
+          0.09194134
+        ],
+        "max": [
+          0.04596097,
+          0.810812533,
+          0.0969980061
+        ],
+        "center": [
+          0.037052177699999994,
+          0.8061158665,
+          0.09446967305000001
+        ]
+      },
+      "vertices": 17386,
+      "triangles": 8694,
+      "materialIndices": [
+        3
+      ],
+      "children": []
+    },
+    {
+      "nodeIndex": 8,
+      "meshIndex": 6,
+      "nodeName": "VH_M_vitreous_humor_L",
+      "label": "Humor of left vitreous body",
+      "ontologyId": "FMA:261238",
+      "bounds": {
+        "min": [
+          0.0263000652,
+          0.7997725,
+          0.0728196
+        ],
+        "max": [
+          0.0473389179,
+          0.820844233,
+          0.0911508352
+        ],
+        "center": [
+          0.03681949155,
+          0.8103083664999999,
+          0.0819852176
+        ]
+      },
+      "vertices": 74911,
+      "triangles": 37464,
+      "materialIndices": [
+        4
+      ],
+      "children": []
+    },
+    {
+      "nodeIndex": 9,
+      "meshIndex": 7,
+      "nodeName": "VH_M_cornea_L",
+      "label": "Left cornea",
+      "ontologyId": "FMA:58240",
+      "bounds": {
+        "min": [
+          0.0310598835,
+          0.8044777,
+          0.09253672
+        ],
+        "max": [
+          0.0432237461,
+          0.816735,
+          0.09628715
+        ],
+        "center": [
+          0.0371418148,
+          0.81060635,
+          0.094411935
+        ]
+      },
+      "vertices": 19572,
+      "triangles": 9788,
+      "materialIndices": [
+        5
+      ],
+      "children": []
+    },
+    {
+      "nodeIndex": 10,
+      "meshIndex": 8,
+      "nodeName": "VH_M_bulbar_conjunctiva_L",
+      "label": "Left bulbar conjunctiva",
+      "ontologyId": "FMA:59029",
+      "bounds": {
+        "min": [
+          0.02837063,
+          0.8015103,
+          0.09137233
+        ],
+        "max": [
+          0.0458954461,
+          0.818857431,
+          0.0937874
+        ],
+        "center": [
+          0.03713303805,
+          0.8101838655,
+          0.09257986500000001
+        ]
+      },
+      "vertices": 32111,
+      "triangles": 16062,
+      "materialIndices": [
+        6
+      ],
+      "children": []
+    },
+    {
+      "nodeIndex": 11,
+      "meshIndex": 9,
+      "nodeName": "VH_M_iris_L",
+      "label": "Left iris",
+      "ontologyId": "FMA:58237",
+      "bounds": {
+        "min": [
+          0.0317119174,
+          0.8051277,
+          0.0918720961
+        ],
+        "max": [
+          0.0421956144,
+          0.815612,
+          0.09317713
+        ],
+        "center": [
+          0.0369537659,
+          0.8103698500000001,
+          0.09252461305
+        ]
+      },
+      "vertices": 65659,
+      "triangles": 32829,
+      "materialIndices": [
+        7
+      ],
+      "children": []
+    },
+    {
+      "nodeIndex": 12,
+      "meshIndex": 10,
+      "nodeName": "VH_M_trabecular_meshwork_L",
+      "label": "eye trabecular meshwork",
+      "ontologyId": "UBERON:0005969",
+      "bounds": {
+        "min": [
+          0.03154302,
+          0.8050461,
+          0.0919860452
+        ],
+        "max": [
+          0.0424772426,
+          0.8159088,
+          0.0926762447
+        ],
+        "center": [
+          0.0370101313,
+          0.81047745,
+          0.09233114495
+        ]
+      },
+      "vertices": 49075,
+      "triangles": 24552,
+      "materialIndices": [
+        8
+      ],
+      "children": []
+    },
+    {
+      "nodeIndex": 13,
+      "meshIndex": 11,
+      "nodeName": "VH_M_ciliary_body_L",
+      "label": "Left ciliary body",
+      "ontologyId": "FMA:58297",
+      "bounds": {
+        "min": [
+          0.0294491556,
+          0.8030687,
+          0.09018797
+        ],
+        "max": [
+          0.0444751568,
+          0.8180813,
+          0.09230396
+        ],
+        "center": [
+          0.0369621562,
+          0.810575,
+          0.09124596500000001
+        ]
+      },
+      "vertices": 31768,
+      "triangles": 15886,
+      "materialIndices": [
+        9
+      ],
+      "children": [
+        14
+      ]
+    },
+    {
+      "nodeIndex": 14,
+      "meshIndex": 12,
+      "nodeName": "VH_M_ciliary_muscle_L",
+      "label": "Left ciliary muscle",
+      "ontologyId": "FMA:49153",
+      "bounds": {
+        "min": [
+          0.029605452,
+          0.802976966,
+          0.0904594
+        ],
+        "max": [
+          0.0444947667,
+          0.817882955,
+          0.09242549
+        ],
+        "center": [
+          0.03705010935,
+          0.8104299605,
+          0.091442445
+        ]
+      },
+      "vertices": 112812,
+      "triangles": 54614,
+      "materialIndices": [
+        9
+      ],
+      "children": []
+    },
+    {
+      "nodeIndex": 15,
+      "meshIndex": 13,
+      "nodeName": "VH_M_aqueous_humor_L",
+      "label": "Aqueous humor of left eyeball",
+      "ontologyId": "FMA:58821",
+      "bounds": {
+        "min": [
+          0.0319549069,
+          0.8051492,
+          0.0919256359
+        ],
+        "max": [
+          0.04197369,
+          0.8158406,
+          0.09513733
+        ],
+        "center": [
+          0.03696429845,
+          0.8104949,
+          0.09353148295
+        ]
+      },
+      "vertices": 11395,
+      "triangles": 5697,
+      "materialIndices": [
+        10
+      ],
+      "children": []
+    },
+    {
+      "nodeIndex": 16,
+      "meshIndex": 14,
+      "nodeName": "VH_M_schlemms_canal_L",
+      "label": "Left scleral venous sinus",
+      "ontologyId": "FMA:51875",
+      "bounds": {
+        "min": [
+          0.031759534,
+          0.8050946,
+          0.09219225
+        ],
+        "max": [
+          0.0423342362,
+          0.8156621,
+          0.09268514
+        ],
+        "center": [
+          0.037046885099999996,
+          0.8103783499999999,
+          0.092438695
+        ]
+      },
+      "vertices": 50451,
+      "triangles": 25232,
+      "materialIndices": [
+        11
+      ],
+      "children": []
+    },
+    {
+      "nodeIndex": 17,
+      "meshIndex": 15,
+      "nodeName": "VH_M_lens_L",
+      "label": "Left lens",
+      "ontologyId": "FMA:58243",
+      "bounds": {
+        "min": [
+          0.0330853052,
+          0.80641675,
+          0.08948999
+        ],
+        "max": [
+          0.0408067927,
+          0.8143301,
+          0.0932812542
+        ],
+        "center": [
+          0.03694604895,
+          0.810373425,
+          0.09138562210000001
+        ]
+      },
+      "vertices": 3368,
+      "triangles": 1684,
+      "materialIndices": [
+        12
+      ],
+      "children": []
+    },
+    {
+      "nodeIndex": 18,
+      "meshIndex": 16,
+      "nodeName": "VH_M_corneo_scleral_junction_L",
+      "label": "Left corneoscleral junction",
+      "ontologyId": "FMA:58344",
+      "bounds": {
+        "min": [
+          0.03104119,
+          0.804486036,
+          0.0924648643
+        ],
+        "max": [
+          0.04323992,
+          0.816755533,
+          0.093821466
+        ],
+        "center": [
+          0.037140555,
+          0.8106207845,
+          0.09314316515000001
+        ]
+      },
+      "vertices": 9855,
+      "triangles": 4928,
+      "materialIndices": [
+        13
+      ],
+      "children": []
+    },
+    {
+      "nodeIndex": 19,
+      "meshIndex": 17,
+      "nodeName": "VH_M_ora_serrata_of_retina_L",
+      "label": "Left ora serrata",
+      "ontologyId": "FMA:58602",
+      "bounds": {
+        "min": [
+          0.0293800011,
+          0.802978337,
+          0.09024844
+        ],
+        "max": [
+          0.0446038172,
+          0.8182123,
+          0.09113668
+        ],
+        "center": [
+          0.03699190915,
+          0.8105953185,
+          0.09069256
+        ]
+      },
+      "vertices": 30272,
+      "triangles": 13326,
+      "materialIndices": [
+        14
+      ],
+      "children": []
+    },
+    {
+      "nodeIndex": 20,
+      "meshIndex": 18,
+      "nodeName": "VH_M_suspensory_ligament_of_lens_L",
+      "label": "Suspensory ligament of left lens",
+      "ontologyId": "FMA:58840",
+      "bounds": {
+        "min": [
+          0.0296082329,
+          0.803221,
+          0.0902677551
+        ],
+        "max": [
+          0.044391375,
+          0.818012655,
+          0.09197552
+        ],
+        "center": [
+          0.03699980395,
+          0.8106168275,
+          0.09112163755
+        ]
+      },
+      "vertices": 31366,
+      "triangles": 10456,
+      "materialIndices": [
+        15
+      ],
+      "children": []
+    },
+    {
+      "nodeIndex": 21,
+      "meshIndex": 19,
+      "nodeName": "VH_M_ciliary_processes_L",
+      "label": "ciliary processes",
+      "ontologyId": "UBERON:0010427",
+      "bounds": {
+        "min": [
+          0.0305188354,
+          0.8042134,
+          0.0905810148
+        ],
+        "max": [
+          0.04344738,
+          0.817085266,
+          0.09196667
+        ],
+        "center": [
+          0.036983107700000004,
+          0.810649333,
+          0.0912738424
+        ]
+      },
+      "vertices": 76608,
+      "triangles": 25536,
+      "materialIndices": [
+        16
+      ],
+      "children": []
+    },
+    {
+      "nodeIndex": 22,
+      "meshIndex": 20,
+      "nodeName": "VH_M_pupil_L",
+      "label": "left pupil",
+      "ontologyId": "UBERON:0010223",
+      "bounds": {
+        "min": [
+          0.03536967,
+          0.8087573,
+          0.09316799
+        ],
+        "max": [
+          0.03857008,
+          0.811957359,
+          0.0933121443
+        ],
+        "center": [
+          0.036969875,
+          0.8103573295,
+          0.09324006715
+        ]
+      },
+      "vertices": 1977,
+      "triangles": 960,
+      "materialIndices": [
+        17
+      ],
+      "children": []
+    },
+    {
+      "nodeIndex": 23,
+      "meshIndex": 21,
+      "nodeName": "VH_M_optic_choroid_L",
+      "label": "Left choroid",
+      "ontologyId": "FMA:58300",
+      "bounds": {
+        "min": [
+          0.0252812076,
+          0.7990707,
+          0.0723350644
+        ],
+        "max": [
+          0.047644902,
+          0.8213946,
+          0.09147636
+        ],
+        "center": [
+          0.036463054800000005,
+          0.81023265,
+          0.08190571220000001
+        ]
+      },
+      "vertices": 24867,
+      "triangles": 12100,
+      "materialIndices": [
+        18
+      ],
+      "children": []
+    },
+    {
+      "nodeIndex": 24,
+      "meshIndex": 22,
+      "nodeName": "VH_M_sclera_L",
+      "label": "Left sclera",
+      "ontologyId": "FMA:58272",
+      "bounds": {
+        "min": [
+          0.0242494419,
+          0.798058331,
+          0.07124965
+        ],
+        "max": [
+          0.0487054959,
+          0.822470367,
+          0.09376936
+        ],
+        "center": [
+          0.036477468900000004,
+          0.810264349,
+          0.082509505
+        ]
+      },
+      "vertices": 24383,
+      "triangles": 12192,
+      "materialIndices": [
+        19
+      ],
+      "children": []
+    }
+  ],
+  "materials": [
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          1.0,
+          0.8796,
+          0.0253,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.2581639
+      },
+      "name": "pasted__retina_mat"
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.132,
+          0.116101258,
+          0.00329999672,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.2581639
+      },
+      "name": "pasted__fovea_mat"
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.42,
+          0.3694131,
+          0.01049999,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.2581639
+      },
+      "name": "pasted__macula_mat"
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.8352,
+          0.7372,
+          0.6705,
+          0.193939388
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.249303535
+      },
+      "alphaMode": "BLEND",
+      "name": "pasted__pasted__pasted__pasted__conjunctiva_Mat2"
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9103139,
+          0.9103139,
+          0.9103139,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.2581639
+      },
+      "name": "eye_edits_012042:humor_mat1"
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.412665,
+          0.540975749,
+          0.615,
+          0.278787851
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.2581639
+      },
+      "alphaMode": "BLEND",
+      "name": "eye_edits_012043:Cornea_mat"
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.8352,
+          0.7372,
+          0.6705,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.249303535
+      },
+      "name": "eye_edits_012043:Bone_Mat"
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.048,
+          0.0164324623,
+          0.003647999,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.2581639
+      },
+      "name": "pasted__iris_mat"
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.6078,
+          0.8754,
+          1.0,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.249303535
+      },
+      "name": "eye_edits_012042:meniscus_mat"
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.7843,
+          0.4767,
+          0.4922,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.249303535
+      },
+      "name": "eye_edits_012042:lung_mat"
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.9103139,
+          0.9103139,
+          0.9103139,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.2581639
+      },
+      "name": "pasted__humours_mat"
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.0352,
+          0.1333,
+          0.6666,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.249303535
+      },
+      "name": "eye_edits_012042:Skin_Mat"
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.511999965,
+          1.0,
+          1.0,
+          0.5030303
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.2581639
+      },
+      "alphaMode": "BLEND",
+      "name": "eye_edits_012042:lens2"
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.3198,
+          0.5070011,
+          0.615,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.2581639
+      },
+      "name": "eye_edits_012042:limbus1"
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.21,
+          0.21,
+          0.0,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.2581639
+      },
+      "name": "eye_edits_012042:Ora_serrata_Mat"
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.048,
+          0.0164324623,
+          0.003647999,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.2581639
+      },
+      "name": "eye_edits_012042:iris_mat1"
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.973,
+          0.5251227,
+          0.443687975,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.249303535
+      },
+      "name": "eye_edits_012042:brain_mat1"
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.2581639
+      },
+      "name": "pasted__pupil_mat"
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.919,
+          0.419716477,
+          0.160825014,
+          1.0
+        ],
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.2581639
+      },
+      "name": "pasted__choroid_mat"
+    },
+    {
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.0,
+        "roughnessFactor": 0.207408592
+      },
+      "name": "eye_edits_012046:Eyeball_Mat"
+    }
+  ]
+}

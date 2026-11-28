@@ -1,0 +1,10 @@
+{
+  "archive": "unity/Build/Brain-Atlas-Mac.zip",
+  "sha256": "2a5a22d9d6b7372a61ac8cd5e385ef8ce6c52e636642221877eddcee9974a519",
+  "bytes": 71370381,
+  "app": "unity/Build/Brain Atlas.app",
+  "architecture": "x86_64 arm64",
+  "localCodeSignatureVerified": true,
+  "notarized": false,
+  "anatomyValidation": "anatomy-validation.json"
+}

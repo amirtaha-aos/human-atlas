@@ -1,0 +1,18 @@
+{
+  "language": "en",
+  "englishOnly": true,
+  "runtimeMainScreenObserved": true,
+  "runtimeGpu": "Apple M3 / Metal",
+  "font": "Embedded OFL Vazirmatn Latin glyphs / TextCore SDF",
+  "geometryIds": 437,
+  "chapters": 7,
+  "subgroups": 27,
+  "englishMetadataFieldsChecked": [
+    "en",
+    "descriptionEn",
+    "functionEn"
+  ],
+  "persianCharactersInEnglishMetadata": 0,
+  "coordinateInteractionTest": "Native computer control returned noWindowsAvailable; search and bench mouse interaction were not visually verified in this run",
+  "anatomyAndBenchLogic": "anatomy-validation.json"
+}

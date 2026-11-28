@@ -1,0 +1,26 @@
+{
+  "name": "human-anatomy-atlas",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate-body.mjs",
+    "content": "python3 scripts/build-body-content.py && python3 scripts/enrich-body-content.py",
+    "serve": "python3 -m http.server 8766 --bind 127.0.0.1 --directory dist",
+    "validate:organs": "node scripts/validate-organs.mjs",
+    "organs": "python3 scripts/build-organ-catalog.py",
+    "validate:controls": "node scripts/validate-controls.mjs",
+    "validate:integration": "node scripts/validate-integration.mjs",
+    "validate:eye": "node scripts/validate-eye.mjs",
+    "eye": "python3 scripts/build-eye-content.py",
+    "learning": "python3 scripts/build-learning.py",
+    "validate:learning": "node scripts/validate-learning.mjs",
+    "validate:learning:3d": "node scripts/validate-learning-3d.mjs",
+    "validate:learning:runtime": "node --expose-gc scripts/validate-learning-runtime.mjs",
+    "learning:assets": "python3 scripts/build-learning-assets.py",
+    "validate:brain:rendering": "node scripts/validate-brain-rendering.mjs",
+    "validate:brain:runtime": "node scripts/validate-brain-runtime.mjs",
+    "validate:dissection": "node scripts/validate-dissection.mjs",
+    "validate:dissection:drag": "node scripts/validate-dissection-drag.mjs",
+    "validate:brain:class": "node scripts/validate-brain-class.mjs"
+  }
+}

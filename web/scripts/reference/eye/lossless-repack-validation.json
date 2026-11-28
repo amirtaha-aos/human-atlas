@@ -1,0 +1,171 @@
+{
+  "sourceBytes": 27462616,
+  "outputBytes": 22431104,
+  "sourceSha256": "a918173575ed1b6dbf3d90344a144940b7f055590f40e119de0ad43abee50c64",
+  "outputSha256": "c97d659d8b6a3a93b08006437c8f33f23534ce18a716853e820fee1f25901334",
+  "identicalTriangleAttributeSequences": true,
+  "vertexColorsDecodeBitIdenticallyToSourceFloat32": true,
+  "meshes": [
+    {
+      "mesh": "VH_M_retina_L",
+      "originalVertices": 21561,
+      "deduplicatedVertices": 21561,
+      "triangles": 10778,
+      "triangleAttributeSha256": "35a7dc09c78fd18ed978f21112f550fee5ef176a780b955fb82ac66f5801f6ee"
+    },
+    {
+      "mesh": "VH_M_fovea_L",
+      "originalVertices": 482,
+      "deduplicatedVertices": 482,
+      "triangles": 226,
+      "triangleAttributeSha256": "015b7fa188fa3f8600bf88709bb32a1563c65a65aff17ebf6bc5ce0fe99f7fef"
+    },
+    {
+      "mesh": "VH_M_macula_lutea_L",
+      "originalVertices": 4594,
+      "deduplicatedVertices": 4594,
+      "triangles": 2224,
+      "triangleAttributeSha256": "a47b48ab7d717635ee232d838ffa48aec0a1efd0bd70c907ae1ce0ca4087ffd1"
+    },
+    {
+      "mesh": "VH_M_optic_disc_L",
+      "originalVertices": 24700,
+      "deduplicatedVertices": 24700,
+      "triangles": 12418,
+      "triangleAttributeSha256": "c8184503f70c5e75789407f40a9a48b8296317bbf018378f1776f98aa7a73b94"
+    },
+    {
+      "mesh": "VH_M_palpebral_conjunctiva_of_upper_eyelid_L",
+      "originalVertices": 17964,
+      "deduplicatedVertices": 17964,
+      "triangles": 8984,
+      "triangleAttributeSha256": "f9f282d1b50ae61af52d836f1373adef1f14333e516f73267c490c176e7d93cb"
+    },
+    {
+      "mesh": "VH_M_palpebral_conjunctiva_of_lower_eyelid_L",
+      "originalVertices": 17386,
+      "deduplicatedVertices": 17386,
+      "triangles": 8694,
+      "triangleAttributeSha256": "2a315108522e6a9e15386b48b63dec1e87efb899d7dc5bce2de8a0d68d4a4df5"
+    },
+    {
+      "mesh": "VH_M_vitreous_humor_L",
+      "originalVertices": 74911,
+      "deduplicatedVertices": 74911,
+      "triangles": 37464,
+      "triangleAttributeSha256": "06d55dfb8825e24b049eaa949ca82f8f2193e0022a6c7d107fe225650ac8a83b"
+    },
+    {
+      "mesh": "VH_M_cornea_L",
+      "originalVertices": 19572,
+      "deduplicatedVertices": 19572,
+      "triangles": 9788,
+      "triangleAttributeSha256": "16e932608827b6d705871c1c390c3664a9b0a7abf880b6ee044fbf2b9fb85eb9"
+    },
+    {
+      "mesh": "VH_M_bulbar_conjunctiva_L",
+      "originalVertices": 32111,
+      "deduplicatedVertices": 32111,
+      "triangles": 16062,
+      "triangleAttributeSha256": "a4242e00afb317721c8a930fedc2acbab4728c8b7c34eb07cdd1859eeee2a4e2"
+    },
+    {
+      "mesh": "VH_M_iris_L",
+      "originalVertices": 65660,
+      "deduplicatedVertices": 65659,
+      "triangles": 32829,
+      "triangleAttributeSha256": "40f54ed80db896a4719e8f09afb0671f11573bdaf92d3ef91c2c8a359ffad1b5"
+    },
+    {
+      "mesh": "VH_M_trabecular_meshwork_L",
+      "originalVertices": 49075,
+      "deduplicatedVertices": 49075,
+      "triangles": 24552,
+      "triangleAttributeSha256": "949d8352756788ac398ec3381fc6f3b6e11c97e22601cbfeb0ef0b8b6111b741"
+    },
+    {
+      "mesh": "VH_M_ciliary_body_L",
+      "originalVertices": 31768,
+      "deduplicatedVertices": 31768,
+      "triangles": 15886,
+      "triangleAttributeSha256": "c4d9cea600ef4fdf27ea3c5a7dcc33f7356d1fcf41048bd8fafa785c3a7cc429"
+    },
+    {
+      "mesh": "VH_M_ciliary_muscle_L",
+      "originalVertices": 112813,
+      "deduplicatedVertices": 112812,
+      "triangles": 54614,
+      "triangleAttributeSha256": "973b4b5befe458ad393fe9c84fafc8552899ee3ae0fb3bd7592c394152d454fe"
+    },
+    {
+      "mesh": "VH_M_aqueous_humor_L",
+      "originalVertices": 11395,
+      "deduplicatedVertices": 11395,
+      "triangles": 5697,
+      "triangleAttributeSha256": "0de2853a5690fe2badb541f6ba14fbafff895a95ae06c2d211c6c8b9f63459f8"
+    },
+    {
+      "mesh": "VH_M_schlemms_canal_L",
+      "originalVertices": 50451,
+      "deduplicatedVertices": 50451,
+      "triangles": 25232,
+      "triangleAttributeSha256": "83cf1ed337c63f861c1334f7a1d6e1e59a18a92df09657927231c7aeae90e103"
+    },
+    {
+      "mesh": "VH_M_lens_L",
+      "originalVertices": 3368,
+      "deduplicatedVertices": 3368,
+      "triangles": 1684,
+      "triangleAttributeSha256": "75217eaca45a85f3e1146696875aaf7553fc5808df2630d913667062f7f072bc"
+    },
+    {
+      "mesh": "VH_M_corneo_scleral_junction_L",
+      "originalVertices": 9855,
+      "deduplicatedVertices": 9855,
+      "triangles": 4928,
+      "triangleAttributeSha256": "5bc660da0615099edec3c309779128fbf6d5a204c5294087abc4c9d7578b08cf"
+    },
+    {
+      "mesh": "VH_M_ora_serrata_of_retina_L",
+      "originalVertices": 30273,
+      "deduplicatedVertices": 30272,
+      "triangles": 13326,
+      "triangleAttributeSha256": "080f6d1fcb8d39132d1c2ff1d2e7a530d1d6f4ec28e9f8a036d0bf1307475985"
+    },
+    {
+      "mesh": "VH_M_suspensory_ligament_of_lens_L",
+      "originalVertices": 31366,
+      "deduplicatedVertices": 31366,
+      "triangles": 10456,
+      "triangleAttributeSha256": "68ce28247f6850bc53a237d0f82702456190ca10640150f76a736f2443c5ae23"
+    },
+    {
+      "mesh": "VH_M_ciliary_processes_L",
+      "originalVertices": 76608,
+      "deduplicatedVertices": 76608,
+      "triangles": 25536,
+      "triangleAttributeSha256": "ba91df421862e41010bbd778f1ec044fbc1f81ebb0127531654a182d24117bdb"
+    },
+    {
+      "mesh": "VH_M_pupil_L",
+      "originalVertices": 1977,
+      "deduplicatedVertices": 1977,
+      "triangles": 960,
+      "triangleAttributeSha256": "652e6c432030cb5f3fa1a4e49bc7782e7e169258ff5ccd0d8a2108100ffc9782"
+    },
+    {
+      "mesh": "VH_M_optic_choroid_L",
+      "originalVertices": 24867,
+      "deduplicatedVertices": 24867,
+      "triangles": 12100,
+      "triangleAttributeSha256": "9d14ea0e42bf585f4778f1a345f7b429443492e7fe101bb3aaf6a351a4468c6d"
+    },
+    {
+      "mesh": "VH_M_sclera_L",
+      "originalVertices": 24383,
+      "deduplicatedVertices": 24383,
+      "triangles": 12192,
+      "triangleAttributeSha256": "58a9a6b4c35c12f784d092660c69f144d1ab4eb0d65d8c3340f82c2eb72c23c7"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-02",
+  "passed": true,
+  "bufferCases": 315,
+  "dynamicDpr": true,
+  "fractionalViewport": true,
+  "pinchZoom": true,
+  "gpuLimits": true,
+  "idleRenderingStops": true,
+  "hiddenRenderingStops": true,
+  "shadowFrustumContainsGeometry": true,
+  "sourceVerticesPreserved": true,
+  "browserVisualQA": "Unavailable: Local browser use is disabled. These are sizing/lifecycle and geometry tests, not screenshot or GPU output validation."
+}

@@ -1,0 +1,14 @@
+Human Atlas — native Mac and Quest brain atlas
+
+Brain geometry: Z-Anatomy contributors; BodyParts3D / Database Center for Life Science (DBCLS).
+Source assembly: https://github.com/itayinbarr/brainproject
+Brain geometry license: Creative Commons Attribution-ShareAlike 4.0.
+437 anatomical IDs and 1,383,522 source triangles retained.
+Changes: source coordinate registration for Unity, anatomical ID grouping, tissue materials,
+English educational interface, chapter layouts and interactive dissection.
+Reference microstructure is not encoded; no synthetic microscopic geometry was added.
+See the accompanying brain license and provenance documents.
+
+Vazirmatn font: Copyright the Vazirmatn Project Authors.
+https://github.com/rastikerdar/vazirmatn
+SIL Open Font License 1.1; see Vazirmatn-OFL.txt.

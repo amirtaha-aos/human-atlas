@@ -1,0 +1,39 @@
+name: Validate source and web atlas
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source-and-web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.13'
+      - name: Verify repository hygiene and documentation
+        run: python3 scripts/verify-repository.py
+      - name: Validate body, organs and integration
+        working-directory: web
+        run: |
+          npm run validate
+          npm run validate:organs
+          npm run validate:controls
+          npm run validate:integration
+      - name: Validate eye, learning and brain interactions
+        working-directory: web
+        run: |
+          npm run validate:eye
+          npm run validate:learning
+          npm run validate:learning:3d
+          npm run validate:brain:rendering
+          npm run validate:dissection
+          npm run validate:dissection:drag
+          npm run validate:brain:class
+          node scripts/validate-quest-app.mjs

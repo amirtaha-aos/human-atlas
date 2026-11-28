@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "topics": 141,
+  "groups": 20,
+  "sources": 32,
+  "referenceMeshes": 23,
+  "geometryTopics": 47,
+  "schematicViews": {
+    "retina": 13,
+    "cornea": 5,
+    "cells": 7
+  },
+  "schematicMeshes": 267,
+  "modelBytes": 22431104,
+  "bilingualFieldsValidated": true,
+  "parentLinksValidated": true
+}

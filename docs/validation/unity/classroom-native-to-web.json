@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "existingWebStudentCode": true,
+  "nativeCiphertextDeliveredAndDecrypted": true,
+  "selectedIds": [
+    220,
+    221
+  ],
+  "loopbackOnly": true,
+  "publicBrokerReachabilityVerified": false
+}

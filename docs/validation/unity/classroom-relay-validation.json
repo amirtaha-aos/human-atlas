@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "transport": "MQTT 3.1.1 / loopback WS / AES-128-GCM",
+  "selfTestOnly": true,
+  "loopback": true,
+  "publicBrokerReachabilityVerified": false
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Z-Anatomy / BodyParts3D source geometry, via nqwrc/3d-anatomy",
+    "url": "https://github.com/nqwrc/3d-anatomy",
+    "scope": "Geometry and English source names; not certification of Persian translations."
+  },
+  {
+    "title": "BodyParts3D anatomical database",
+    "url": "https://lifesciencedb.jp/bp3d/",
+    "scope": "Source anatomical segmentation."
+  },
+  {
+    "title": "OpenStax Anatomy and Physiology 2e",
+    "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+    "scope": "General educational anatomy reference; not a claim that every mesh has been individually verified."
+  },
+  {
+    "title": "Neuroanatomy, Cerebral Cortex — NCBI Bookshelf",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK537247/",
+    "scope": "Brain metadata carried forward from the brain atlas."
+  },
+  {
+    "title": "Editorial coverage note",
+    "url": "",
+    "scope": "Structure and muscle descriptions are concise educational summaries. coverage=system supplies general system context; family supplies class-level context; muscle supplies whole-muscle function even for subdivisions. translationStatus=lexical means dictionary-assisted naming, not professionally verified Persian nomenclature."
+  }
+]

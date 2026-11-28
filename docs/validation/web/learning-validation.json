@@ -1,0 +1,24 @@
+{
+  "release": "20261028d",
+  "passed": true,
+  "processes": 11,
+  "diseases": 100,
+  "organLessons": 38,
+  "anatomyTopics": 3337,
+  "sourceURLs": 112,
+  "rendering": "WebGL 3D anatomical geometry with qualitative educational overlays",
+  "systems": {
+    "cardio": 12,
+    "respiratory": 10,
+    "digestive": 18,
+    "renal": 10,
+    "neuro": 12,
+    "eye": 10,
+    "endocrine": 10,
+    "immune": 6,
+    "musculoskeletal": 6,
+    "reproductive": 3,
+    "skin": 3
+  },
+  "bilingualComplete": true
+}

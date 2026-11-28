@@ -1,0 +1,1727 @@
+{
+  "title": "ASCT+B eye v1.5 raw source audit",
+  "version": "1.5",
+  "date": "2026-06-15",
+  "verifiedDate": "2026-10-27",
+  "url": "https://raw.githubusercontent.com/hubmapconsortium/hra-kg/main/digital-objects/asct-b/eye/v1.5/raw/asct-b-vh-eye.csv",
+  "doi": "https://doi.org/10.48539/HBM564.BKPQ.873",
+  "license": "CC BY 4.0",
+  "dataRows": 64,
+  "columns": 141,
+  "portalPublishedCounts": {
+    "anatomicalStructures": 47,
+    "cellTypes": 36,
+    "biomarkers": 154,
+    "source": "https://humanatlas.io/asctb-tables"
+  },
+  "rawDistinctSourceNameCounts": {
+    "AS": 46,
+    "CT": 37,
+    "BGene": 61,
+    "BProtein": 101,
+    "BProteoform": 7,
+    "BLipid": 10,
+    "BMetabolites": 11
+  },
+  "rawDistinctOntologyIdCounts": {
+    "AS": 39,
+    "CT": 34,
+    "BGene": 60,
+    "BProtein": 89,
+    "BProteoform": 3,
+    "BLipid": 2,
+    "BMetabolites": 4
+  },
+  "limitations": [
+    "Published portal counts differ from literal raw distinct strings or IDs; preserve provenance and do not present raw counts as equivalent to unique modeled parts.",
+    "CSV version line states v1.5; metadata citation text still states v1.4.",
+    "Source contains an ocular limbus entry linked to lamina of spiral limbus (an inner-ear ontology term); do not import this mapping without correction/review.",
+    "Some source proteins/receptors appear in lipid/metabolite columns. Do not interpret these column placements as validated molecular classes.",
+    "Repeated labels, capitalization variants and multiple lens nuclei mapped to one ID require curated clinical review before UI import.",
+    "This is a curated knowledge table, not measured cell coordinates, image segmentation, or 3D cell meshes."
+  ],
+  "terms": {
+    "AS": [
+      {
+        "sourceName": "Adult nucleus",
+        "ontologyLabel": "lens nucleus",
+        "ontologyId": "UBERON:0000390",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Choriocapillaris",
+        "ontologyLabel": "capillary layer of choroid",
+        "ontologyId": "UBERON:0005336",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Cornea",
+        "ontologyLabel": "Cornea",
+        "ontologyId": "UBERON:0000964",
+        "occurrences": 4
+      },
+      {
+        "sourceName": "Embryonic nucleus",
+        "ontologyLabel": "lens nucleus",
+        "ontologyId": "UBERON:0000390",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Fetal nucleus",
+        "ontologyLabel": "lens nucleus",
+        "ontologyId": "UBERON:0000390",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Inner cortex",
+        "ontologyLabel": "",
+        "ontologyId": "",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Juvenile nucleus",
+        "ontologyLabel": "lens nucleus",
+        "ontologyId": "UBERON:0000390",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Outer cortex",
+        "ontologyLabel": "",
+        "ontologyId": "",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "anterior stroma of cornea",
+        "ontologyLabel": "anterior stroma of cornea",
+        "ontologyId": "UBERON:0003952",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "basal epithelium",
+        "ontologyLabel": "basal lamina of epithelium",
+        "ontologyId": "UBERON:0000482",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "ciliary body",
+        "ontologyLabel": "ciliary body",
+        "ontologyId": "UBERON:0001775",
+        "occurrences": 3
+      },
+      {
+        "sourceName": "ciliary epithelium",
+        "ontologyLabel": "ciliary epithelium",
+        "ontologyId": "UBERON:0001778",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "ciliary muscle",
+        "ontologyLabel": "ciliary muscle",
+        "ontologyId": "UBERON:0001605",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "ciliary zonules",
+        "ontologyLabel": "suspensory ligament of lens",
+        "ontologyId": "UBERON:0006762",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "conjuctival epithelium",
+        "ontologyLabel": "epithelium of conjunctiva",
+        "ontologyId": "UBERON:0006763",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "conjunctiva",
+        "ontologyLabel": "conjunctiva",
+        "ontologyId": "UBERON:0001811",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "corneal endothelium",
+        "ontologyLabel": "corneal endothelium",
+        "ontologyId": "UBERON:0001985",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "corneal epithelium",
+        "ontologyLabel": "corneal epithelium",
+        "ontologyId": "UBERON:0001772",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "corneoscleral limbus",
+        "ontologyLabel": "corneo-scleral junction",
+        "ontologyId": "UBERON:0006761",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "cortex",
+        "ontologyLabel": "lens cortex",
+        "ontologyId": "UBERON:0000389",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "epithelial layer",
+        "ontologyLabel": "epithelium of lens",
+        "ontologyId": "UBERON:0001803",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "eye",
+        "ontologyLabel": "eye",
+        "ontologyId": "UBERON:0000970",
+        "occurrences": 64
+      },
+      {
+        "sourceName": "foveola of retina",
+        "ontologyLabel": "foveola of retina",
+        "ontologyId": "UBERON:0018107",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "inner nuclear layer",
+        "ontologyLabel": "inner nuclear layer of retina",
+        "ontologyId": "UBERON:0001791",
+        "occurrences": 22
+      },
+      {
+        "sourceName": "iris",
+        "ontologyLabel": "iris",
+        "ontologyId": "UBERON:0001769",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "iris epithelium",
+        "ontologyLabel": "iris epithelium",
+        "ontologyId": "UBERON:0002506",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "lamina of spiral limbus",
+        "ontologyLabel": "lamina of spiral limbus",
+        "ontologyId": "UBERON:0002276",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "lens",
+        "ontologyLabel": "lens of camera-type eye",
+        "ontologyId": "UBERON:0000965",
+        "occurrences": 11
+      },
+      {
+        "sourceName": "lens Cortex",
+        "ontologyLabel": "lens Cortex",
+        "ontologyId": "UBERON:0000389",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "lens Fiber",
+        "ontologyLabel": "lens Fiber",
+        "ontologyId": "UBERON:0002444",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "lens Fibers",
+        "ontologyLabel": "lens fiber",
+        "ontologyId": "UBERON:0002444",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "macula",
+        "ontologyLabel": "macula",
+        "ontologyId": "UBERON:0000054",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "nerve bundle",
+        "ontologyLabel": "cranial neuron projection bundle",
+        "ontologyId": "UBERON:0034713",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "optic choroid",
+        "ontologyLabel": "optic choroid",
+        "ontologyId": "UBERON:0001776",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "optic nerve",
+        "ontologyLabel": "cranial nerve II",
+        "ontologyId": "UBERON:0000941",
+        "occurrences": 6
+      },
+      {
+        "sourceName": "optic nerve head",
+        "ontologyLabel": "optic disc",
+        "ontologyId": "UBERON:0001783",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "outer nuclear layer",
+        "ontologyLabel": "outer nuclear layer of retina",
+        "ontologyId": "UBERON:0001789",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "retina",
+        "ontologyLabel": "retina",
+        "ontologyId": "UBERON:0000966",
+        "occurrences": 35
+      },
+      {
+        "sourceName": "retinal ganglion cell layer",
+        "ontologyLabel": "ganglionic layer of retina",
+        "ontologyId": "UBERON:0001792",
+        "occurrences": 4
+      },
+      {
+        "sourceName": "retinal neural layer",
+        "ontologyLabel": "retinal neural layer",
+        "ontologyId": "UBERON:0003902",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "retinal pigmented epithelium",
+        "ontologyLabel": "pigmented layer of retina",
+        "ontologyId": "UBERON:0001782",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "sclera",
+        "ontologyLabel": "sclera",
+        "ontologyId": "UBERON:0001773",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "scleral lamina cribrosa",
+        "ontologyLabel": "scleral lamina cribrosa",
+        "ontologyId": "UBERON:0035966",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "unmyelinated nerve bundles",
+        "ontologyLabel": "unmyelinated nerve fiber",
+        "ontologyId": "UBERON:0006136",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "vasculature",
+        "ontologyLabel": "vasculature of retina",
+        "ontologyId": "UBERON:0004864",
+        "occurrences": 3
+      },
+      {
+        "sourceName": "vasculature of eye",
+        "ontologyLabel": "vasculature of eye",
+        "ontologyId": "UBERON:0002203",
+        "occurrences": 1
+      }
+    ],
+    "CT": [
+      {
+        "sourceName": "Amacrine Cell",
+        "ontologyLabel": "Amacrine Cell",
+        "ontologyId": "CL:0000561",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Amacrine cell",
+        "ontologyLabel": "Amacrine Cell",
+        "ontologyId": "CL:0000561",
+        "occurrences": 7
+      },
+      {
+        "sourceName": "Bipolar Cell",
+        "ontologyLabel": "retinal bipolar neuron",
+        "ontologyId": "CL:0000748",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Bipolar cell",
+        "ontologyLabel": "retinal bipolar neuron",
+        "ontologyId": "CL:0000748",
+        "occurrences": 11
+      },
+      {
+        "sourceName": "Endothelial Cell",
+        "ontologyLabel": "retinal blood vessel endothelial cell",
+        "ontologyId": "CL:0002585",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Ganglion cell",
+        "ontologyLabel": "retinal ganglion cell",
+        "ontologyId": "CL:0000740",
+        "occurrences": 4
+      },
+      {
+        "sourceName": "Horizontal Cell",
+        "ontologyLabel": "retina horizontal cell",
+        "ontologyId": "CL:0000745",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Interneuron",
+        "ontologyLabel": "Interneuron",
+        "ontologyId": "CL:0000099",
+        "occurrences": 8
+      },
+      {
+        "sourceName": "Midget cell",
+        "ontologyLabel": "Midget ganglion cell of retina",
+        "ontologyId": "CL:4023188",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Muller glia",
+        "ontologyLabel": "Mueller cell",
+        "ontologyId": "CL:0000636",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Mural Cell",
+        "ontologyLabel": "mural cell",
+        "ontologyId": "CL:0008034",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Neuron",
+        "ontologyLabel": "Neuron",
+        "ontologyId": "CL:0000540",
+        "occurrences": 21
+      },
+      {
+        "sourceName": "Neuron",
+        "ontologyLabel": "neuron",
+        "ontologyId": "CL:0000540",
+        "occurrences": 8
+      },
+      {
+        "sourceName": "OFF Bipolar cell",
+        "ontologyLabel": "OFF-bipolar cell",
+        "ontologyId": "CL:0000750",
+        "occurrences": 5
+      },
+      {
+        "sourceName": "ON Bipolar cell",
+        "ontologyLabel": "ON-bipolar cell",
+        "ontologyId": "CL:0000749",
+        "occurrences": 6
+      },
+      {
+        "sourceName": "Parasol cell",
+        "ontologyLabel": "Parasol ganglion cell of retina",
+        "ontologyId": "CL:4023189",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Pericyte",
+        "ontologyLabel": "pericyte",
+        "ontologyId": "CL:0000669",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Photoreceptor",
+        "ontologyLabel": "eye photoreceptor cell",
+        "ontologyId": "CL:0000287",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "corneal endothelial cell",
+        "ontologyLabel": "corneal endothelial cell",
+        "ontologyId": "CL:0000132",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "corneal epithelial cell",
+        "ontologyLabel": "corneal epithelial cell",
+        "ontologyId": "CL:0000575",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "epithelial cell",
+        "ontologyLabel": "epithelial cell",
+        "ontologyId": "CL:0000066",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "epithelial fate stem cell",
+        "ontologyLabel": "epithelial fate stem cell",
+        "ontologyId": "CL:0000036",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "glial cell",
+        "ontologyLabel": "glial cell",
+        "ontologyId": "CL:0000125",
+        "occurrences": 3
+      },
+      {
+        "sourceName": "iris pigment epithelial cell",
+        "ontologyLabel": "iris pigment epithelial cell",
+        "ontologyId": "CL:0002565",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "keratocyte",
+        "ontologyLabel": "keratocyte",
+        "ontologyId": "CL:0002363",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "lens epithelial cell",
+        "ontologyLabel": "lens epithelial cell",
+        "ontologyId": "CL:0002224",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "lens fiber cell",
+        "ontologyLabel": "lens fiber cell",
+        "ontologyId": "CL:0011004",
+        "occurrences": 7
+      },
+      {
+        "sourceName": "limbal stem cells",
+        "ontologyLabel": "limbal epithelial stem cell of cornea",
+        "ontologyId": "CL:4033093",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "mature fiber cell",
+        "ontologyLabel": "secondary lens fiber",
+        "ontologyId": "CL:0002225",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "microglial cell",
+        "ontologyLabel": "microglial cell",
+        "ontologyId": "CL:0000129",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "non-pigmented ciliary epithelial cell",
+        "ontologyLabel": "non-pigmented ciliary epithelial cell",
+        "ontologyId": "CL:0002304",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "photoreceptor",
+        "ontologyLabel": "eye photoreceptor cell",
+        "ontologyId": "CL:0000287",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "pigmented ciliary epithelial cell",
+        "ontologyLabel": "pigmented ciliary epithelial cell",
+        "ontologyId": "CL:0002303",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "primary lens fiber",
+        "ontologyLabel": "primary lens fiber",
+        "ontologyId": "CL:0002228",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "retinal cone cell",
+        "ontologyLabel": "retinal cone cell",
+        "ontologyId": "CL:0000573",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "retinal pigmented epithelial cell",
+        "ontologyLabel": "retinal pigment epithelial cell",
+        "ontologyId": "CL:0002586",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "retinal rod cell",
+        "ontologyLabel": "retinal rod cell",
+        "ontologyId": "CL:0000604",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "telocyte",
+        "ontologyLabel": "telocyte",
+        "ontologyId": "CL:0017004",
+        "occurrences": 1
+      }
+    ],
+    "BGene": [
+      {
+        "sourceName": "APOE",
+        "ontologyLabel": "apolipoprotein E",
+        "ontologyId": "HGNC:613",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "ARR3",
+        "ontologyLabel": "arrestin 3",
+        "ontologyId": "HGNC:710",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "C1QL1",
+        "ontologyLabel": "complement C1q like 1",
+        "ontologyId": "HGNC:24182",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "C1QL2",
+        "ontologyLabel": "complement C1q like 2",
+        "ontologyId": "HGNC:24181",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "CABP5",
+        "ontologyLabel": "calcium binding protein 5",
+        "ontologyId": "HGNC:13714",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "CALB1",
+        "ontologyLabel": "calbindin 1",
+        "ontologyId": "HGNC:1434",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "CLDN5",
+        "ontologyLabel": "claudin 5",
+        "ontologyId": "HGNC:2047",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "CLU",
+        "ontologyLabel": "clusterin",
+        "ontologyId": "HGNC:2095",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "COL4A1",
+        "ontologyLabel": "collagen type IV alpha 1 chain",
+        "ontologyId": "HGNC:2202",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "CRABP1",
+        "ontologyLabel": "cellular retinoic acid binding protein 1",
+        "ontologyId": "HGNC:2338",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "CRYM",
+        "ontologyLabel": "crystallin mu",
+        "ontologyId": "HGNC:2418",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "DKK3",
+        "ontologyLabel": "dickkopf WNT signaling pathway inhibitor 3",
+        "ontologyId": "HGNC:2893",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "GAD1",
+        "ontologyLabel": "glutamate decarboxylase 1",
+        "ontologyId": "HGNC:4092",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "GAD2",
+        "ontologyLabel": "glutamate decarboxylase 2",
+        "ontologyId": "HGNC:4093",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "GLUL",
+        "ontologyLabel": "glutamate-ammonia ligase",
+        "ontologyId": "HGNC:4341",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "GNAT1",
+        "ontologyLabel": "G protein subunit alpha transducin 1",
+        "ontologyId": "HGNC:4393",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "GNAT2",
+        "ontologyLabel": "G protein subunit alpha transducin 2",
+        "ontologyId": "HGNC:4394",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "GNB1",
+        "ontologyLabel": "G protein subunit beta 1",
+        "ontologyId": "HGNC:4396",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "GNGT1",
+        "ontologyLabel": "G protein subunit gamma transducin 1",
+        "ontologyId": "HGNC:4411",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "GNGT2",
+        "ontologyLabel": "G protein subunit gamma transducin 2",
+        "ontologyId": "HGNC:4412",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "GRIK1",
+        "ontologyLabel": "glutamate ionotropic receptor kainate type subunit 1",
+        "ontologyId": "HGNC:4579",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "GRM6",
+        "ontologyLabel": "glutamate metabotropic receptor 6",
+        "ontologyId": "HGNC:4598",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "GUCA1A",
+        "ontologyLabel": "guanylate cyclase activator 1A",
+        "ontologyId": "HGNC:4678",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "IGFBP7",
+        "ontologyLabel": "insulin like growth factor binding protein 7",
+        "ontologyId": "HGNC:5476",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "KCNJ8",
+        "ontologyLabel": "potassium inwardly rectifying channel subfamily J member 8",
+        "ontologyId": "HGNC:6269",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "LHX1",
+        "ontologyLabel": "LIM homeobox 1",
+        "ontologyId": "HGNC:6593",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "MGP",
+        "ontologyLabel": "matrix Gla protein",
+        "ontologyId": "HGNC:7060",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "MYL9",
+        "ontologyLabel": "myosin light chain 9",
+        "ontologyId": "HGNC:15754",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "NEFL",
+        "ontologyLabel": "neurofilament light chain",
+        "ontologyId": "HGNC:7739",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "NEFM",
+        "ontologyLabel": "neurofilament medium chain",
+        "ontologyId": "HGNC:7734",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "NR2E3",
+        "ontologyLabel": "nuclear receptor subfamily 2 group E member 3",
+        "ontologyId": "HGNC:7974",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "NRL",
+        "ontologyLabel": "neural retina leucine zipper",
+        "ontologyId": "HGNC:8002",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "ONECUT1",
+        "ontologyLabel": "one cut homeobox 1",
+        "ontologyId": "HGNC:8138",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "ONECUT2",
+        "ontologyLabel": "one cut homeobox 2",
+        "ontologyId": "HGNC:8139",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "OPN1LW",
+        "ontologyLabel": "opsin 1, long wave sensitive",
+        "ontologyId": "HGNC:9936",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "OPN1MW",
+        "ontologyLabel": "opsin 1, medium wave sensitive",
+        "ontologyId": "HGNC:4206",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "OPN1SW",
+        "ontologyLabel": "opsin 1, short wave sensitive",
+        "ontologyId": "HGNC:1012",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "OTX2",
+        "ontologyLabel": "orthodenticle homeobox 2",
+        "ontologyId": "HGNC:8522",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "PDC",
+        "ontologyLabel": "phosducin",
+        "ontologyId": "HGNC:8759",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "PDE6H",
+        "ontologyLabel": "phosphodiesterase 6H",
+        "ontologyId": "HGNC:8790",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "POU4F1",
+        "ontologyLabel": "POU class 4 homeobox 1",
+        "ontologyId": "HGNC:9218",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "POU4F2",
+        "ontologyLabel": "POU class 4 homeobox 2",
+        "ontologyId": "HGNC:9219",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "POU4F3",
+        "ontologyLabel": "POU class 4 homeobox 3",
+        "ontologyId": "HGNC:9220",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "PRKCA",
+        "ontologyLabel": "protein kinase C alpha",
+        "ontologyId": "HGNC:9393",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "RBPMS",
+        "ontologyLabel": "RNA binding protein, mRNA processing factor",
+        "ontologyId": "HGNC:19097",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "RCVRN",
+        "ontologyLabel": "recoverin",
+        "ontologyId": "HGNC:9937",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "RGC5",
+        "ontologyLabel": "",
+        "ontologyId": "",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "RHO",
+        "ontologyLabel": "rhodopsin",
+        "ontologyId": "HGNC:10012",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "RLBP1",
+        "ontologyLabel": "retinaldehyde binding protein 1",
+        "ontologyId": "HGNC:10024",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "SAG",
+        "ontologyLabel": "S-antigen visual arrestin",
+        "ontologyId": "HGNC:10521",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "SLC17A6",
+        "ontologyLabel": "solute carrier family 17 member 6",
+        "ontologyId": "HGNC:16703",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "SLC1A3",
+        "ontologyLabel": "solute carrier family 1 member 3",
+        "ontologyId": "HGNC:10941",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "SLC6A9",
+        "ontologyLabel": "solute carrier family 6 member 9",
+        "ontologyId": "HGNC:11056",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "SNCG",
+        "ontologyLabel": "synuclein gamma",
+        "ontologyId": "HGNC:11141",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "TFAP2A",
+        "ontologyLabel": "transcription factor AP-2 alpha",
+        "ontologyId": "HGNC:11742",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "TFAP2B",
+        "ontologyLabel": "transcription factor AP-2 beta",
+        "ontologyId": "HGNC:11743",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "TFAP2C",
+        "ontologyLabel": "transcription factor AP-2 gamma",
+        "ontologyId": "HGNC:11744",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "THY1",
+        "ontologyLabel": "Thy-1 cell surface antigen",
+        "ontologyId": "HGNC:11801",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "TRPM1",
+        "ontologyLabel": "transient receptor potential cation channel subfamily M member 1",
+        "ontologyId": "HGNC:7146",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "VSX1",
+        "ontologyLabel": "Visual system homeobox 1",
+        "ontologyId": "HGNC:12723",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "VSX2",
+        "ontologyLabel": "Visual system homeobox 2",
+        "ontologyId": "HGNC:1975",
+        "occurrences": 1
+      }
+    ],
+    "BProtein": [
+      {
+        "sourceName": "ATPase Na+/K+ transporting subunit alpha 1",
+        "ontologyLabel": "ATPase Na+/K+ transporting subunit alpha 1",
+        "ontologyId": "HGNC:799",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "Aquaporin 0",
+        "ontologyLabel": "major intrinsic protein of lens fiber",
+        "ontologyId": "HGNC:7103",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "Aquaporin 4",
+        "ontologyLabel": "aquaporin 4",
+        "ontologyId": "HGNC:637",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "Arrestin-C",
+        "ontologyLabel": "arrestin 3",
+        "ontologyId": "HGNC:710",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "CD31",
+        "ontologyLabel": "platelet and endothelial cell adhesion molecule 1",
+        "ontologyId": "HGNC:8823",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "CD34",
+        "ontologyLabel": "Hematopoietic progenitor cell antigen CD34",
+        "ontologyId": "HGNC:1662/P28906",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "CD34",
+        "ontologyLabel": "Hematopoietic progenitor cell antigen CD34",
+        "ontologyId": "P28906",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "CHAT",
+        "ontologyLabel": "Choline O-Acetyltransferase",
+        "ontologyId": "HGNC:1912",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Calretinin",
+        "ontologyLabel": "calbindin 2",
+        "ontologyId": "HGNC:1435",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Carbonic anhydrase 4",
+        "ontologyLabel": "carbonic anhydrase 4",
+        "ontologyId": "HGNC:1375",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Cholecystokinin",
+        "ontologyLabel": "Cholecystokinin",
+        "ontologyId": "HGNC:1569",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Cocaine- and amphetamine-regulated transcript protein",
+        "ontologyLabel": "CART prepropeptide",
+        "ontologyId": "HGNC:24323",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Connexin 43",
+        "ontologyLabel": "GJA1",
+        "ontologyId": "HGNC:4274",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "E-cadherin",
+        "ontologyLabel": "CDH1",
+        "ontologyId": "HGNC:1748 ",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "E-cadherin",
+        "ontologyLabel": "cadherin 1",
+        "ontologyId": "HGNC:1748",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "EBF3",
+        "ontologyLabel": "EBF transcription factor 3",
+        "ontologyId": "HGNC:19087",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Elastin microfibril interface located protein-1",
+        "ontologyLabel": "EMILIN1 ",
+        "ontologyId": "HGNC:19880",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Fibrillin 1",
+        "ontologyLabel": "Fibrillin 1",
+        "ontologyId": "HGNC:3603",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Fibrillin-2",
+        "ontologyLabel": "Fibrillin-2",
+        "ontologyId": "HGNC:6440",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Fibrillin-3",
+        "ontologyLabel": "fibrillin 3",
+        "ontologyId": "HGNC:18794",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "G protein subunit alpha o1",
+        "ontologyLabel": "G protein subunit alpha o1",
+        "ontologyId": "HGNC:4389",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "GFAP",
+        "ontologyLabel": "glial fibrillary acidic protein",
+        "ontologyId": "HGNC:4235",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "Guanine nucleotide-binding protein G(I)/G(S)/G(T) subunit beta-3",
+        "ontologyLabel": "G protein subunit beta 3",
+        "ontologyId": "HGNC:4400",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "HCN1",
+        "ontologyLabel": "hyperpolarization activated cyclic nucleotide gated potassium channel 1",
+        "ontologyId": "HGNC:4845",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "Integrin α2",
+        "ontologyLabel": "ITGA2",
+        "ontologyId": "HGNC:6137",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "Integrin α3",
+        "ontologyLabel": "ITGA3",
+        "ontologyId": "HGNC:6139",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "Integrin α6",
+        "ontologyLabel": " ITGA6",
+        "ontologyId": "HGNC:6142",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Integrin αv",
+        "ontologyLabel": "ITGAV",
+        "ontologyId": "HGNC:6150",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Integrin β1",
+        "ontologyLabel": "ITGB1",
+        "ontologyId": "HGNC:6153",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Integrin β2",
+        "ontologyLabel": "ITGB2",
+        "ontologyId": "HGNC:6155 ",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Integrin β4",
+        "ontologyLabel": "ITGB4",
+        "ontologyId": "HGNC:6158",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Integrin β5",
+        "ontologyLabel": "ITGB5",
+        "ontologyId": "HGNC:6160",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Islet-1",
+        "ontologyLabel": "ISL LIM homeobox 1",
+        "ontologyId": "HGNC:6132",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Metallothionein",
+        "ontologyLabel": "",
+        "ontologyId": "",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Microfibril associated protein 2",
+        "ontologyLabel": "MFAP2",
+        "ontologyId": "HGNC:7033",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "N-cadherin",
+        "ontologyLabel": "cadherin 2",
+        "ontologyId": "HGNC:1759",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Na/K ATPasea2",
+        "ontologyLabel": "ATPase Na+/K+ transporting subunit alpha 2",
+        "ontologyId": "HGNC:800",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "PDGFRa",
+        "ontologyLabel": "Platelet-derived growth factor receptor alpha",
+        "ontologyId": "HGNC:8803",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "PLVAP",
+        "ontologyLabel": "plasmalemma vesicle-associated protein",
+        "ontologyId": "HGNC:13635",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "PYGM",
+        "ontologyLabel": "glycogen phosphorylase, muscle associated",
+        "ontologyId": "HGNC:9726",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Phakinin",
+        "ontologyLabel": "beaded filament structural protein 2",
+        "ontologyId": "HGNC:1041",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "RNA binding protein, mRNA processing factor",
+        "ontologyLabel": "RNA binding protein, mRNA processing factor",
+        "ontologyId": "HGNC:19097",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "RPE65",
+        "ontologyLabel": "retinoid isomerohydrolase RPE65",
+        "ontologyId": "HGNC:10294",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Recoverin",
+        "ontologyLabel": "recoverin",
+        "ontologyId": "HGNC:9937",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "SATB2",
+        "ontologyLabel": "SATB homeobox 2",
+        "ontologyId": "HGNC:21637",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "SST",
+        "ontologyLabel": "Somatostatin",
+        "ontologyId": "HGNC:11329",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "SYT2",
+        "ontologyLabel": "Synaptotagmin-2",
+        "ontologyId": "HGNC:11510",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Secretagogin",
+        "ontologyLabel": "secretagogin",
+        "ontologyId": "HGNC:16941",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "TH",
+        "ontologyLabel": "Tyrosine hydroxylase",
+        "ontologyId": "HGNC:11782",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Thy-1 cell surface antigen",
+        "ontologyLabel": "Thy-1 cell surface antigen",
+        "ontologyId": "HGNC:11801",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Vesicular glutamate transporter 3",
+        "ontologyLabel": "solute carrier family 17 member 8",
+        "ontologyId": "HGNC:20151",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "allograft inflammatory factor 1",
+        "ontologyLabel": "allograft inflammatory factor 1",
+        "ontologyId": "HGNC:352",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "alpha smooth muscle actin",
+        "ontologyLabel": "ACTA2",
+        "ontologyId": "HGNC:130",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "aquaporin 1",
+        "ontologyLabel": "aquaporin 1",
+        "ontologyId": "HGNC:633",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "calbindin 1",
+        "ontologyLabel": "calbindin 1",
+        "ontologyId": "HGNC:1434",
+        "occurrences": 3
+      },
+      {
+        "sourceName": "calbindin 2",
+        "ontologyLabel": "calbindin 2",
+        "ontologyId": "HGNC:1435",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "calcium binding protein 1",
+        "ontologyLabel": "calcium binding protein 1",
+        "ontologyId": "HGNC:1384",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "calcium voltage-gated channel subunit alpha1 G",
+        "ontologyLabel": "calcium voltage-gated channel subunit alpha1 G",
+        "ontologyId": "HGNC:1394",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "cellular retinaldehyde-binding protein",
+        "ontologyLabel": "retinaldehyde binding protein 1",
+        "ontologyId": "HGNC:10024",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "cholecystokinin",
+        "ontologyLabel": "cholecystokinin",
+        "ontologyId": "HGNC:1569",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "choline O-acetyltransferase",
+        "ontologyLabel": "choline O-acetyltransferase",
+        "ontologyId": "HGNC:1912",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "connexin 43",
+        "ontologyLabel": "GJA1",
+        "ontologyId": "HGNC:4274",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "connexin 46",
+        "ontologyLabel": "gap junction protein gamma 2",
+        "ontologyId": "HGNC:17494",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "cytokeratin 12",
+        "ontologyLabel": "keratin 12",
+        "ontologyId": "HGNC:6414",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "cytokeratin 3",
+        "ontologyLabel": "keratin 3",
+        "ontologyId": "HGNC:6440",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "ezrin",
+        "ontologyLabel": "ezrin",
+        "ontologyId": "HGNC:12691",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "glutamate decarboxylase 1",
+        "ontologyLabel": "glutamate decarboxylase 1",
+        "ontologyId": "HGNC:4092",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "glutamic acid decarboxylase 65",
+        "ontologyLabel": "glutamate decarboxylase 2",
+        "ontologyId": "HGNC:4093",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "glycogen phosphorylase",
+        "ontologyLabel": "glycogen phosphorylase B",
+        "ontologyId": "HGNC:9723",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "glycogen phosphorylase B",
+        "ontologyLabel": "glycogen phosphorylase B",
+        "ontologyId": "HGNC:9723",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "glycosyltransferase 1 domain containing 1",
+        "ontologyLabel": "glycosyltransferase 1 domain containing 1",
+        "ontologyId": "HGNC:26483",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "hyperpolarization activated cyclic nucleotide gated potassium channel 1",
+        "ontologyLabel": "hyperpolarization activated cyclic nucleotide gated potassium channel 1",
+        "ontologyId": "HGNC:4845",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "keratin 19",
+        "ontologyLabel": "KRT19",
+        "ontologyId": "HGNC:6436",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "keratin K3/K12",
+        "ontologyLabel": "",
+        "ontologyId": "",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "keratin K5/K14",
+        "ontologyLabel": "",
+        "ontologyId": "",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "latent transforming growth factor beta binding protein 2",
+        "ontologyLabel": "latent transforming growth factor beta binding protein 2",
+        "ontologyId": "HGNC:6715",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "melanopsin",
+        "ontologyLabel": "opsin 4",
+        "ontologyId": "HGNC:14449",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "nestin",
+        "ontologyLabel": "nestin",
+        "ontologyId": "HGNC:7756",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "neuropeptide Y",
+        "ontologyLabel": "neuropeptide Y",
+        "ontologyId": "HGNC:7955",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "nitric oxide synthase",
+        "ontologyLabel": "nitric oxide synthase 1",
+        "ontologyId": "HGNC:787",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "opsin 1, long wave sensitive",
+        "ontologyLabel": "opsin 1, long wave sensitive",
+        "ontologyId": "HGNC:9936",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "opsin 1, medium wave sensitive",
+        "ontologyLabel": "opsin 1, medium wave sensitive",
+        "ontologyId": "HGNC:4206",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "opsin 1, short wave sensitive",
+        "ontologyLabel": "opsin 1, short wave sensitive",
+        "ontologyId": "HGNC:1012",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "p63",
+        "ontologyLabel": "TP63",
+        "ontologyId": "HGNC:15979",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "parvalbumin",
+        "ontologyLabel": "parvalbumin",
+        "ontologyId": "HGNC:9704",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "phosducin",
+        "ontologyLabel": "phosducin",
+        "ontologyId": "HGNC:8759",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "protein kinase C alpha",
+        "ontologyLabel": "protein kinase C alpha",
+        "ontologyId": "HGNC:9393",
+        "occurrences": 3
+      },
+      {
+        "sourceName": "recoverin",
+        "ontologyLabel": "recoverin",
+        "ontologyId": "HGNC:9937",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "retinaldehyde binding protein 1",
+        "ontologyLabel": "retinaldehyde binding protein 1",
+        "ontologyId": "HGNC:10024",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "rhodopsin",
+        "ontologyLabel": "rhodopsin",
+        "ontologyId": "HGNC:10012",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "secretagogin",
+        "ontologyLabel": "secretagogin, EF-hand calcium binding protein",
+        "ontologyId": "HGNC:16941",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "secretagogin, EF-hand calcium binding protein",
+        "ontologyLabel": "secretagogin, EF-hand calcium binding protein",
+        "ontologyId": "HGNC:16941",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "secretogranin II",
+        "ontologyLabel": "secretogranin II",
+        "ontologyId": "HGNC:10575",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "sodium voltage-gated channel alpha subunit 1",
+        "ontologyLabel": "sodium voltage-gated channel alpha subunit 1",
+        "ontologyId": "HGNC:10585",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "solute carrier family 1 member 2",
+        "ontologyLabel": "solute carrier family 1 member 2",
+        "ontologyId": "HGNC:10940",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "tachykinin receptor 1",
+        "ontologyLabel": "tachykinin receptor 1",
+        "ontologyId": "HGNC:11526",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "tachykinin receptor 3",
+        "ontologyLabel": "tachykinin receptor 3",
+        "ontologyId": "HGNC:11528",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "tubulin",
+        "ontologyLabel": "tubulin beta class I",
+        "ontologyId": "HGNC:20778",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "vasoactive intestinal polypeptide",
+        "ontologyLabel": "vasoactive intestinal peptide",
+        "ontologyId": "HGNC:12693",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "vasoactive intestinal polypeptide",
+        "ontologyLabel": "vasoactive intestinal polypeptide",
+        "ontologyId": "HGNC:12693",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "vimentin",
+        "ontologyLabel": "VIM",
+        "ontologyId": "HGNC:12692",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "vimentin",
+        "ontologyLabel": "vimentin",
+        "ontologyId": "HGNC:12692",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "visual system homeobox 2",
+        "ontologyLabel": "visual system homeobox 2",
+        "ontologyId": "HGNC:1975",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "α-enolase",
+        "ontologyLabel": "ENO1",
+        "ontologyId": "HGNC:3350",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "β-catenin",
+        "ontologyLabel": "CTNNB1",
+        "ontologyId": "HGNC:2514",
+        "occurrences": 2
+      }
+    ],
+    "BProteoform": [
+      {
+        "sourceName": "AQP0 residues 1-263 +fatty acyl",
+        "ontologyLabel": "",
+        "ontologyId": "",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "EGF-R",
+        "ontologyLabel": "EGFR",
+        "ontologyId": "HGNC:3236",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Integrin α3β1",
+        "ontologyLabel": "",
+        "ontologyId": "",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Integrin α6",
+        "ontologyLabel": " ITGA6",
+        "ontologyId": "HGNC:6142",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Integrin αv",
+        "ontologyLabel": "ITGAV",
+        "ontologyId": "HGNC:6150",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "myristoylated filensin",
+        "ontologyLabel": "",
+        "ontologyId": "",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "truncated/phosphorylated forms of AQP0",
+        "ontologyLabel": "",
+        "ontologyId": "",
+        "occurrences": 1
+      }
+    ],
+    "BLipid": [
+      {
+        "sourceName": "Integrin β1",
+        "ontologyLabel": "ITGB1",
+        "ontologyId": "HGNC:6153",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Integrin β2",
+        "ontologyLabel": "ITGB2",
+        "ontologyId": "HGNC:6155 ",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "TGF-β-RI",
+        "ontologyLabel": "",
+        "ontologyId": "",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "TGF-β-RII",
+        "ontologyLabel": "",
+        "ontologyId": "",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "m/z 725.5564",
+        "ontologyLabel": "",
+        "ontologyId": "",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "m/z 756.5539",
+        "ontologyLabel": "",
+        "ontologyId": "",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "m/z 769.5598",
+        "ontologyLabel": "",
+        "ontologyId": "",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "m/z 788.6153",
+        "ontologyLabel": "",
+        "ontologyId": "",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "m/z 848.5581",
+        "ontologyLabel": "",
+        "ontologyId": "",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "m/z 851.6397",
+        "ontologyLabel": "",
+        "ontologyId": "",
+        "occurrences": 1
+      }
+    ],
+    "BMetabolites": [
+      {
+        "sourceName": "ABCG2",
+        "ontologyLabel": "",
+        "ontologyId": "",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "EGF-R",
+        "ontologyLabel": "EGFR",
+        "ontologyId": "HGNC:3236",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Integrin α3β1",
+        "ontologyLabel": "",
+        "ontologyId": "",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Integrin β4",
+        "ontologyLabel": "ITGB4",
+        "ontologyId": "HGNC:6158",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Integrin β5",
+        "ontologyLabel": "ITGB5",
+        "ontologyId": "HGNC:6160",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "NGF-R TrkA",
+        "ontologyLabel": "",
+        "ontologyId": "",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "TGF-β-RI",
+        "ontologyLabel": "",
+        "ontologyId": "",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "TGF-β-RII",
+        "ontologyLabel": "",
+        "ontologyId": "",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "Transferrin-R CD71",
+        "ontologyLabel": "",
+        "ontologyId": "",
+        "occurrences": 1
+      },
+      {
+        "sourceName": "carbohydrate epitope 15 (3-fucosyl-N-acetyl-lactosamine)",
+        "ontologyLabel": "CD15",
+        "ontologyId": "",
+        "occurrences": 2
+      },
+      {
+        "sourceName": "keratin 19",
+        "ontologyLabel": "KRT19",
+        "ontologyId": "HGNC:6436",
+        "occurrences": 1
+      }
+    ]
+  }
+}

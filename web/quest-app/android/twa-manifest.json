@@ -1,0 +1,56 @@
+{
+  "packageId": "dev.humanatlas.brain",
+  "applicationId": "",
+  "host": "human-atlas-amir.pages.dev",
+  "name": "Human Atlas Brain VR",
+  "launcherName": "Brain Atlas",
+  "display": "standalone",
+  "themeColor": "#15231A",
+  "themeColorDark": "#000000",
+  "navigationColor": "#000000",
+  "navigationColorDark": "#000000",
+  "navigationDividerColor": "#000000",
+  "navigationDividerColorDark": "#000000",
+  "backgroundColor": "#000000",
+  "enableNotifications": false,
+  "enableMicrophone": false,
+  "enableXRScene": false,
+  "startUrl": "/brain-vr?app=quest",
+  "iconUrl": "https://human-atlas-amir.pages.dev/assets/quest/icon-512.png",
+  "maskableIconUrl": "https://human-atlas-amir.pages.dev/assets/quest/icon-512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "../.private/brain-atlas.keystore",
+    "alias": "brain-atlas"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [],
+  "generatorApp": "meta-quest-bubblewrap-1.24.1",
+  "webManifestUrl": "https://human-atlas-amir.pages.dev/quest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": false,
+  "isChromeOSOnly": false,
+  "isMetaQuest": true,
+  "horizonOSAppMode": "immersive",
+  "fullScopeUrl": "https://human-atlas-amir.pages.dev/",
+  "minSdkVersion": 29,
+  "orientation": "landscape",
+  "fingerprints": [
+    {
+      "name": "release",
+      "value": "C5:91:BC:1F:4D:4B:61:E0:38:74:37:06:64:5C:DF:D0:81:98:C5:90:6B:9A:77:EC:22:AE:3E:34:E3:19:B5:48"
+    }
+  ],
+  "additionalTrustedOrigins": [],
+  "retainedBundles": [],
+  "protocolHandlers": [],
+  "fileHandlers": [],
+  "launchHandlerClientMode": "",
+  "displayOverride": [],
+  "appVersion": "1.0.0"
+}

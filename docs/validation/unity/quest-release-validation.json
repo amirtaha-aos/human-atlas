@@ -1,0 +1,14 @@
+{
+  "artifact": "Brain-Atlas-Quest-Unity.apk",
+  "signedPackageValidationPassed": true,
+  "anatomyGeometryValidationPassed": true,
+  "nativeRelayLoopbackPassed": true,
+  "existingWebStudentInteropPassed": true,
+  "physicalHeadsetTested": false,
+  "publicInternetRelayTested": false,
+  "installerSimulatedTestPassed": true,
+  "sourceStructures": 437,
+  "sourceTriangles": 1383522,
+  "chapters": 7,
+  "subgroups": 27
+}

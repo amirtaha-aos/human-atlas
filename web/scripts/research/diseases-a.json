@@ -1,0 +1,2572 @@
+[
+  {
+    "id": "coronary-artery-disease",
+    "en": "Coronary artery disease",
+    "fa": "بیماری عروق کرونر",
+    "system": "cardio",
+    "scene": "circulation",
+    "organIds": [
+      "heart"
+    ],
+    "mechanismEn": "Plaque accumulates within coronary artery walls, narrowing the route supplying heart muscle. During increased demand, restricted flow can leave the myocardium short of oxygen even without a completely blocked artery.",
+    "mechanismFa": "پلاک در دیوارهٔ شریان‌های کرونر تجمع می‌یابد و مسیر خون‌رسانی عضلهٔ قلب را تنگ می‌کند. هنگام افزایش نیاز، جریان محدود می‌تواند حتی بدون انسداد کامل باعث کمبود اکسیژن میوکارد شود.",
+    "visual": {
+      "mode": "deposits",
+      "targetEn": "Coronary artery lumen",
+      "targetFa": "مجرای شریان کرونر"
+    },
+    "stages": [
+      {
+        "en": "Plaque accumulates",
+        "fa": "تجمع پلاک"
+      },
+      {
+        "en": "Flow reserve falls",
+        "fa": "کاهش ذخیرهٔ جریان"
+      },
+      {
+        "en": "Demand exceeds supply",
+        "fa": "بیشتر شدن نیاز از خون‌رسانی"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "heart",
+        "en": "Myocardial oxygen supply becomes limited.",
+        "fa": "اکسیژن‌رسانی میوکارد محدود می‌شود."
+      }
+    ],
+    "question": {
+      "en": "Which vessel supplies heart muscle?",
+      "fa": "کدام رگ به عضلهٔ قلب خون می‌رساند؟",
+      "answerEn": "The coronary arteries.",
+      "answerFa": "شریان‌های کرونر."
+    },
+    "sources": [
+      {
+        "title": "NHLBI · Coronary heart disease",
+        "url": "https://www.nhlbi.nih.gov/health/coronary-heart-disease"
+      }
+    ]
+  },
+  {
+    "id": "myocardial-infarction",
+    "en": "Myocardial infarction",
+    "fa": "انفارکتوس میوکارد",
+    "system": "cardio",
+    "scene": "circulation",
+    "organIds": [
+      "heart"
+    ],
+    "mechanismEn": "In the common plaque-related form, a coronary plaque ruptures or erodes and a clot restricts blood flow. Prolonged oxygen deprivation kills part of the heart muscle; the affected territory depends on the artery.",
+    "mechanismFa": "در شکل شایع مرتبط با پلاک، پارگی یا فرسایش پلاک کرونر باعث تشکیل لخته و محدود شدن جریان می‌شود. کمبود طولانی اکسیژن بخشی از عضلهٔ قلب را می‌کشد؛ ناحیهٔ درگیر به شریان بستگی دارد.",
+    "visual": {
+      "mode": "obstruction",
+      "targetEn": "Coronary thrombus and downstream myocardium",
+      "targetFa": "لختهٔ کرونر و میوکارد پایین‌دست"
+    },
+    "stages": [
+      {
+        "en": "Plaque disruption",
+        "fa": "آسیب سطح پلاک"
+      },
+      {
+        "en": "Thrombus restricts flow",
+        "fa": "محدود شدن جریان با لخته"
+      },
+      {
+        "en": "Myocytes undergo necrosis",
+        "fa": "نکروز سلول‌های عضلانی"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "heart",
+        "en": "The infarcted region loses contraction.",
+        "fa": "ناحیهٔ انفارکتوس توان انقباض را از دست می‌دهد."
+      }
+    ],
+    "question": {
+      "en": "What distinguishes infarction from reversible ischemia?",
+      "fa": "تفاوت انفارکتوس با ایسکمی برگشت‌پذیر چیست؟",
+      "answerEn": "Death of heart muscle cells.",
+      "answerFa": "مرگ سلول‌های عضلهٔ قلب."
+    },
+    "sources": [
+      {
+        "title": "NHLBI · Heart attack",
+        "url": "https://www.nhlbi.nih.gov/health/heart-attack"
+      }
+    ]
+  },
+  {
+    "id": "heart-failure",
+    "en": "Heart failure",
+    "fa": "نارسایی قلبی",
+    "system": "cardio",
+    "scene": "circulation",
+    "organIds": [
+      "heart",
+      "lungs"
+    ],
+    "mechanismEn": "Impaired ventricular contraction or filling prevents the heart from meeting circulatory needs normally. Pressure can rise behind the affected ventricle, promoting congestion; not every patient has a reduced ejection fraction.",
+    "mechanismFa": "اختلال انقباض یا پر شدن بطن مانع پاسخ طبیعی قلب به نیاز گردش خون می‌شود. فشار پشت بطن درگیر ممکن است افزایش یابد و احتقان ایجاد کند؛ کسر جهشی در همهٔ بیماران کاهش نمی‌یابد.",
+    "visual": {
+      "mode": "weakness",
+      "targetEn": "Ventricular pumping and backward congestion",
+      "targetFa": "پمپاژ بطن و احتقان پشت آن"
+    },
+    "stages": [
+      {
+        "en": "Ventricular function impaired",
+        "fa": "اختلال عملکرد بطن"
+      },
+      {
+        "en": "Filling pressure rises",
+        "fa": "افزایش فشار پرشدگی"
+      },
+      {
+        "en": "Congestion may develop",
+        "fa": "احتمال ایجاد احتقان"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "heart",
+        "en": "Forward output may fall.",
+        "fa": "برون‌ده رو به جلو ممکن است کاهش یابد."
+      },
+      {
+        "organId": "lungs",
+        "en": "Left-sided congestion can cause edema.",
+        "fa": "احتقان سمت چپ می‌تواند ادم ریه ایجاد کند."
+      }
+    ],
+    "question": {
+      "en": "Can heart failure occur with preserved ejection fraction?",
+      "fa": "آیا با کسر جهشی حفظ‌شده هم نارسایی رخ می‌دهد؟",
+      "answerEn": "Yes; ventricular filling can be impaired.",
+      "answerFa": "بله؛ پر شدن بطن می‌تواند مختل باشد."
+    },
+    "sources": [
+      {
+        "title": "NHLBI · Heart failure",
+        "url": "https://www.nhlbi.nih.gov/health/heart-failure"
+      }
+    ]
+  },
+  {
+    "id": "atrial-fibrillation",
+    "en": "Atrial fibrillation",
+    "fa": "فیبریلاسیون دهلیزی",
+    "system": "cardio",
+    "scene": "circulation",
+    "organIds": [
+      "heart",
+      "brain"
+    ],
+    "mechanismEn": "Disorganized atrial electrical activity replaces coordinated atrial contraction. Ventricular timing becomes irregular, and blood can stagnate in the left atrial appendage, allowing clots that may embolize to the brain.",
+    "mechanismFa": "فعالیت الکتریکی نامنظم دهلیز جای انقباض هماهنگ را می‌گیرد. زمان‌بندی ضربان بطن نامنظم می‌شود و خون ممکن است در زائدهٔ دهلیز چپ راکد بماند و لخته‌ای بسازد که به مغز آمبولی دهد.",
+    "visual": {
+      "mode": "irregular",
+      "targetEn": "Atrial activation and left atrial appendage",
+      "targetFa": "فعالیت دهلیزی و زائدهٔ دهلیز چپ"
+    },
+    "stages": [
+      {
+        "en": "Atrial signals disorganize",
+        "fa": "آشفتگی پیام‌های دهلیزی"
+      },
+      {
+        "en": "Contraction becomes ineffective",
+        "fa": "ناکامل شدن انقباض مؤثر"
+      },
+      {
+        "en": "Stasis can form thrombus",
+        "fa": "احتمال لخته در خون راکد"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "heart",
+        "en": "Atrial emptying becomes less effective.",
+        "fa": "تخلیهٔ دهلیز کارایی کمتری دارد."
+      },
+      {
+        "organId": "brain",
+        "en": "An embolus can cause ischemic stroke.",
+        "fa": "آمبولی می‌تواند سکتهٔ ایسکمیک ایجاد کند."
+      }
+    ],
+    "question": {
+      "en": "Why can atrial fibrillation cause stroke?",
+      "fa": "چرا فیبریلاسیون دهلیزی ممکن است سکته ایجاد کند؟",
+      "answerEn": "A cardiac clot can reach cerebral arteries.",
+      "answerFa": "لختهٔ قلبی می‌تواند به شریان مغزی برسد."
+    },
+    "sources": [
+      {
+        "title": "NHLBI · Atrial fibrillation",
+        "url": "https://www.nhlbi.nih.gov/health/atrial-fibrillation"
+      }
+    ]
+  },
+  {
+    "id": "aortic-stenosis",
+    "en": "Aortic valve stenosis",
+    "fa": "تنگی دریچهٔ آئورت",
+    "system": "cardio",
+    "scene": "circulation",
+    "organIds": [
+      "heart"
+    ],
+    "mechanismEn": "A narrowed aortic valve limits systolic outflow from the left ventricle. The ventricle must generate greater pressure to eject blood, and sustained pressure loading can thicken its muscular wall.",
+    "mechanismFa": "دریچهٔ آئورت تنگ، خروج خون از بطن چپ در سیستول را محدود می‌کند. بطن برای بیرون راندن خون باید فشار بیشتری تولید کند و بار فشاری پایدار می‌تواند دیوارهٔ عضلانی آن را ضخیم کند.",
+    "visual": {
+      "mode": "obstruction",
+      "targetEn": "Aortic valve opening",
+      "targetFa": "دهانهٔ دریچهٔ آئورت"
+    },
+    "stages": [
+      {
+        "en": "Valve opening narrows",
+        "fa": "تنگ شدن دهانهٔ دریچه"
+      },
+      {
+        "en": "Ejection resistance rises",
+        "fa": "افزایش مقاومت خروج خون"
+      },
+      {
+        "en": "Ventricular pressure load increases",
+        "fa": "افزایش بار فشاری بطن"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "heart",
+        "en": "Left ventricular workload increases.",
+        "fa": "کار بطن چپ افزایش می‌یابد."
+      }
+    ],
+    "question": {
+      "en": "Which chamber faces the pressure load?",
+      "fa": "بار فشاری بر کدام حفره وارد می‌شود؟",
+      "answerEn": "The left ventricle.",
+      "answerFa": "بطن چپ."
+    },
+    "sources": [
+      {
+        "title": "American Heart Association · Valve stenosis",
+        "url": "https://www.heart.org/en/health-topics/heart-valve-problems-and-disease/heart-valve-problems-and-causes/problem-heart-valve-stenosis"
+      }
+    ]
+  },
+  {
+    "id": "mitral-regurgitation",
+    "en": "Mitral valve regurgitation",
+    "fa": "نارسایی دریچهٔ میترال",
+    "system": "cardio",
+    "scene": "circulation",
+    "organIds": [
+      "heart",
+      "lungs"
+    ],
+    "mechanismEn": "The mitral valve fails to seal during ventricular systole, letting blood return to the left atrium. This adds volume load and can raise pulmonary venous pressure when regurgitation is substantial.",
+    "mechanismFa": "دریچهٔ میترال هنگام سیستول بطن کامل بسته نمی‌شود و بخشی از خون به دهلیز چپ بازمی‌گردد. این وضعیت بار حجمی ایجاد می‌کند و در نشت قابل‌توجه می‌تواند فشار وریدهای ریوی را بالا ببرد.",
+    "visual": {
+      "mode": "reflux",
+      "targetEn": "Systolic flow across the mitral valve",
+      "targetFa": "جریان سیستولی از دریچهٔ میترال"
+    },
+    "stages": [
+      {
+        "en": "Valve seal incomplete",
+        "fa": "بسته شدن ناکامل دریچه"
+      },
+      {
+        "en": "Blood returns to atrium",
+        "fa": "بازگشت خون به دهلیز"
+      },
+      {
+        "en": "Volume load rises",
+        "fa": "افزایش بار حجمی"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "heart",
+        "en": "Left-sided chambers receive extra volume.",
+        "fa": "حفرات چپ حجم اضافی دریافت می‌کنند."
+      },
+      {
+        "organId": "lungs",
+        "en": "Severe regurgitation can cause congestion.",
+        "fa": "نارسایی شدید ممکن است احتقان ایجاد کند."
+      }
+    ],
+    "question": {
+      "en": "When does mitral backflow occur?",
+      "fa": "بازگشت خون میترال چه زمانی رخ می‌دهد؟",
+      "answerEn": "During ventricular systole.",
+      "answerFa": "هنگام سیستول بطن."
+    },
+    "sources": [
+      {
+        "title": "MedlinePlus · Mitral valve regurgitation",
+        "url": "https://medlineplus.gov/ency/article/000176.htm"
+      }
+    ]
+  },
+  {
+    "id": "hypertrophic-cardiomyopathy",
+    "en": "Hypertrophic cardiomyopathy",
+    "fa": "کاردیومیوپاتی هیپرتروفیک",
+    "system": "cardio",
+    "scene": "circulation",
+    "organIds": [
+      "heart"
+    ],
+    "mechanismEn": "Abnormal thickening of ventricular muscle, often inherited, can make filling difficult. In the obstructive form, septal thickening and mitral motion also restrict left ventricular outflow; obstruction is not present in every case.",
+    "mechanismFa": "ضخیم شدن غیرطبیعی عضلهٔ بطن که اغلب ارثی است، می‌تواند پر شدن قلب را دشوار کند. در نوع انسدادی، ضخامت سپتوم و حرکت میترال خروجی بطن چپ را هم محدود می‌کنند؛ همهٔ موارد انسداد ندارند.",
+    "visual": {
+      "mode": "stiffness",
+      "targetEn": "Thickened ventricular wall and outflow tract",
+      "targetFa": "دیوارهٔ ضخیم بطن و مسیر خروجی"
+    },
+    "stages": [
+      {
+        "en": "Muscle thickens",
+        "fa": "ضخیم شدن عضله"
+      },
+      {
+        "en": "Relaxation becomes impaired",
+        "fa": "اختلال شل شدن بطن"
+      },
+      {
+        "en": "Filling or outflow decreases",
+        "fa": "کاهش پرشدگی یا خروج خون"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "heart",
+        "en": "Diastolic filling can become restricted.",
+        "fa": "پرشدگی دیاستولی ممکن است محدود شود."
+      }
+    ],
+    "question": {
+      "en": "Does every hypertrophic cardiomyopathy obstruct outflow?",
+      "fa": "آیا همهٔ انواع هیپرتروفیک خروجی را مسدود می‌کنند؟",
+      "answerEn": "No; nonobstructive forms also occur.",
+      "answerFa": "خیر؛ نوع غیرانسدادی هم وجود دارد."
+    },
+    "sources": [
+      {
+        "title": "American Heart Association · Hypertrophic cardiomyopathy",
+        "url": "https://www.heart.org/en/health-topics/cardiomyopathy/what-is-cardiomyopathy-in-adults/hypertrophic-cardiomyopathy"
+      }
+    ]
+  },
+  {
+    "id": "dilated-cardiomyopathy",
+    "en": "Dilated cardiomyopathy",
+    "fa": "کاردیومیوپاتی اتساعی",
+    "system": "cardio",
+    "scene": "circulation",
+    "organIds": [
+      "heart"
+    ],
+    "mechanismEn": "The ventricular chamber enlarges and its pumping muscle becomes less effective. A larger residual blood volume and weaker contraction reduce forward flow, while chamber remodeling can also disturb valve closure and electrical conduction.",
+    "mechanismFa": "حفرهٔ بطن بزرگ می‌شود و عضلهٔ پمپاژکننده کارایی کمتری پیدا می‌کند. حجم باقی‌ماندهٔ بیشتر و انقباض ضعیف‌تر جریان رو به جلو را کاهش می‌دهند؛ تغییر شکل حفره ممکن است بسته شدن دریچه و هدایت الکتریکی را هم مختل کند.",
+    "visual": {
+      "mode": "dilation",
+      "targetEn": "Dilated left ventricle",
+      "targetFa": "بطن چپ متسع"
+    },
+    "stages": [
+      {
+        "en": "Ventricle enlarges",
+        "fa": "بزرگ شدن بطن"
+      },
+      {
+        "en": "Contraction weakens",
+        "fa": "ضعیف شدن انقباض"
+      },
+      {
+        "en": "Forward output falls",
+        "fa": "کاهش برون‌ده رو به جلو"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "heart",
+        "en": "Systolic pumping efficiency decreases.",
+        "fa": "کارایی پمپاژ سیستولی کاهش می‌یابد."
+      }
+    ],
+    "question": {
+      "en": "Why does a larger ventricle not guarantee stronger pumping?",
+      "fa": "چرا بطن بزرگ‌تر لزوماً پمپ قوی‌تری نیست؟",
+      "answerEn": "Its muscle may contract poorly.",
+      "answerFa": "عضلهٔ آن ممکن است ضعیف منقبض شود."
+    },
+    "sources": [
+      {
+        "title": "Mayo Clinic · Dilated cardiomyopathy",
+        "url": "https://www.mayoclinic.org/diseases-conditions/dilated-cardiomyopathy/symptoms-causes/syc-20353149"
+      }
+    ]
+  },
+  {
+    "id": "myocarditis",
+    "en": "Myocarditis",
+    "fa": "میوکاردیت",
+    "system": "cardio",
+    "scene": "circulation",
+    "organIds": [
+      "heart"
+    ],
+    "mechanismEn": "Inflammation injures heart muscle cells after an infection or another immune trigger. Swelling and cellular injury can weaken contraction or disrupt electrical signaling, although the extent and consequences vary substantially.",
+    "mechanismFa": "التهاب پس از عفونت یا محرک ایمنی دیگر به سلول‌های عضلهٔ قلب آسیب می‌زند. تورم و آسیب سلولی می‌توانند انقباض را ضعیف یا پیام‌رسانی الکتریکی را مختل کنند؛ گستردگی و پیامدها بسیار متغیرند.",
+    "visual": {
+      "mode": "inflammation",
+      "targetEn": "Inflamed myocardium",
+      "targetFa": "میوکارد ملتهب"
+    },
+    "stages": [
+      {
+        "en": "Inflammation develops",
+        "fa": "ایجاد التهاب"
+      },
+      {
+        "en": "Myocytes become injured",
+        "fa": "آسیب سلول‌های عضلانی"
+      },
+      {
+        "en": "Pump or rhythm is affected",
+        "fa": "اختلال پمپ یا ریتم"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "heart",
+        "en": "Contraction or conduction may deteriorate.",
+        "fa": "انقباض یا هدایت ممکن است مختل شود."
+      }
+    ],
+    "question": {
+      "en": "Which cardiac layer is inflamed?",
+      "fa": "کدام لایهٔ قلب ملتهب می‌شود؟",
+      "answerEn": "The myocardium, the muscle layer.",
+      "answerFa": "میوکارد، لایهٔ عضلانی قلب."
+    },
+    "sources": [
+      {
+        "title": "NHLBI · Myocarditis",
+        "url": "https://www.nhlbi.nih.gov/health/heart-inflammation/myocarditis"
+      }
+    ]
+  },
+  {
+    "id": "pericarditis",
+    "en": "Pericarditis",
+    "fa": "پریکاردیت",
+    "system": "cardio",
+    "scene": "circulation",
+    "organIds": [
+      "heart"
+    ],
+    "mechanismEn": "Inflammation affects the sac surrounding the heart rather than primarily the muscle. Fluid sometimes accumulates between its layers; a large or rapidly accumulating effusion can interfere with cardiac filling.",
+    "mechanismFa": "التهاب کیسهٔ اطراف قلب را درگیر می‌کند، نه در درجهٔ اول عضله را. گاهی مایع بین لایه‌های آن جمع می‌شود؛ تجمع زیاد یا سریع مایع می‌تواند پر شدن قلب را مختل کند.",
+    "visual": {
+      "mode": "inflammation",
+      "targetEn": "Pericardial layers and potential effusion",
+      "targetFa": "لایه‌های پریکارد و احتمال تجمع مایع"
+    },
+    "stages": [
+      {
+        "en": "Pericardium inflames",
+        "fa": "التهاب پریکارد"
+      },
+      {
+        "en": "Effusion may accumulate",
+        "fa": "احتمال تجمع مایع"
+      },
+      {
+        "en": "Pressure may limit filling",
+        "fa": "احتمال محدود شدن پرشدگی با فشار"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "heart",
+        "en": "A significant effusion can compress chambers.",
+        "fa": "افیوژن قابل‌توجه می‌تواند حفرات را تحت فشار بگذارد."
+      }
+    ],
+    "question": {
+      "en": "Does every pericarditis cause tamponade?",
+      "fa": "آیا هر پریکاردیت به تامپوناد می‌انجامد؟",
+      "answerEn": "No; this is a possible complication.",
+      "answerFa": "خیر؛ تامپوناد یک عارضهٔ احتمالی است."
+    },
+    "sources": [
+      {
+        "title": "NHLBI · Pericarditis",
+        "url": "https://www.nhlbi.nih.gov/health/heart-inflammation/pericarditis"
+      }
+    ]
+  },
+  {
+    "id": "deep-vein-thrombosis",
+    "en": "Deep vein thrombosis",
+    "fa": "ترومبوز ورید عمقی",
+    "system": "cardio",
+    "scene": "circulation",
+    "organIds": [
+      "lower-limb",
+      "lungs"
+    ],
+    "mechanismEn": "A clot forms in a deep vein, often in a leg, and obstructs venous return. A fragment may detach and travel through the right heart into the pulmonary arteries.",
+    "mechanismFa": "لخته در یک ورید عمقی، اغلب در ساق، تشکیل می‌شود و بازگشت وریدی را مختل می‌کند. بخشی از آن ممکن است جدا شود و از قلب راست به شریان‌های ریوی برسد.",
+    "visual": {
+      "mode": "obstruction",
+      "targetEn": "Deep leg vein",
+      "targetFa": "ورید عمقی پا"
+    },
+    "stages": [
+      {
+        "en": "Venous thrombus forms",
+        "fa": "تشکیل لختهٔ وریدی"
+      },
+      {
+        "en": "Return flow is obstructed",
+        "fa": "انسداد جریان بازگشتی"
+      },
+      {
+        "en": "Fragment may embolize",
+        "fa": "احتمال آمبولی شدن قطعهٔ لخته"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "lower-limb",
+        "en": "Venous pressure can cause swelling.",
+        "fa": "فشار وریدی می‌تواند تورم ایجاد کند."
+      },
+      {
+        "organId": "lungs",
+        "en": "A detached clot may obstruct pulmonary flow.",
+        "fa": "لختهٔ جداشده ممکن است جریان ریوی را ببندد."
+      }
+    ],
+    "question": {
+      "en": "Where can a leg-vein clot travel?",
+      "fa": "لختهٔ ورید پا ممکن است به کجا برود؟",
+      "answerEn": "To the pulmonary arteries.",
+      "answerFa": "به شریان‌های ریوی."
+    },
+    "sources": [
+      {
+        "title": "NHLBI · Venous thromboembolism",
+        "url": "https://www.nhlbi.nih.gov/health/venous-thromboembolism"
+      }
+    ]
+  },
+  {
+    "id": "aortic-aneurysm",
+    "en": "Aortic aneurysm",
+    "fa": "آنوریسم آئورت",
+    "system": "cardio",
+    "scene": "circulation",
+    "organIds": [
+      "thorax-region"
+    ],
+    "mechanismEn": "A weakened section of aortic wall enlarges into an abnormal bulge. The altered wall bears mechanical stress and may tear or rupture, but an aneurysm does not inevitably rupture.",
+    "mechanismFa": "بخشی از دیوارهٔ ضعیف‌شدهٔ آئورت به صورت برآمدگی غیرطبیعی گشاد می‌شود. دیوارهٔ تغییرکرده تحت تنش مکانیکی است و ممکن است دچار پارگی شود؛ اما هر آنوریسمی الزاماً پاره نمی‌شود.",
+    "visual": {
+      "mode": "dilation",
+      "targetEn": "Aortic wall",
+      "targetFa": "دیوارهٔ آئورت"
+    },
+    "stages": [
+      {
+        "en": "Wall weakens",
+        "fa": "ضعیف شدن دیواره"
+      },
+      {
+        "en": "Aortic segment dilates",
+        "fa": "گشاد شدن بخشی از آئورت"
+      },
+      {
+        "en": "Rupture risk can increase",
+        "fa": "احتمال افزایش خطر پارگی"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "thorax-region",
+        "en": "Thoracic aortic dilation alters wall stress.",
+        "fa": "اتساع آئورت سینه‌ای تنش دیواره را تغییر می‌دهد."
+      }
+    ],
+    "question": {
+      "en": "Is an aneurysm the same as a clot?",
+      "fa": "آیا آنوریسم همان لخته است؟",
+      "answerEn": "No; it is abnormal vessel dilation.",
+      "answerFa": "خیر؛ گشادشدگی غیرطبیعی رگ است."
+    },
+    "sources": [
+      {
+        "title": "NHLBI · Aortic aneurysm",
+        "url": "https://www.nhlbi.nih.gov/health/aortic-aneurysm"
+      }
+    ]
+  },
+  {
+    "id": "asthma",
+    "en": "Asthma",
+    "fa": "آسم",
+    "system": "respiratory",
+    "scene": "lung",
+    "organIds": [
+      "lungs"
+    ],
+    "mechanismEn": "Airway inflammation makes the bronchial tubes unusually responsive to triggers. Smooth muscle contraction, swelling, and mucus narrow their lumen, especially limiting expiratory airflow; the degree of obstruction varies over time.",
+    "mechanismFa": "التهاب، راه‌های هوایی را به محرک‌ها حساس می‌کند. انقباض عضلهٔ صاف، تورم و مخاط مجرای برونش را تنگ می‌کنند و به‌ویژه خروج هوا را محدود می‌سازند؛ شدت انسداد در زمان تغییر می‌کند.",
+    "visual": {
+      "mode": "obstruction",
+      "targetEn": "Bronchial smooth muscle and airway lumen",
+      "targetFa": "عضلهٔ صاف برونش و مجرای هوایی"
+    },
+    "stages": [
+      {
+        "en": "Airway responds to trigger",
+        "fa": "پاسخ راه هوایی به محرک"
+      },
+      {
+        "en": "Muscle contracts and wall swells",
+        "fa": "انقباض عضله و تورم دیواره"
+      },
+      {
+        "en": "Expiratory flow decreases",
+        "fa": "کاهش جریان بازدم"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "lungs",
+        "en": "Variable airway narrowing traps air.",
+        "fa": "تنگی متغیر راه هوایی موجب حبس هوا می‌شود."
+      }
+    ],
+    "question": {
+      "en": "Which direction of airflow is especially limited?",
+      "fa": "کدام جهت جریان هوا بیشتر محدود می‌شود؟",
+      "answerEn": "Air leaving the lungs during expiration.",
+      "answerFa": "خروج هوا از ریه هنگام بازدم."
+    },
+    "sources": [
+      {
+        "title": "NHLBI · Asthma",
+        "url": "https://www.nhlbi.nih.gov/health/asthma"
+      }
+    ]
+  },
+  {
+    "id": "copd",
+    "en": "Chronic obstructive pulmonary disease",
+    "fa": "بیماری انسدادی مزمن ریه",
+    "system": "respiratory",
+    "scene": "lung",
+    "organIds": [
+      "lungs"
+    ],
+    "mechanismEn": "Persistent airway injury and, in emphysema, alveolar wall destruction limit airflow. Loss of elastic recoil and mucus-filled small airways make expiration inefficient, leaving more air trapped in the lungs.",
+    "mechanismFa": "آسیب پایدار راه هوایی و در آمفیزم تخریب دیوارهٔ آلوئول، جریان هوا را محدود می‌کنند. کاهش بازگشت ارتجاعی و مخاط راه‌های کوچک، بازدم را ناکارآمد می‌سازند و هوای بیشتری در ریه حبس می‌شود.",
+    "visual": {
+      "mode": "loss",
+      "targetEn": "Small airways and alveolar elastic walls",
+      "targetFa": "راه‌های هوایی کوچک و دیوارهٔ ارتجاعی آلوئول"
+    },
+    "stages": [
+      {
+        "en": "Airways and alveoli are injured",
+        "fa": "آسیب راه‌های هوایی و آلوئول‌ها"
+      },
+      {
+        "en": "Recoil and clearance decrease",
+        "fa": "کاهش برگشت ارتجاعی و پاک‌سازی"
+      },
+      {
+        "en": "Air remains after expiration",
+        "fa": "باقی ماندن هوا پس از بازدم"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "lungs",
+        "en": "Air trapping reduces ventilatory efficiency.",
+        "fa": "حبس هوا کارایی تهویه را کاهش می‌دهد."
+      }
+    ],
+    "question": {
+      "en": "What is lost in emphysema?",
+      "fa": "در آمفیزم چه چیزی از بین می‌رود؟",
+      "answerEn": "Alveolar walls and elastic recoil.",
+      "answerFa": "دیواره‌های آلوئولی و بازگشت ارتجاعی."
+    },
+    "sources": [
+      {
+        "title": "NHLBI · COPD",
+        "url": "https://www.nhlbi.nih.gov/health/copd"
+      }
+    ]
+  },
+  {
+    "id": "pneumonia",
+    "en": "Pneumonia",
+    "fa": "پنومونی",
+    "system": "respiratory",
+    "scene": "lung",
+    "organIds": [
+      "lungs"
+    ],
+    "mechanismEn": "Infection provokes inflammation in lung tissue and can fill alveoli with fluid and inflammatory cells. Affected units receive less air despite continued blood flow, reducing efficient oxygen transfer into blood.",
+    "mechanismFa": "عفونت موجب التهاب بافت ریه می‌شود و می‌تواند آلوئول‌ها را با مایع و سلول‌های التهابی پر کند. واحدهای درگیر با وجود جریان خون هوای کمتری می‌گیرند و انتقال مؤثر اکسیژن کاهش می‌یابد.",
+    "visual": {
+      "mode": "infection",
+      "targetEn": "Alveolar air spaces",
+      "targetFa": "فضاهای هوایی آلوئول"
+    },
+    "stages": [
+      {
+        "en": "Infection triggers inflammation",
+        "fa": "ایجاد التهاب در پاسخ به عفونت"
+      },
+      {
+        "en": "Alveoli fill with exudate",
+        "fa": "پر شدن آلوئول‌ها با ترشح التهابی"
+      },
+      {
+        "en": "Oxygen transfer falls",
+        "fa": "کاهش انتقال اکسیژن"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "lungs",
+        "en": "Fluid-filled alveoli exchange less gas.",
+        "fa": "آلوئول‌های پر از مایع گاز کمتری مبادله می‌کنند."
+      }
+    ],
+    "question": {
+      "en": "Why does alveolar fluid impair breathing?",
+      "fa": "چرا مایع آلوئولی تنفس را مختل می‌کند؟",
+      "answerEn": "It replaces ventilated air space.",
+      "answerFa": "فضای هوایی قابل‌تهویه را اشغال می‌کند."
+    },
+    "sources": [
+      {
+        "title": "NHLBI · Pneumonia",
+        "url": "https://www.nhlbi.nih.gov/health/pneumonia"
+      }
+    ]
+  },
+  {
+    "id": "pulmonary-embolism",
+    "en": "Pulmonary embolism",
+    "fa": "آمبولی ریه",
+    "system": "respiratory",
+    "scene": "lung",
+    "organIds": [
+      "lungs",
+      "heart"
+    ],
+    "mechanismEn": "A clot, usually traveling from a deep vein, obstructs a pulmonary artery. Some ventilated lung receives too little blood, and a large obstruction can sharply increase the right ventricle’s workload.",
+    "mechanismFa": "لخته‌ای که معمولاً از یک ورید عمقی آمده، شریان ریوی را می‌بندد. بخشی از ریه با وجود تهویه خون کافی نمی‌گیرد و انسداد بزرگ می‌تواند بار کاری بطن راست را به‌شدت افزایش دهد.",
+    "visual": {
+      "mode": "obstruction",
+      "targetEn": "Pulmonary arterial branch",
+      "targetFa": "شاخهٔ شریان ریوی"
+    },
+    "stages": [
+      {
+        "en": "Embolus reaches pulmonary artery",
+        "fa": "رسیدن آمبولی به شریان ریوی"
+      },
+      {
+        "en": "Perfusion is blocked",
+        "fa": "انسداد خون‌رسانی"
+      },
+      {
+        "en": "Right ventricular load may rise",
+        "fa": "احتمال افزایش بار بطن راست"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "lungs",
+        "en": "Ventilation and perfusion become mismatched.",
+        "fa": "تهویه و خون‌رسانی نامتناسب می‌شوند."
+      },
+      {
+        "organId": "heart",
+        "en": "A large embolus strains the right ventricle.",
+        "fa": "آمبولی بزرگ به بطن راست فشار می‌آورد."
+      }
+    ],
+    "question": {
+      "en": "Is the initial obstruction in the airway?",
+      "fa": "آیا انسداد اولیه در راه هوایی است؟",
+      "answerEn": "No; it is in a pulmonary artery.",
+      "answerFa": "خیر؛ در یک شریان ریوی است."
+    },
+    "sources": [
+      {
+        "title": "American Heart Association · Pulmonary embolism",
+        "url": "https://www.heart.org/en/health-topics/pulmonary-embolism"
+      }
+    ]
+  },
+  {
+    "id": "idiopathic-pulmonary-fibrosis",
+    "en": "Idiopathic pulmonary fibrosis",
+    "fa": "فیبروز ریوی ایدیوپاتیک",
+    "system": "respiratory",
+    "scene": "lung",
+    "organIds": [
+      "lungs"
+    ],
+    "mechanismEn": "Fibrotic tissue accumulates around alveoli through abnormal repair with no identified cause. The lungs become less compliant, and the thickened gas-exchange interface impairs oxygen transfer; progression differs between individuals.",
+    "mechanismFa": "در ترمیم غیرطبیعی با علت نامشخص، بافت فیبروزی اطراف آلوئول‌ها افزایش می‌یابد. قابلیت اتساع ریه کم می‌شود و ضخیم شدن سطح تبادل گاز انتقال اکسیژن را مختل می‌کند؛ سرعت پیشرفت در افراد متفاوت است.",
+    "visual": {
+      "mode": "stiffness",
+      "targetEn": "Alveolar interstitium",
+      "targetFa": "بافت بینابینی آلوئول"
+    },
+    "stages": [
+      {
+        "en": "Fibrotic matrix accumulates",
+        "fa": "تجمع ماتریکس فیبروزی"
+      },
+      {
+        "en": "Lung compliance decreases",
+        "fa": "کاهش قابلیت اتساع ریه"
+      },
+      {
+        "en": "Oxygen diffusion is impaired",
+        "fa": "اختلال انتشار اکسیژن"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "lungs",
+        "en": "Stiff tissue requires more inflation effort.",
+        "fa": "بافت سفت برای باز شدن تلاش بیشتری می‌خواهد."
+      }
+    ],
+    "question": {
+      "en": "What does idiopathic mean here?",
+      "fa": "ایدیوپاتیک در اینجا چه معنایی دارد؟",
+      "answerEn": "The cause has not been identified.",
+      "answerFa": "علت مشخص نشده است."
+    },
+    "sources": [
+      {
+        "title": "NHLBI · Idiopathic pulmonary fibrosis",
+        "url": "https://www.nhlbi.nih.gov/health/idiopathic-pulmonary-fibrosis"
+      }
+    ]
+  },
+  {
+    "id": "bronchiectasis",
+    "en": "Bronchiectasis",
+    "fa": "برونشکتازی",
+    "system": "respiratory",
+    "scene": "lung",
+    "organIds": [
+      "lungs"
+    ],
+    "mechanismEn": "Damaged bronchial walls become permanently widened and clear mucus poorly. Retained secretions favor repeated infection and inflammation, which can further damage airway walls and sustain a cycle of impaired clearance.",
+    "mechanismFa": "دیوارهٔ آسیب‌دیدهٔ برونش به‌طور پایدار گشاد می‌شود و مخاط را خوب پاک نمی‌کند. ترشحات باقی‌مانده زمینهٔ عفونت و التهاب مکرر را فراهم می‌کنند و آسیب بیشتر، چرخهٔ اختلال پاک‌سازی را تداوم می‌دهد.",
+    "visual": {
+      "mode": "dilation",
+      "targetEn": "Dilated mucus-retaining bronchi",
+      "targetFa": "برونش‌های گشاد با احتباس مخاط"
+    },
+    "stages": [
+      {
+        "en": "Bronchial walls are damaged",
+        "fa": "آسیب دیوارهٔ برونش"
+      },
+      {
+        "en": "Mucus clearance declines",
+        "fa": "کاهش پاک‌سازی مخاط"
+      },
+      {
+        "en": "Infection amplifies injury",
+        "fa": "تشدید آسیب با عفونت"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "lungs",
+        "en": "Widened airways retain secretions.",
+        "fa": "راه‌های گشاد ترشحات را نگه می‌دارند."
+      }
+    ],
+    "question": {
+      "en": "Why can wider bronchi still function poorly?",
+      "fa": "چرا برونش گشادتر ممکن است بدتر کار کند؟",
+      "answerEn": "Their damaged walls clear mucus poorly.",
+      "answerFa": "دیوارهٔ آسیب‌دیده مخاط را خوب پاک نمی‌کند."
+    },
+    "sources": [
+      {
+        "title": "NHLBI · Bronchiectasis",
+        "url": "https://www.nhlbi.nih.gov/health/bronchiectasis"
+      }
+    ]
+  },
+  {
+    "id": "pneumothorax",
+    "en": "Pneumothorax",
+    "fa": "پنوموتوراکس",
+    "system": "respiratory",
+    "scene": "lung",
+    "organIds": [
+      "lungs"
+    ],
+    "mechanismEn": "Air enters the pleural space between lung and chest wall, disrupting the pressure relationship that keeps the lung expanded. The lung partially or completely collapses; tension physiology occurs only in some cases.",
+    "mechanismFa": "هوا وارد فضای جنب بین ریه و دیوارهٔ سینه می‌شود و رابطهٔ فشاری نگهدارندهٔ اتساع ریه را برهم می‌زند. ریه جزئی یا کامل جمع می‌شود؛ وضعیت فشاری فقط در بعضی موارد رخ می‌دهد.",
+    "visual": {
+      "mode": "leak",
+      "targetEn": "Pleural space outside the lung",
+      "targetFa": "فضای جنب در بیرون ریه"
+    },
+    "stages": [
+      {
+        "en": "Air enters pleural space",
+        "fa": "ورود هوا به فضای جنب"
+      },
+      {
+        "en": "Expanding pressure gradient is lost",
+        "fa": "از دست رفتن اختلاف فشار اتساع‌دهنده"
+      },
+      {
+        "en": "Lung volume decreases",
+        "fa": "کاهش حجم ریه"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "lungs",
+        "en": "The affected lung loses ventilation.",
+        "fa": "تهویهٔ ریهٔ درگیر کاهش می‌یابد."
+      }
+    ],
+    "question": {
+      "en": "Where is the abnormal air?",
+      "fa": "هوای غیرطبیعی کجاست؟",
+      "answerEn": "Outside the lung, in the pleural space.",
+      "answerFa": "بیرون ریه، در فضای جنب."
+    },
+    "sources": [
+      {
+        "title": "Mayo Clinic · Pneumothorax",
+        "url": "https://www.mayoclinic.org/diseases-conditions/pneumothorax/symptoms-causes/syc-20350367"
+      }
+    ]
+  },
+  {
+    "id": "ards",
+    "en": "Acute respiratory distress syndrome",
+    "fa": "سندرم دیسترس تنفسی حاد",
+    "system": "respiratory",
+    "scene": "lung",
+    "organIds": [
+      "lungs"
+    ],
+    "mechanismEn": "Severe inflammation injures the alveolar-capillary barrier, allowing fluid into air spaces. Surfactant dysfunction and alveolar collapse make the lungs stiff and reduce oxygenation, even though the initiating illness may be outside the lungs.",
+    "mechanismFa": "التهاب شدید به سد آلوئولی‌ـ‌مویرگی آسیب می‌زند و مایع وارد فضاهای هوایی می‌شود. اختلال سورفکتانت و جمع شدن آلوئول‌ها ریه را سفت و اکسیژن‌رسانی را کم می‌کنند؛ بیماری آغازگر ممکن است خارج ریه باشد.",
+    "visual": {
+      "mode": "leak",
+      "targetEn": "Alveolar-capillary barrier",
+      "targetFa": "سد آلوئولی‌ـ‌مویرگی"
+    },
+    "stages": [
+      {
+        "en": "Barrier becomes permeable",
+        "fa": "افزایش نفوذپذیری سد"
+      },
+      {
+        "en": "Fluid enters alveoli",
+        "fa": "ورود مایع به آلوئول‌ها"
+      },
+      {
+        "en": "Collapse impairs oxygenation",
+        "fa": "اختلال اکسیژن‌رسانی بر اثر جمع‌شدگی"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "lungs",
+        "en": "Edema and collapse reduce aerated tissue.",
+        "fa": "ادم و جمع‌شدگی بافت هوادار را کاهش می‌دهند."
+      }
+    ],
+    "question": {
+      "en": "Which barrier leaks in ARDS?",
+      "fa": "کدام سد در دیسترس حاد نشت می‌کند؟",
+      "answerEn": "The alveolar-capillary barrier.",
+      "answerFa": "سد آلوئولی‌ـ‌مویرگی."
+    },
+    "sources": [
+      {
+        "title": "NHLBI · Acute respiratory distress syndrome",
+        "url": "https://www.nhlbi.nih.gov/health/ards"
+      }
+    ]
+  },
+  {
+    "id": "cystic-fibrosis",
+    "en": "Cystic fibrosis",
+    "fa": "فیبروز کیستیک",
+    "system": "respiratory",
+    "scene": "lung",
+    "organIds": [
+      "lungs",
+      "pancreas"
+    ],
+    "mechanismEn": "CFTR dysfunction alters epithelial salt and water transport, producing unusually thick secretions. Airway mucus clearance fails, and pancreatic ducts can become obstructed, linking recurrent respiratory injury with impaired digestive enzyme delivery.",
+    "mechanismFa": "اختلال CFTR انتقال نمک و آب در اپی‌تلیوم را تغییر می‌دهد و ترشحات غلیظ ایجاد می‌کند. پاک‌سازی مخاط راه هوایی مختل می‌شود و مجاری پانکراس ممکن است بسته شوند؛ آسیب تنفسی با اختلال رساندن آنزیم گوارشی همراه می‌شود.",
+    "visual": {
+      "mode": "obstruction",
+      "targetEn": "Airway mucus and pancreatic ducts",
+      "targetFa": "مخاط راه هوایی و مجاری پانکراس"
+    },
+    "stages": [
+      {
+        "en": "Ion transport is altered",
+        "fa": "تغییر انتقال یون"
+      },
+      {
+        "en": "Secretions become thick",
+        "fa": "غلیظ شدن ترشحات"
+      },
+      {
+        "en": "Ducts and airways obstruct",
+        "fa": "انسداد مجاری و راه‌های هوایی"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "lungs",
+        "en": "Retained mucus promotes infection.",
+        "fa": "احتباس مخاط زمینهٔ عفونت را فراهم می‌کند."
+      },
+      {
+        "organId": "pancreas",
+        "en": "Duct blockage limits enzyme delivery.",
+        "fa": "انسداد مجرا رساندن آنزیم‌ها را محدود می‌کند."
+      }
+    ],
+    "question": {
+      "en": "What connects lung and pancreatic disease?",
+      "fa": "چه چیزی بیماری ریه و پانکراس را مرتبط می‌کند؟",
+      "answerEn": "Abnormal epithelial transport and thick secretions.",
+      "answerFa": "انتقال غیرطبیعی اپی‌تلیال و ترشحات غلیظ."
+    },
+    "sources": [
+      {
+        "title": "NHLBI · Cystic fibrosis",
+        "url": "https://www.nhlbi.nih.gov/health/cystic-fibrosis"
+      }
+    ]
+  },
+  {
+    "id": "lung-cancer",
+    "en": "Lung cancer",
+    "fa": "سرطان ریه",
+    "system": "respiratory",
+    "scene": "lung",
+    "organIds": [
+      "lungs"
+    ],
+    "mechanismEn": "Malignant lung cells proliferate without normal growth control and invade surrounding tissue. A tumor may narrow an airway or replace functioning lung; some cancers spread beyond the chest, but patterns vary by tumor type.",
+    "mechanismFa": "سلول‌های بدخیم ریه خارج از کنترل طبیعی رشد تکثیر می‌شوند و به بافت اطراف نفوذ می‌کنند. تومور ممکن است راه هوایی را تنگ یا بافت فعال ریه را جایگزین کند؛ الگوی انتشار به نوع تومور بستگی دارد.",
+    "visual": {
+      "mode": "overactivity",
+      "targetEn": "Malignant lung tissue growth",
+      "targetFa": "رشد بافت بدخیم ریه"
+    },
+    "stages": [
+      {
+        "en": "Growth control is lost",
+        "fa": "از دست رفتن کنترل رشد"
+      },
+      {
+        "en": "Tumor invades local tissue",
+        "fa": "تهاجم تومور به بافت محلی"
+      },
+      {
+        "en": "Ventilation may be impaired",
+        "fa": "احتمال اختلال تهویه"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "lungs",
+        "en": "A tumor can obstruct airways locally.",
+        "fa": "تومور می‌تواند راه هوایی را موضعی ببندد."
+      }
+    ],
+    "question": {
+      "en": "Does lung cancer always start as an airway blockage?",
+      "fa": "آیا سرطان ریه همیشه با انسداد راه هوایی شروع می‌شود؟",
+      "answerEn": "No; tumor location and growth pattern vary.",
+      "answerFa": "خیر؛ محل و الگوی رشد تومور متفاوت است."
+    },
+    "sources": [
+      {
+        "title": "National Cancer Institute · Non-small cell lung cancer",
+        "url": "https://www.cancer.gov/types/lung/patient/non-small-cell-lung-treatment-pdq"
+      }
+    ]
+  },
+  {
+    "id": "gerd",
+    "en": "Gastroesophageal reflux disease",
+    "fa": "بیماری رفلاکس معده به مری",
+    "system": "digestive",
+    "scene": "gut",
+    "organIds": [
+      "oesophagus"
+    ],
+    "mechanismEn": "Failure of the antireflux barrier permits repeated movement of stomach contents into the esophagus. Acid exposure can injure the esophageal lining; reflux severity and visible inflammation do not always match.",
+    "mechanismFa": "نارسایی سد ضدرفلاکس اجازه می‌دهد محتویات معده مکرراً وارد مری شوند. تماس با اسید می‌تواند پوشش مری را آسیب بزند؛ شدت رفلاکس و التهاب قابل‌مشاهده همیشه با هم مطابقت ندارند.",
+    "visual": {
+      "mode": "reflux",
+      "targetEn": "Lower esophageal sphincter and esophageal lining",
+      "targetFa": "اسفنکتر تحتانی مری و پوشش مری"
+    },
+    "stages": [
+      {
+        "en": "Antireflux barrier fails",
+        "fa": "اختلال سد ضدرفلاکس"
+      },
+      {
+        "en": "Gastric contents flow upward",
+        "fa": "بازگشت محتویات معده به بالا"
+      },
+      {
+        "en": "Mucosa may become inflamed",
+        "fa": "احتمال التهاب مخاط"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "oesophagus",
+        "en": "Repeated exposure can cause esophagitis.",
+        "fa": "تماس مکرر می‌تواند ازوفاژیت ایجاد کند."
+      }
+    ],
+    "question": {
+      "en": "Which direction is abnormal in reflux?",
+      "fa": "کدام جهت در رفلاکس غیرطبیعی است؟",
+      "answerEn": "From stomach back into esophagus.",
+      "answerFa": "از معده به سمت مری."
+    },
+    "sources": [
+      {
+        "title": "NIDDK · GERD",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults"
+      }
+    ]
+  },
+  {
+    "id": "gastritis",
+    "en": "Gastritis",
+    "fa": "گاستریت",
+    "system": "digestive",
+    "scene": "gut",
+    "organIds": [
+      "stomach"
+    ],
+    "mechanismEn": "Inflammatory cells accumulate in the stomach lining, commonly because of Helicobacter pylori infection or autoimmunity. Mucosal function can change and tissue injury may follow; gastritis is distinct from a deep peptic ulcer.",
+    "mechanismFa": "سلول‌های التهابی در پوشش معده تجمع می‌یابند؛ عفونت هلیکوباکتر پیلوری یا خودایمنی از علل مهم‌اند. عملکرد مخاط می‌تواند تغییر کند و آسیب بافتی رخ دهد؛ گاستریت با زخم عمیق پپتیک یکسان نیست.",
+    "visual": {
+      "mode": "inflammation",
+      "targetEn": "Gastric mucosa",
+      "targetFa": "مخاط معده"
+    },
+    "stages": [
+      {
+        "en": "Inflammatory trigger acts",
+        "fa": "اثر محرک التهابی"
+      },
+      {
+        "en": "Mucosa becomes inflamed",
+        "fa": "التهاب مخاط"
+      },
+      {
+        "en": "Mucosal function changes",
+        "fa": "تغییر عملکرد مخاط"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "stomach",
+        "en": "The protective and secretory mucosa is affected.",
+        "fa": "مخاط محافظ و ترشحی درگیر می‌شود."
+      }
+    ],
+    "question": {
+      "en": "Is gastritis simply excess acid?",
+      "fa": "آیا گاستریت فقط افزایش اسید است؟",
+      "answerEn": "No; it means inflammation of gastric mucosa.",
+      "answerFa": "خیر؛ به معنای التهاب مخاط معده است."
+    },
+    "sources": [
+      {
+        "title": "NIDDK · Gastritis and gastropathy",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gastritis-gastropathy"
+      }
+    ]
+  },
+  {
+    "id": "peptic-ulcer-disease",
+    "en": "Peptic ulcer disease",
+    "fa": "بیماری زخم پپتیک",
+    "system": "digestive",
+    "scene": "gut",
+    "organIds": [
+      "stomach",
+      "small-intestine"
+    ],
+    "mechanismEn": "When mucosal defenses fail, acid and digestive enzymes injure the stomach or duodenal wall. Helicobacter pylori and NSAID exposure are common causes; a deep ulcer may erode vessels or perforate.",
+    "mechanismFa": "با شکست دفاع مخاطی، اسید و آنزیم‌های گوارشی به دیوارهٔ معده یا دوازدهه آسیب می‌زنند. هلیکوباکتر پیلوری و داروهای ضدالتهاب غیراستروئیدی علل شایع‌اند؛ زخم عمیق ممکن است رگ را تخریب یا دیواره را سوراخ کند.",
+    "visual": {
+      "mode": "loss",
+      "targetEn": "Stomach or duodenal mucosal defect",
+      "targetFa": "نقص مخاط معده یا دوازدهه"
+    },
+    "stages": [
+      {
+        "en": "Mucosal defense weakens",
+        "fa": "ضعف دفاع مخاطی"
+      },
+      {
+        "en": "Acid injury creates an ulcer",
+        "fa": "ایجاد زخم بر اثر آسیب اسیدی"
+      },
+      {
+        "en": "Deeper injury may bleed",
+        "fa": "احتمال خون‌ریزی با آسیب عمیق‌تر"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "stomach",
+        "en": "Gastric ulceration breaches the lining.",
+        "fa": "زخم معده پوشش آن را تخریب می‌کند."
+      },
+      {
+        "organId": "small-intestine",
+        "en": "Duodenal ulcers can also develop.",
+        "fa": "زخم دوازدهه نیز ممکن است ایجاد شود."
+      }
+    ],
+    "question": {
+      "en": "Must spicy food cause a peptic ulcer?",
+      "fa": "آیا غذای تند الزاماً علت زخم پپتیک است؟",
+      "answerEn": "No; H. pylori and NSAIDs are common causes.",
+      "answerFa": "خیر؛ هلیکوباکتر و داروهای ضدالتهاب علل شایع‌اند."
+    },
+    "sources": [
+      {
+        "title": "NIDDK · Peptic ulcers",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/peptic-ulcers-stomach-ulcers"
+      }
+    ]
+  },
+  {
+    "id": "celiac-disease",
+    "en": "Celiac disease",
+    "fa": "بیماری سلیاک",
+    "system": "digestive",
+    "scene": "gut",
+    "organIds": [
+      "small-intestine"
+    ],
+    "mechanismEn": "In susceptible people, gluten triggers an immune reaction that injures small-intestinal mucosa. Villous damage reduces the absorptive surface and can impair nutrient uptake, even when digestive symptoms are mild or absent.",
+    "mechanismFa": "در افراد مستعد، گلوتن واکنش ایمنی ایجاد می‌کند و به مخاط رودهٔ باریک آسیب می‌زند. آسیب پرزها سطح جذب را کاهش می‌دهد و ممکن است جذب مواد مغذی را مختل کند، حتی با علائم گوارشی کم یا غایب.",
+    "visual": {
+      "mode": "loss",
+      "targetEn": "Small-intestinal villi",
+      "targetFa": "پرزهای رودهٔ باریک"
+    },
+    "stages": [
+      {
+        "en": "Gluten triggers immune activity",
+        "fa": "فعال شدن ایمنی با گلوتن"
+      },
+      {
+        "en": "Villi become damaged",
+        "fa": "آسیب پرزها"
+      },
+      {
+        "en": "Absorptive capacity falls",
+        "fa": "کاهش ظرفیت جذب"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "small-intestine",
+        "en": "Villous injury reduces nutrient absorption.",
+        "fa": "آسیب پرزها جذب مواد مغذی را کم می‌کند."
+      }
+    ],
+    "question": {
+      "en": "What is the functional cost of villous damage?",
+      "fa": "پیامد عملکردی آسیب پرزها چیست؟",
+      "answerEn": "Less effective nutrient absorption.",
+      "answerFa": "جذب کم‌اثرتر مواد مغذی."
+    },
+    "sources": [
+      {
+        "title": "NIDDK · Celiac disease",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease"
+      }
+    ]
+  },
+  {
+    "id": "crohns-disease",
+    "en": "Crohn’s disease",
+    "fa": "بیماری کرون",
+    "system": "digestive",
+    "scene": "gut",
+    "organIds": [
+      "small-intestine",
+      "large-intestine"
+    ],
+    "mechanismEn": "Abnormal immune activity causes patchy inflammation anywhere in the digestive tract, commonly the ileum and colon. Deep wall involvement can produce narrowing or fistulas, while inflamed small intestine may absorb nutrients poorly.",
+    "mechanismFa": "فعالیت غیرطبیعی ایمنی التهاب تکه‌تکه در هر بخش دستگاه گوارش، به‌ویژه ایلئوم و کولون، ایجاد می‌کند. درگیری عمقی دیواره می‌تواند تنگی یا فیستول بسازد و رودهٔ باریک ملتهب ممکن است مواد مغذی را کمتر جذب کند.",
+    "visual": {
+      "mode": "inflammation",
+      "targetEn": "Patchy intestinal wall inflammation",
+      "targetFa": "التهاب تکه‌تکهٔ دیوارهٔ روده"
+    },
+    "stages": [
+      {
+        "en": "Immune inflammation persists",
+        "fa": "تداوم التهاب ایمنی"
+      },
+      {
+        "en": "Bowel wall becomes injured",
+        "fa": "آسیب دیوارهٔ روده"
+      },
+      {
+        "en": "Stricture or fistula may form",
+        "fa": "احتمال ایجاد تنگی یا فیستول"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "small-intestine",
+        "en": "Ileal inflammation can impair absorption.",
+        "fa": "التهاب ایلئوم می‌تواند جذب را مختل کند."
+      },
+      {
+        "organId": "large-intestine",
+        "en": "Colonic inflammation can cause diarrhea.",
+        "fa": "التهاب کولون می‌تواند اسهال ایجاد کند."
+      }
+    ],
+    "question": {
+      "en": "Can Crohn’s disease affect more than the colon?",
+      "fa": "آیا کرون می‌تواند فراتر از کولون را درگیر کند؟",
+      "answerEn": "Yes; any digestive tract segment may be affected.",
+      "answerFa": "بله؛ هر بخش لولهٔ گوارش ممکن است درگیر شود."
+    },
+    "sources": [
+      {
+        "title": "NIDDK · Crohn’s disease",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/crohns-disease/definition-facts"
+      }
+    ]
+  },
+  {
+    "id": "ulcerative-colitis",
+    "en": "Ulcerative colitis",
+    "fa": "کولیت اولسراتیو",
+    "system": "digestive",
+    "scene": "gut",
+    "organIds": [
+      "large-intestine"
+    ],
+    "mechanismEn": "Abnormal immune responses inflame the inner lining of the colon and rectum. Continuous mucosal injury can create ulcers, bleeding, and reduced water handling; disease extent differs and does not necessarily involve the entire colon.",
+    "mechanismFa": "پاسخ ایمنی غیرطبیعی پوشش داخلی کولون و راست‌روده را ملتهب می‌کند. آسیب پیوستهٔ مخاط می‌تواند زخم، خون‌ریزی و اختلال جذب آب ایجاد کند؛ وسعت درگیری متفاوت است و الزاماً تمام کولون را شامل نمی‌شود.",
+    "visual": {
+      "mode": "inflammation",
+      "targetEn": "Colonic and rectal mucosa",
+      "targetFa": "مخاط کولون و راست‌روده"
+    },
+    "stages": [
+      {
+        "en": "Mucosal inflammation develops",
+        "fa": "ایجاد التهاب مخاطی"
+      },
+      {
+        "en": "Superficial ulcers form",
+        "fa": "تشکیل زخم‌های سطحی"
+      },
+      {
+        "en": "Bleeding and diarrhea can occur",
+        "fa": "احتمال خون‌ریزی و اسهال"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "large-intestine",
+        "en": "Inflamed mucosa loses normal barrier function.",
+        "fa": "مخاط ملتهب عملکرد طبیعی سد را از دست می‌دهد."
+      }
+    ],
+    "question": {
+      "en": "Which intestinal region is characteristic?",
+      "fa": "کدام ناحیهٔ روده مشخصهٔ بیماری است؟",
+      "answerEn": "The colon and rectum.",
+      "answerFa": "کولون و راست‌روده."
+    },
+    "sources": [
+      {
+        "title": "NIDDK · Ulcerative colitis",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/ulcerative-colitis"
+      }
+    ]
+  },
+  {
+    "id": "appendicitis",
+    "en": "Appendicitis",
+    "fa": "آپاندیسیت",
+    "system": "digestive",
+    "scene": "gut",
+    "organIds": [
+      "large-intestine"
+    ],
+    "mechanismEn": "Inflammation develops in the appendix, sometimes following obstruction of its lumen. Swelling and rising pressure can impair wall perfusion; advanced injury may lead to perforation, although obstruction is not demonstrated in every case.",
+    "mechanismFa": "التهاب در آپاندیس ایجاد می‌شود و گاهی در پی انسداد مجرای آن است. تورم و افزایش فشار می‌توانند خون‌رسانی دیواره را مختل کنند؛ آسیب پیشرفته ممکن است به سوراخ‌شدگی برسد، اما انسداد در همهٔ موارد ثابت نمی‌شود.",
+    "visual": {
+      "mode": "inflammation",
+      "targetEn": "Appendiceal lumen and wall",
+      "targetFa": "مجرا و دیوارهٔ آپاندیس"
+    },
+    "stages": [
+      {
+        "en": "Appendix becomes inflamed",
+        "fa": "التهاب آپاندیس"
+      },
+      {
+        "en": "Wall swells and pressure rises",
+        "fa": "تورم دیواره و افزایش فشار"
+      },
+      {
+        "en": "Advanced injury may perforate",
+        "fa": "احتمال سوراخ‌شدگی در آسیب پیشرفته"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "large-intestine",
+        "en": "The appendix attached to the cecum is inflamed.",
+        "fa": "آپاندیس متصل به سکوم ملتهب می‌شود."
+      }
+    ],
+    "question": {
+      "en": "Is appendix perforation inevitable?",
+      "fa": "آیا سوراخ شدن آپاندیس حتمی است؟",
+      "answerEn": "No; it is a possible complication.",
+      "answerFa": "خیر؛ یک عارضهٔ احتمالی است."
+    },
+    "sources": [
+      {
+        "title": "NIDDK · Appendicitis",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/appendicitis"
+      }
+    ]
+  },
+  {
+    "id": "diverticulitis",
+    "en": "Diverticulitis",
+    "fa": "دیورتیکولیت",
+    "system": "digestive",
+    "scene": "gut",
+    "organIds": [
+      "large-intestine"
+    ],
+    "mechanismEn": "A diverticulum in the colonic wall becomes inflamed, sometimes with localized tissue breakdown. Surrounding inflammation may remain contained or cause abscess, fistula, or perforation; most people with diverticula never develop diverticulitis.",
+    "mechanismFa": "یک دیورتیکول دیوارهٔ کولون ملتهب می‌شود و گاهی تخریب موضعی بافت رخ می‌دهد. التهاب اطراف ممکن است محدود بماند یا آبسه، فیستول و سوراخ‌شدگی ایجاد کند؛ بیشتر افراد دارای دیورتیکول هرگز دیورتیکولیت نمی‌گیرند.",
+    "visual": {
+      "mode": "inflammation",
+      "targetEn": "Inflamed colonic diverticulum",
+      "targetFa": "دیورتیکول ملتهب کولون"
+    },
+    "stages": [
+      {
+        "en": "Diverticulum becomes inflamed",
+        "fa": "التهاب دیورتیکول"
+      },
+      {
+        "en": "Adjacent tissue reacts",
+        "fa": "واکنش بافت مجاور"
+      },
+      {
+        "en": "Local complications may develop",
+        "fa": "احتمال عوارض موضعی"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "large-intestine",
+        "en": "An inflamed pouch disrupts the colon wall.",
+        "fa": "کیسهٔ ملتهب دیوارهٔ کولون را درگیر می‌کند."
+      }
+    ],
+    "question": {
+      "en": "Is diverticulosis identical to diverticulitis?",
+      "fa": "آیا دیورتیکولوز همان دیورتیکولیت است؟",
+      "answerEn": "No; diverticulitis requires inflammation.",
+      "answerFa": "خیر؛ دیورتیکولیت به معنای وجود التهاب است."
+    },
+    "sources": [
+      {
+        "title": "NIDDK · Diverticular disease",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/diverticulosis-diverticulitis/definition-facts"
+      }
+    ]
+  },
+  {
+    "id": "gallstones",
+    "en": "Gallstones",
+    "fa": "سنگ صفراوی",
+    "system": "digestive",
+    "scene": "gut",
+    "organIds": [
+      "gallbladder"
+    ],
+    "mechanismEn": "Components of bile crystallize into stones within the gallbladder. Many remain silent; when a stone lodges in an outlet or bile duct, it can impede bile movement and provoke pain or inflammation.",
+    "mechanismFa": "اجزای صفرا در کیسهٔ صفرا به سنگ تبدیل می‌شوند. بسیاری بی‌علامت می‌مانند؛ اگر سنگ در خروجی یا مجرای صفراوی گیر کند، حرکت صفرا را مختل می‌کند و ممکن است درد یا التهاب ایجاد کند.",
+    "visual": {
+      "mode": "deposits",
+      "targetEn": "Gallbladder stones and bile outlet",
+      "targetFa": "سنگ‌های کیسهٔ صفرا و خروجی صفرا"
+    },
+    "stages": [
+      {
+        "en": "Bile components crystallize",
+        "fa": "بلوری شدن اجزای صفرا"
+      },
+      {
+        "en": "A stone forms",
+        "fa": "تشکیل سنگ"
+      },
+      {
+        "en": "Outlet may become blocked",
+        "fa": "احتمال انسداد خروجی"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "gallbladder",
+        "en": "An obstructing stone impedes emptying.",
+        "fa": "سنگ انسدادی تخلیه را مختل می‌کند."
+      }
+    ],
+    "question": {
+      "en": "Do all gallstones block bile flow?",
+      "fa": "آیا همهٔ سنگ‌های صفراوی جریان را می‌بندند؟",
+      "answerEn": "No; many stones remain nonobstructing.",
+      "answerFa": "خیر؛ بسیاری انسداد ایجاد نمی‌کنند."
+    },
+    "sources": [
+      {
+        "title": "NIDDK · Gallstones",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones"
+      }
+    ]
+  },
+  {
+    "id": "acute-cholecystitis",
+    "en": "Acute cholecystitis",
+    "fa": "کوله‌سیستیت حاد",
+    "system": "digestive",
+    "scene": "gut",
+    "organIds": [
+      "gallbladder"
+    ],
+    "mechanismEn": "Persistent cystic duct obstruction, usually by a gallstone, traps bile and raises gallbladder pressure. The wall becomes inflamed and may become ischemic; some cases arise without stones during severe illness.",
+    "mechanismFa": "انسداد پایدار مجرای سیستیک که معمولاً ناشی از سنگ است، صفرا را محبوس و فشار کیسه را زیاد می‌کند. دیواره ملتهب می‌شود و ممکن است ایسکمیک شود؛ برخی موارد در بیماری شدید بدون سنگ رخ می‌دهند.",
+    "visual": {
+      "mode": "obstruction",
+      "targetEn": "Cystic duct and inflamed gallbladder",
+      "targetFa": "مجرای سیستیک و کیسهٔ صفرای ملتهب"
+    },
+    "stages": [
+      {
+        "en": "Cystic duct remains blocked",
+        "fa": "تداوم انسداد مجرای سیستیک"
+      },
+      {
+        "en": "Bile and pressure accumulate",
+        "fa": "تجمع صفرا و افزایش فشار"
+      },
+      {
+        "en": "Gallbladder wall inflames",
+        "fa": "التهاب دیوارهٔ کیسهٔ صفرا"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "gallbladder",
+        "en": "Pressure and inflammation injure its wall.",
+        "fa": "فشار و التهاب به دیواره آسیب می‌زنند."
+      }
+    ],
+    "question": {
+      "en": "Which duct is commonly blocked?",
+      "fa": "کدام مجرا معمولاً مسدود می‌شود؟",
+      "answerEn": "The cystic duct.",
+      "answerFa": "مجرای سیستیک."
+    },
+    "sources": [
+      {
+        "title": "NHS · Acute cholecystitis",
+        "url": "https://www.nhs.uk/conditions/acute-cholecystitis/"
+      }
+    ]
+  },
+  {
+    "id": "acute-pancreatitis",
+    "en": "Acute pancreatitis",
+    "fa": "پانکراتیت حاد",
+    "system": "digestive",
+    "scene": "gut",
+    "organIds": [
+      "pancreas"
+    ],
+    "mechanismEn": "Pancreatic cell injury and inappropriate digestive enzyme activity trigger acute inflammation within the gland. Swelling and local tissue damage follow; severe inflammation can affect distant organs, but many episodes remain limited.",
+    "mechanismFa": "آسیب سلول‌های پانکراس و فعالیت نابجای آنزیم‌های گوارشی التهاب حاد غده را آغاز می‌کنند. تورم و آسیب موضعی رخ می‌دهند؛ التهاب شدید ممکن است اندام‌های دور را درگیر کند، اما بسیاری از حملات محدود می‌مانند.",
+    "visual": {
+      "mode": "inflammation",
+      "targetEn": "Pancreatic acinar tissue",
+      "targetFa": "بافت آسینی پانکراس"
+    },
+    "stages": [
+      {
+        "en": "Acinar cells are injured",
+        "fa": "آسیب سلول‌های آسینی"
+      },
+      {
+        "en": "Enzyme-mediated injury expands",
+        "fa": "گسترش آسیب وابسته به آنزیم"
+      },
+      {
+        "en": "Pancreatic inflammation develops",
+        "fa": "ایجاد التهاب پانکراس"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "pancreas",
+        "en": "Inflammation causes edema and sometimes necrosis.",
+        "fa": "التهاب ادم و گاهی نکروز ایجاد می‌کند."
+      }
+    ],
+    "question": {
+      "en": "Where is enzyme injury occurring abnormally?",
+      "fa": "آسیب آنزیمی به‌طور غیرطبیعی کجا رخ می‌دهد؟",
+      "answerEn": "Within pancreatic tissue.",
+      "answerFa": "داخل بافت پانکراس."
+    },
+    "sources": [
+      {
+        "title": "NIDDK · Pancreatitis",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/pancreatitis"
+      }
+    ]
+  },
+  {
+    "id": "chronic-pancreatitis",
+    "en": "Chronic pancreatitis",
+    "fa": "پانکراتیت مزمن",
+    "system": "digestive",
+    "scene": "gut",
+    "organIds": [
+      "pancreas",
+      "small-intestine"
+    ],
+    "mechanismEn": "Persistent or recurrent pancreatic injury produces fibrosis and loss of functioning gland tissue. Exocrine enzyme delivery can fall, impairing digestion; destruction of endocrine tissue may also reduce insulin secretion.",
+    "mechanismFa": "آسیب پایدار یا مکرر پانکراس موجب فیبروز و از دست رفتن بافت فعال غده می‌شود. رساندن آنزیم‌های برون‌ریز کاهش می‌یابد و هضم مختل می‌شود؛ تخریب بافت درون‌ریز می‌تواند ترشح انسولین را نیز کم کند.",
+    "visual": {
+      "mode": "loss",
+      "targetEn": "Fibrosed pancreatic parenchyma",
+      "targetFa": "پارانشیم فیبروزهٔ پانکراس"
+    },
+    "stages": [
+      {
+        "en": "Repeated injury causes fibrosis",
+        "fa": "فیبروز ناشی از آسیب مکرر"
+      },
+      {
+        "en": "Functional gland tissue decreases",
+        "fa": "کاهش بافت فعال غده"
+      },
+      {
+        "en": "Enzyme output may fall",
+        "fa": "احتمال کاهش خروجی آنزیم"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "pancreas",
+        "en": "Acinar and endocrine function may decline.",
+        "fa": "عملکرد آسینی و درون‌ریز ممکن است کاهش یابد."
+      },
+      {
+        "organId": "small-intestine",
+        "en": "Insufficient enzymes impair nutrient digestion.",
+        "fa": "کمبود آنزیم هضم مواد مغذی را مختل می‌کند."
+      }
+    ],
+    "question": {
+      "en": "How can pancreatic scarring affect digestion?",
+      "fa": "اسکار پانکراس چگونه هضم را تغییر می‌دهد؟",
+      "answerEn": "It can reduce digestive enzyme secretion.",
+      "answerFa": "می‌تواند ترشح آنزیم‌های گوارشی را کاهش دهد."
+    },
+    "sources": [
+      {
+        "title": "NIDDK · Pancreatitis definition and complications",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/pancreatitis/definition-facts"
+      }
+    ]
+  },
+  {
+    "id": "cirrhosis",
+    "en": "Cirrhosis",
+    "fa": "سیروز",
+    "system": "digestive",
+    "scene": "gut",
+    "organIds": [
+      "liver",
+      "oesophagus"
+    ],
+    "mechanismEn": "Fibrosis and regenerative nodules distort the liver’s architecture. Resistance to portal blood flow rises, while loss of effective hepatocyte function can impair protein synthesis and detoxification; complications vary with disease severity.",
+    "mechanismFa": "فیبروز و گره‌های بازسازی معماری کبد را تغییر می‌دهند. مقاومت جریان پورت بالا می‌رود و کاهش عملکرد مؤثر سلول‌های کبدی می‌تواند ساخت پروتئین و سم‌زدایی را مختل کند؛ عوارض به شدت بیماری بستگی دارند.",
+    "visual": {
+      "mode": "stiffness",
+      "targetEn": "Fibrotic liver and portal circulation",
+      "targetFa": "کبد فیبروزه و گردش خون پورت"
+    },
+    "stages": [
+      {
+        "en": "Fibrosis distorts liver tissue",
+        "fa": "تغییر بافت کبد با فیبروز"
+      },
+      {
+        "en": "Portal resistance increases",
+        "fa": "افزایش مقاومت پورت"
+      },
+      {
+        "en": "Portal hypertension may develop",
+        "fa": "احتمال ایجاد پرفشاری پورت"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "liver",
+        "en": "Blood flow and synthetic function are impaired.",
+        "fa": "جریان خون و عملکرد ساخت مواد مختل می‌شوند."
+      },
+      {
+        "organId": "oesophagus",
+        "en": "Portal hypertension can dilate esophageal veins.",
+        "fa": "پرفشاری پورت می‌تواند وریدهای مری را گشاد کند."
+      }
+    ],
+    "question": {
+      "en": "Why can cirrhosis produce esophageal varices?",
+      "fa": "چرا سیروز می‌تواند واریس مری ایجاد کند؟",
+      "answerEn": "Portal hypertension redirects blood into collateral veins.",
+      "answerFa": "پرفشاری پورت خون را به وریدهای جانبی هدایت می‌کند."
+    },
+    "sources": [
+      {
+        "title": "NIDDK · Cirrhosis",
+        "url": "https://www.niddk.nih.gov/health-information/liver-disease/cirrhosis/definition-facts"
+      }
+    ]
+  },
+  {
+    "id": "masld",
+    "en": "Metabolic dysfunction-associated steatotic liver disease",
+    "fa": "بیماری کبد چرب مرتبط با اختلال متابولیک",
+    "system": "digestive",
+    "scene": "gut",
+    "organIds": [
+      "liver"
+    ],
+    "mechanismEn": "Fat accumulates in hepatocytes in association with cardiometabolic dysfunction. Some people develop inflammatory liver injury and fibrosis, while others have steatosis without advanced damage; fat accumulation alone does not establish cirrhosis.",
+    "mechanismFa": "چربی در سلول‌های کبد همراه با اختلال قلبی‌متابولیک تجمع می‌یابد. برخی افراد آسیب التهابی و فیبروز پیدا می‌کنند و برخی فقط استئاتوز بدون آسیب پیشرفته دارند؛ تجمع چربی به‌تنهایی به معنای سیروز نیست.",
+    "visual": {
+      "mode": "deposits",
+      "targetEn": "Hepatocyte lipid droplets",
+      "targetFa": "قطره‌های چربی هپاتوسیت"
+    },
+    "stages": [
+      {
+        "en": "Hepatocyte fat accumulates",
+        "fa": "تجمع چربی در هپاتوسیت"
+      },
+      {
+        "en": "Cellular stress may develop",
+        "fa": "احتمال ایجاد تنش سلولی"
+      },
+      {
+        "en": "Inflammation and fibrosis may follow",
+        "fa": "احتمال التهاب و فیبروز"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "liver",
+        "en": "Steatosis may coexist with inflammatory injury.",
+        "fa": "استئاتوز ممکن است با آسیب التهابی همراه شود."
+      }
+    ],
+    "question": {
+      "en": "Does all fatty liver progress to cirrhosis?",
+      "fa": "آیا هر کبد چربی به سیروز می‌رسد؟",
+      "answerEn": "No; progression is variable.",
+      "answerFa": "خیر؛ پیشرفت بیماری متغیر است."
+    },
+    "sources": [
+      {
+        "title": "NIDDK · Fatty liver disease",
+        "url": "https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash"
+      },
+      {
+        "title": "AASLD · MASLD terminology and clinical assessment",
+        "url": "https://www.aasld.org/practice-guidelines/clinical-assessment-and-management-metabolic-dysfunction-associated-steatotic"
+      }
+    ]
+  },
+  {
+    "id": "hepatitis-b",
+    "en": "Hepatitis B",
+    "fa": "هپاتیت بی",
+    "system": "digestive",
+    "scene": "gut",
+    "organIds": [
+      "liver"
+    ],
+    "mechanismEn": "Hepatitis B virus infects liver cells and can provoke immune-mediated inflammation. Infection may resolve or persist; chronic injury can promote fibrosis and increases liver cancer risk, without identical outcomes in every person.",
+    "mechanismFa": "ویروس هپاتیت بی سلول‌های کبد را آلوده می‌کند و می‌تواند التهاب وابسته به ایمنی ایجاد کند. عفونت ممکن است برطرف شود یا پایدار بماند؛ آسیب مزمن می‌تواند فیبروز و خطر سرطان کبد را افزایش دهد، اما پیامدها یکسان نیستند.",
+    "visual": {
+      "mode": "infection",
+      "targetEn": "HBV-infected hepatocytes",
+      "targetFa": "هپاتوسیت‌های آلوده به ویروس هپاتیت بی"
+    },
+    "stages": [
+      {
+        "en": "Virus infects hepatocytes",
+        "fa": "آلودگی هپاتوسیت‌ها با ویروس"
+      },
+      {
+        "en": "Immune inflammation injures cells",
+        "fa": "آسیب سلولی بر اثر التهاب ایمنی"
+      },
+      {
+        "en": "Persistent injury may scar liver",
+        "fa": "احتمال اسکار با آسیب پایدار"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "liver",
+        "en": "Inflammatory injury can impair hepatic function.",
+        "fa": "آسیب التهابی می‌تواند عملکرد کبد را مختل کند."
+      }
+    ],
+    "question": {
+      "en": "Must hepatitis B always become chronic?",
+      "fa": "آیا هپاتیت بی همیشه مزمن می‌شود؟",
+      "answerEn": "No; some infections resolve.",
+      "answerFa": "خیر؛ بعضی عفونت‌ها برطرف می‌شوند."
+    },
+    "sources": [
+      {
+        "title": "NIDDK · Hepatitis B",
+        "url": "https://www.niddk.nih.gov/health-information/liver-disease/viral-hepatitis/hepatitis-b"
+      }
+    ]
+  },
+  {
+    "id": "achalasia",
+    "en": "Achalasia",
+    "fa": "آشالازی",
+    "system": "digestive",
+    "scene": "gut",
+    "organIds": [
+      "oesophagus"
+    ],
+    "mechanismEn": "Dysfunction of esophageal nerves impairs organized peristalsis and prevents adequate lower esophageal sphincter relaxation. Swallowed material has difficulty entering the stomach and may accumulate within an increasingly dilated esophagus.",
+    "mechanismFa": "اختلال اعصاب مری، حرکات دودی هماهنگ و شل شدن کافی اسفنکتر تحتانی را مختل می‌کند. مواد بلعیده‌شده به‌سختی وارد معده می‌شوند و ممکن است در مری که به‌تدریج گشاد می‌شود تجمع یابند.",
+    "visual": {
+      "mode": "obstruction",
+      "targetEn": "Nonrelaxing lower esophageal sphincter",
+      "targetFa": "اسفنکتر تحتانی مری با شل‌شدگی ناکافی"
+    },
+    "stages": [
+      {
+        "en": "Esophageal neural control fails",
+        "fa": "اختلال کنترل عصبی مری"
+      },
+      {
+        "en": "Sphincter relaxation is inadequate",
+        "fa": "شل‌شدگی ناکافی اسفنکتر"
+      },
+      {
+        "en": "Swallowed material accumulates",
+        "fa": "تجمع مواد بلعیده‌شده"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "oesophagus",
+        "en": "Poor emptying can cause dilation.",
+        "fa": "تخلیهٔ ناکافی می‌تواند اتساع ایجاد کند."
+      }
+    ],
+    "question": {
+      "en": "Is achalasia caused by excessive downward peristalsis?",
+      "fa": "آیا آشالازی ناشی از حرکت دودی رو به پایین بیش‌ازحد است؟",
+      "answerEn": "No; peristalsis and sphincter relaxation are impaired.",
+      "answerFa": "خیر؛ حرکت دودی و شل‌شدگی اسفنکتر مختل‌اند."
+    },
+    "sources": [
+      {
+        "title": "NHS · Achalasia",
+        "url": "https://www.nhs.uk/conditions/achalasia/"
+      }
+    ]
+  },
+  {
+    "id": "lactose-intolerance",
+    "en": "Lactose intolerance",
+    "fa": "عدم تحمل لاکتوز",
+    "system": "digestive",
+    "scene": "gut",
+    "organIds": [
+      "small-intestine",
+      "large-intestine"
+    ],
+    "mechanismEn": "Insufficient small-intestinal lactase leaves some lactose undigested. It draws water into the bowel and reaches colonic bacteria, which ferment it to produce gas; symptoms depend on dose and individual tolerance.",
+    "mechanismFa": "کمبود لاکتاز رودهٔ باریک بخشی از لاکتوز را هضم‌نشده باقی می‌گذارد. لاکتوز آب را به روده می‌کشد و با رسیدن به باکتری‌های کولون تخمیر و گاز تولید می‌کند؛ علائم به مقدار و تحمل فرد بستگی دارند.",
+    "visual": {
+      "mode": "loss",
+      "targetEn": "Brush-border lactase and undigested lactose",
+      "targetFa": "لاکتاز حاشیهٔ مسواکی و لاکتوز هضم‌نشده"
+    },
+    "stages": [
+      {
+        "en": "Lactase activity is insufficient",
+        "fa": "فعالیت ناکافی لاکتاز"
+      },
+      {
+        "en": "Lactose reaches the colon",
+        "fa": "رسیدن لاکتوز به کولون"
+      },
+      {
+        "en": "Fermentation produces gas",
+        "fa": "تولید گاز با تخمیر"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "small-intestine",
+        "en": "Lactose digestion is incomplete.",
+        "fa": "هضم لاکتوز ناکامل است."
+      },
+      {
+        "organId": "large-intestine",
+        "en": "Fermentation and osmotic water cause symptoms.",
+        "fa": "تخمیر و آب اسمزی علائم ایجاد می‌کنند."
+      }
+    ],
+    "question": {
+      "en": "Is lactose intolerance a milk-protein allergy?",
+      "fa": "آیا عدم تحمل لاکتوز آلرژی به پروتئین شیر است؟",
+      "answerEn": "No; it is impaired lactose digestion.",
+      "answerFa": "خیر؛ اختلال هضم لاکتوز است."
+    },
+    "sources": [
+      {
+        "title": "NIDDK · Lactose intolerance",
+        "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance"
+      }
+    ]
+  },
+  {
+    "id": "colon-cancer",
+    "en": "Colon cancer",
+    "fa": "سرطان کولون",
+    "system": "digestive",
+    "scene": "gut",
+    "organIds": [
+      "large-intestine"
+    ],
+    "mechanismEn": "Malignant cells arise in the colon and can invade progressively deeper wall layers. A growing tumor may bleed or narrow the lumen; spread to distant organs is possible but is not present in every case.",
+    "mechanismFa": "سلول‌های بدخیم در کولون ایجاد می‌شوند و می‌توانند به لایه‌های عمیق‌تر دیواره نفوذ کنند. تومور در حال رشد ممکن است خون‌ریزی کند یا مجرا را تنگ سازد؛ انتشار دوردست ممکن است، اما در همهٔ موارد وجود ندارد.",
+    "visual": {
+      "mode": "overactivity",
+      "targetEn": "Colonic tumor and bowel lumen",
+      "targetFa": "تومور کولون و مجرای روده"
+    },
+    "stages": [
+      {
+        "en": "Malignant growth develops",
+        "fa": "ایجاد رشد بدخیم"
+      },
+      {
+        "en": "Tumor invades the bowel wall",
+        "fa": "تهاجم تومور به دیوارهٔ روده"
+      },
+      {
+        "en": "Lumen may narrow",
+        "fa": "احتمال تنگ شدن مجرا"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "large-intestine",
+        "en": "Tumor growth can obstruct or bleed.",
+        "fa": "رشد تومور می‌تواند انسداد یا خون‌ریزی ایجاد کند."
+      }
+    ],
+    "question": {
+      "en": "Does a colon tumor always mean distant spread?",
+      "fa": "آیا تومور کولون همیشه به معنای انتشار دوردست است؟",
+      "answerEn": "No; localized disease also occurs.",
+      "answerFa": "خیر؛ بیماری موضعی هم وجود دارد."
+    },
+    "sources": [
+      {
+        "title": "National Cancer Institute · Colon cancer",
+        "url": "https://www.cancer.gov/types/colorectal/patient/colon-treatment-pdq"
+      }
+    ]
+  },
+  {
+    "id": "chronic-kidney-disease",
+    "en": "Chronic kidney disease",
+    "fa": "بیماری مزمن کلیه",
+    "system": "renal",
+    "scene": "nephron",
+    "organIds": [
+      "kidneys"
+    ],
+    "mechanismEn": "Persistent kidney damage or reduced function limits filtration and regulation of water, electrolytes, and waste. The pattern depends on the cause; early disease may preserve urine production despite impaired kidney performance.",
+    "mechanismFa": "آسیب پایدار کلیه یا کاهش عملکرد، تصفیه و تنظیم آب، الکترولیت‌ها و مواد زائد را محدود می‌کند. الگو به علت بستگی دارد؛ در مراحل اولیه با وجود اختلال عملکرد ممکن است تولید ادرار حفظ شود.",
+    "visual": {
+      "mode": "loss",
+      "targetEn": "Functioning nephrons",
+      "targetFa": "نفرون‌های فعال"
+    },
+    "stages": [
+      {
+        "en": "Kidney damage persists",
+        "fa": "تداوم آسیب کلیه"
+      },
+      {
+        "en": "Functional reserve decreases",
+        "fa": "کاهش ذخیرهٔ عملکردی"
+      },
+      {
+        "en": "Waste regulation becomes impaired",
+        "fa": "اختلال تنظیم مواد زائد"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "kidneys",
+        "en": "Filtration and homeostasis may decline.",
+        "fa": "تصفیه و حفظ تعادل داخلی ممکن است کاهش یابد."
+      }
+    ],
+    "question": {
+      "en": "Does normal urine volume exclude kidney disease?",
+      "fa": "آیا حجم طبیعی ادرار بیماری کلیه را رد می‌کند؟",
+      "answerEn": "No; filtration may be impaired despite urine production.",
+      "answerFa": "خیر؛ با تولید ادرار هم تصفیه ممکن است مختل باشد."
+    },
+    "sources": [
+      {
+        "title": "NIDDK · Chronic kidney disease",
+        "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd"
+      }
+    ]
+  },
+  {
+    "id": "acute-kidney-injury",
+    "en": "Acute kidney injury",
+    "fa": "آسیب حاد کلیه",
+    "system": "renal",
+    "scene": "nephron",
+    "organIds": [
+      "kidneys"
+    ],
+    "mechanismEn": "A sudden fall in kidney function can result from reduced blood supply, tissue injury, or urinary obstruction. Filtration drops and wastes accumulate; the mechanism and degree of reversibility depend on the underlying cause.",
+    "mechanismFa": "افت ناگهانی عملکرد کلیه ممکن است از کاهش خون‌رسانی، آسیب بافت یا انسداد ادراری ناشی شود. تصفیه کم و مواد زائد جمع می‌شوند؛ مکانیسم و میزان برگشت‌پذیری به علت زمینه‌ای بستگی دارند.",
+    "visual": {
+      "mode": "weakness",
+      "targetEn": "Renal perfusion and filtration",
+      "targetFa": "خون‌رسانی و تصفیهٔ کلیه"
+    },
+    "stages": [
+      {
+        "en": "Perfusion or renal function is disrupted",
+        "fa": "اختلال خون‌رسانی یا عملکرد کلیه"
+      },
+      {
+        "en": "Filtration falls rapidly",
+        "fa": "افت سریع تصفیه"
+      },
+      {
+        "en": "Waste and fluid may accumulate",
+        "fa": "احتمال تجمع مواد زائد و مایع"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "kidneys",
+        "en": "Rapid dysfunction impairs waste clearance.",
+        "fa": "اختلال سریع، دفع مواد زائد را کم می‌کند."
+      }
+    ],
+    "question": {
+      "en": "Must acute kidney injury originate inside kidney tissue?",
+      "fa": "آیا آسیب حاد حتماً از داخل بافت کلیه شروع می‌شود؟",
+      "answerEn": "No; low blood flow or obstruction can also cause it.",
+      "answerFa": "خیر؛ کاهش جریان یا انسداد هم می‌تواند علت باشد."
+    },
+    "sources": [
+      {
+        "title": "NHS · Acute kidney injury",
+        "url": "https://www.nhs.uk/conditions/acute-kidney-injury/"
+      }
+    ]
+  },
+  {
+    "id": "diabetic-kidney-disease",
+    "en": "Diabetic kidney disease",
+    "fa": "بیماری کلیوی دیابتی",
+    "system": "renal",
+    "scene": "nephron",
+    "organIds": [
+      "kidneys"
+    ],
+    "mechanismEn": "Long-standing diabetes can damage glomerular vessels and the filtration barrier. Albumin may escape into urine, and progressive scarring can reduce filtration; high blood pressure can add further stress to these structures.",
+    "mechanismFa": "دیابت طولانی‌مدت می‌تواند به عروق گلومرولی و سد تصفیه آسیب بزند. آلبومین ممکن است وارد ادرار شود و اسکار پیشرونده تصفیه را کم کند؛ فشار خون بالا می‌تواند فشار بیشتری به این ساختارها وارد کند.",
+    "visual": {
+      "mode": "leak",
+      "targetEn": "Glomerular filtration barrier",
+      "targetFa": "سد تصفیهٔ گلومرولی"
+    },
+    "stages": [
+      {
+        "en": "Diabetes injures renal vessels",
+        "fa": "آسیب عروق کلیوی با دیابت"
+      },
+      {
+        "en": "Barrier selectivity is impaired",
+        "fa": "اختلال انتخاب‌گری سد"
+      },
+      {
+        "en": "Albumin may enter urine",
+        "fa": "احتمال ورود آلبومین به ادرار"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "kidneys",
+        "en": "Glomerular injury can cause protein leakage.",
+        "fa": "آسیب گلومرولی می‌تواند نشت پروتئین ایجاد کند."
+      }
+    ],
+    "question": {
+      "en": "Why is urine albumin informative?",
+      "fa": "چرا آلبومین ادرار اطلاعات مهمی می‌دهد؟",
+      "answerEn": "It can signal filtration-barrier injury.",
+      "answerFa": "می‌تواند نشانگر آسیب سد تصفیه باشد."
+    },
+    "sources": [
+      {
+        "title": "NIDDK · Diabetic kidney disease",
+        "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/diabetic-kidney-disease"
+      }
+    ]
+  },
+  {
+    "id": "iga-nephropathy",
+    "en": "IgA nephropathy",
+    "fa": "نفروپاتی IgA",
+    "system": "renal",
+    "scene": "nephron",
+    "organIds": [
+      "kidneys"
+    ],
+    "mechanismEn": "IgA-containing immune deposits accumulate in glomeruli and trigger inflammation. The damaged filtering units may leak blood and protein, while persistent injury can produce scarring; the rate of progression varies considerably.",
+    "mechanismFa": "رسوبات ایمنی حاوی IgA در گلومرول‌ها تجمع می‌یابند و التهاب ایجاد می‌کنند. واحدهای تصفیهٔ آسیب‌دیده ممکن است خون و پروتئین نشت دهند و آسیب پایدار اسکار بسازد؛ سرعت پیشرفت بسیار متفاوت است.",
+    "visual": {
+      "mode": "deposits",
+      "targetEn": "Glomerular IgA immune deposits",
+      "targetFa": "رسوبات ایمنی IgA گلومرولی"
+    },
+    "stages": [
+      {
+        "en": "Immune deposits accumulate",
+        "fa": "تجمع رسوبات ایمنی"
+      },
+      {
+        "en": "Glomeruli become inflamed",
+        "fa": "التهاب گلومرول‌ها"
+      },
+      {
+        "en": "Blood or protein can leak",
+        "fa": "احتمال نشت خون یا پروتئین"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "kidneys",
+        "en": "Inflammation damages the glomerular filter.",
+        "fa": "التهاب به صافی گلومرولی آسیب می‌زند."
+      }
+    ],
+    "question": {
+      "en": "What initiates the local immune injury?",
+      "fa": "آسیب ایمنی موضعی با چه چیزی آغاز می‌شود؟",
+      "answerEn": "IgA-containing deposits in glomeruli.",
+      "answerFa": "رسوبات حاوی IgA در گلومرول‌ها."
+    },
+    "sources": [
+      {
+        "title": "NIDDK · IgA nephropathy",
+        "url": "https://www.niddk.nih.gov/health-information/kidney-disease/iga-nephropathy"
+      }
+    ]
+  },
+  {
+    "id": "polycystic-kidney-disease",
+    "en": "Polycystic kidney disease",
+    "fa": "بیماری کلیهٔ پلی‌کیستیک",
+    "system": "renal",
+    "scene": "nephron",
+    "organIds": [
+      "kidneys"
+    ],
+    "mechanismEn": "Inherited abnormalities promote growth of many fluid-filled renal cysts. Expanding cysts distort nearby tissue and can progressively reduce functioning kidney mass; cyst burden and effects differ among genetic forms and individuals.",
+    "mechanismFa": "اختلالات ارثی باعث رشد کیست‌های متعدد پر از مایع در کلیه می‌شوند. کیست‌های در حال بزرگ شدن بافت مجاور را تغییر می‌دهند و می‌توانند تودهٔ فعال کلیه را کم کنند؛ شدت و پیامدها متفاوت‌اند.",
+    "visual": {
+      "mode": "dilation",
+      "targetEn": "Renal cysts and compressed parenchyma",
+      "targetFa": "کیست‌های کلیوی و پارانشیم فشرده"
+    },
+    "stages": [
+      {
+        "en": "Multiple cysts develop",
+        "fa": "تشکیل کیست‌های متعدد"
+      },
+      {
+        "en": "Cysts expand and distort tissue",
+        "fa": "اتساع کیست و تغییر بافت"
+      },
+      {
+        "en": "Functional tissue may decrease",
+        "fa": "احتمال کاهش بافت فعال"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "kidneys",
+        "en": "Cyst expansion can impair kidney function.",
+        "fa": "بزرگ شدن کیست می‌تواند عملکرد را مختل کند."
+      }
+    ],
+    "question": {
+      "en": "Are these cysts simply retained urine in the bladder?",
+      "fa": "آیا این کیست‌ها صرفاً ادرار محبوس در مثانه‌اند؟",
+      "answerEn": "No; they develop within kidney tissue.",
+      "answerFa": "خیر؛ داخل بافت کلیه ایجاد می‌شوند."
+    },
+    "sources": [
+      {
+        "title": "NIDDK · Polycystic kidney disease",
+        "url": "https://www.niddk.nih.gov/health-information/kidney-disease/polycystic-kidney-disease"
+      }
+    ]
+  },
+  {
+    "id": "kidney-stones",
+    "en": "Kidney stones",
+    "fa": "سنگ کلیه",
+    "system": "renal",
+    "scene": "nephron",
+    "organIds": [
+      "kidneys"
+    ],
+    "mechanismEn": "Minerals or other urinary substances crystallize into solid stones. A stone lodged in the ureter may obstruct drainage, raising pressure upstream and producing colicky pain; small stones may pass without significant obstruction.",
+    "mechanismFa": "مواد معدنی یا مواد دیگر ادرار به سنگ جامد تبدیل می‌شوند. گیر کردن سنگ در حالب ممکن است تخلیه را ببندد، فشار بالادست و درد قولنجی ایجاد کند؛ سنگ کوچک ممکن است بدون انسداد مهم دفع شود.",
+    "visual": {
+      "mode": "obstruction",
+      "targetEn": "Ureteral lumen and upstream collecting system",
+      "targetFa": "مجرای حالب و سیستم جمع‌کنندهٔ بالادست"
+    },
+    "stages": [
+      {
+        "en": "Urinary crystals form a stone",
+        "fa": "تشکیل سنگ از بلورهای ادراری"
+      },
+      {
+        "en": "Stone may lodge in ureter",
+        "fa": "احتمال گیر کردن در حالب"
+      },
+      {
+        "en": "Upstream pressure increases",
+        "fa": "افزایش فشار بالادست"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "kidneys",
+        "en": "Obstructed drainage can dilate collecting spaces.",
+        "fa": "انسداد تخلیه می‌تواند فضاهای جمع‌کننده را گشاد کند."
+      }
+    ],
+    "question": {
+      "en": "Why can a ureteral stone affect the kidney?",
+      "fa": "چرا سنگ حالب می‌تواند کلیه را درگیر کند؟",
+      "answerEn": "It blocks urine leaving the kidney.",
+      "answerFa": "مسیر خروج ادرار کلیه را می‌بندد."
+    },
+    "sources": [
+      {
+        "title": "NIDDK · Kidney stones",
+        "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/definition-facts"
+      }
+    ]
+  },
+  {
+    "id": "pyelonephritis",
+    "en": "Pyelonephritis",
+    "fa": "پیلونفریت",
+    "system": "renal",
+    "scene": "nephron",
+    "organIds": [
+      "kidneys"
+    ],
+    "mechanismEn": "Bacteria usually ascend from the lower urinary tract to infect the kidney. Inflammation involves renal tissue and collecting structures; severe or recurrent infection may cause additional injury, but permanent damage is not inevitable.",
+    "mechanismFa": "باکتری‌ها معمولاً از دستگاه ادراری تحتانی صعود می‌کنند و کلیه را آلوده می‌سازند. التهاب بافت کلیه و ساختارهای جمع‌کننده را درگیر می‌کند؛ عفونت شدید یا مکرر ممکن است آسیب بیشتری ایجاد کند، اما آسیب دائمی حتمی نیست.",
+    "visual": {
+      "mode": "infection",
+      "targetEn": "Renal pelvis and kidney tissue",
+      "targetFa": "لگنچه و بافت کلیه"
+    },
+    "stages": [
+      {
+        "en": "Bacteria ascend the urinary tract",
+        "fa": "صعود باکتری در دستگاه ادراری"
+      },
+      {
+        "en": "Renal tissue becomes infected",
+        "fa": "عفونت بافت کلیه"
+      },
+      {
+        "en": "Local inflammation develops",
+        "fa": "ایجاد التهاب موضعی"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "kidneys",
+        "en": "Bacterial inflammation injures renal tissue.",
+        "fa": "التهاب باکتریایی بافت کلیه را آسیب می‌زند."
+      }
+    ],
+    "question": {
+      "en": "What is the usual route of infection?",
+      "fa": "مسیر معمول عفونت چیست؟",
+      "answerEn": "Ascending from the lower urinary tract.",
+      "answerFa": "صعود از دستگاه ادراری تحتانی."
+    },
+    "sources": [
+      {
+        "title": "NIDDK · Kidney infection",
+        "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-infection-pyelonephritis"
+      }
+    ]
+  },
+  {
+    "id": "bacterial-cystitis",
+    "en": "Bacterial cystitis",
+    "fa": "سیستیت باکتریایی",
+    "system": "renal",
+    "scene": "nephron",
+    "organIds": [
+      "bladder"
+    ],
+    "mechanismEn": "Bacteria enter the bladder and multiply on its lining, causing local inflammation. Irritation produces urgency and painful urination; infection can sometimes ascend toward the kidneys, but uncomplicated cystitis remains confined to the bladder.",
+    "mechanismFa": "باکتری‌ها وارد مثانه می‌شوند و روی پوشش آن تکثیر می‌کنند و التهاب موضعی می‌سازند. تحریک باعث فوریت و درد ادرار می‌شود؛ عفونت گاهی به کلیه صعود می‌کند، اما سیستیت ساده به مثانه محدود است.",
+    "visual": {
+      "mode": "infection",
+      "targetEn": "Bladder urothelium",
+      "targetFa": "اوروتلیوم مثانه"
+    },
+    "stages": [
+      {
+        "en": "Bacteria reach the bladder",
+        "fa": "رسیدن باکتری‌ها به مثانه"
+      },
+      {
+        "en": "Urothelium becomes inflamed",
+        "fa": "التهاب اوروتلیوم"
+      },
+      {
+        "en": "Bladder sensation is irritated",
+        "fa": "تحریک حس مثانه"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "bladder",
+        "en": "Inflammation causes urgency and dysuria.",
+        "fa": "التهاب فوریت و درد ادرار ایجاد می‌کند."
+      }
+    ],
+    "question": {
+      "en": "Is every urinary infection a kidney infection?",
+      "fa": "آیا هر عفونت ادراری عفونت کلیه است؟",
+      "answerEn": "No; infection may be limited to the bladder.",
+      "answerFa": "خیر؛ عفونت می‌تواند به مثانه محدود باشد."
+    },
+    "sources": [
+      {
+        "title": "NIDDK · Bladder infection",
+        "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/bladder-infection-uti-in-adults/definition-facts"
+      }
+    ]
+  },
+  {
+    "id": "lupus-nephritis",
+    "en": "Lupus nephritis",
+    "fa": "نفریت لوپوسی",
+    "system": "renal",
+    "scene": "nephron",
+    "organIds": [
+      "kidneys"
+    ],
+    "mechanismEn": "In systemic lupus, immune-mediated injury can inflame renal filtering structures. Barrier damage permits protein loss and sometimes blood in urine; ongoing inflammation may reduce filtration or leave scars, with several distinct tissue patterns.",
+    "mechanismFa": "در لوپوس سیستمیک، آسیب وابسته به ایمنی می‌تواند ساختارهای تصفیهٔ کلیه را ملتهب کند. آسیب سد موجب دفع پروتئین و گاهی خون می‌شود؛ التهاب مداوم ممکن است تصفیه را کم یا اسکار ایجاد کند و الگوهای بافتی متفاوت‌اند.",
+    "visual": {
+      "mode": "inflammation",
+      "targetEn": "Immune-injured renal glomeruli",
+      "targetFa": "گلومرول‌های کلیوی با آسیب ایمنی"
+    },
+    "stages": [
+      {
+        "en": "Autoimmune injury reaches kidney",
+        "fa": "رسیدن آسیب خودایمنی به کلیه"
+      },
+      {
+        "en": "Glomerular inflammation develops",
+        "fa": "ایجاد التهاب گلومرولی"
+      },
+      {
+        "en": "Protein leakage may increase",
+        "fa": "احتمال افزایش نشت پروتئین"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "kidneys",
+        "en": "Inflammation can compromise filtration.",
+        "fa": "التهاب می‌تواند تصفیه را مختل کند."
+      }
+    ],
+    "question": {
+      "en": "Does all lupus necessarily involve kidneys?",
+      "fa": "آیا هر لوپوسی الزاماً کلیه را درگیر می‌کند؟",
+      "answerEn": "No; lupus nephritis is one possible manifestation.",
+      "answerFa": "خیر؛ نفریت یکی از تظاهرات احتمالی لوپوس است."
+    },
+    "sources": [
+      {
+        "title": "NIDDK · Lupus nephritis",
+        "url": "https://www.niddk.nih.gov/health-information/kidney-disease/lupus-nephritis"
+      }
+    ]
+  },
+  {
+    "id": "hydronephrosis",
+    "en": "Hydronephrosis",
+    "fa": "هیدرونفروز",
+    "system": "renal",
+    "scene": "nephron",
+    "organIds": [
+      "kidneys"
+    ],
+    "mechanismEn": "Impaired urine drainage dilates the renal collecting system. Persistent pressure can compress functioning kidney tissue and reduce filtration; dilation can have several causes and does not always mean permanent damage.",
+    "mechanismFa": "اختلال تخلیهٔ ادرار سیستم جمع‌کنندهٔ کلیه را گشاد می‌کند. فشار پایدار می‌تواند بافت فعال کلیه را بفشارد و تصفیه را کم کند؛ اتساع علل مختلف دارد و همیشه به معنای آسیب دائمی نیست.",
+    "visual": {
+      "mode": "dilation",
+      "targetEn": "Renal pelvis and calyces",
+      "targetFa": "لگنچه و کالیس‌های کلیه"
+    },
+    "stages": [
+      {
+        "en": "Urine drainage is impaired",
+        "fa": "اختلال تخلیهٔ ادرار"
+      },
+      {
+        "en": "Collecting spaces dilate",
+        "fa": "اتساع فضاهای جمع‌کننده"
+      },
+      {
+        "en": "Pressure may injure parenchyma",
+        "fa": "احتمال آسیب پارانشیم با فشار"
+      }
+    ],
+    "effects": [
+      {
+        "organId": "kidneys",
+        "en": "Sustained obstruction can reduce filtration.",
+        "fa": "انسداد پایدار می‌تواند تصفیه را کاهش دهد."
+      }
+    ],
+    "question": {
+      "en": "What is dilated in hydronephrosis?",
+      "fa": "در هیدرونفروز چه ساختاری گشاد می‌شود؟",
+      "answerEn": "The renal collecting system.",
+      "answerFa": "سیستم جمع‌کنندهٔ کلیه."
+    },
+    "sources": [
+      {
+        "title": "NHS · Hydronephrosis",
+        "url": "https://www.nhs.uk/conditions/hydronephrosis/"
+      }
+    ]
+  }
+]

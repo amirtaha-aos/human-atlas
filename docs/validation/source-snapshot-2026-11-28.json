@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-28",
+  "context": "Clean monorepo source snapshot",
+  "sourceHygiene": "passed",
+  "webChecks": [
+    "validate",
+    "validate:organs",
+    "validate:controls",
+    "validate:integration",
+    "validate:eye",
+    "validate:learning",
+    "validate:learning:3d",
+    "validate:brain:rendering",
+    "validate:dissection",
+    "validate:dissection:drag",
+    "validate:brain:class",
+    "validate-quest-app.mjs"
+  ],
+  "webChecksPassed": true,
+  "bodyStructures": 2827,
+  "brainStructures": 437,
+  "bodyOrganPages": 38,
+  "eyeReferenceMeshes": 23,
+  "physiologicalProcesses": 11,
+  "diseaseEntries": 100,
+  "browserVisualSweepPerformedInThisPublication": false,
+  "physicalQuestTested": false,
+  "publicInternetClassroomReliabilityVerified": false,
+  "cleanUnityImportCompileAndAnatomyPassed": true,
+  "cleanSourceMacBuildPassed": true,
+  "macArchitectures": [
+    "x86_64",
+    "arm64"
+  ],
+  "macLocalCodeSignatureVerified": true,
+  "macNotarized": false
+}

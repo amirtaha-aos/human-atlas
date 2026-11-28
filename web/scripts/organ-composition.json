@@ -1,0 +1,5184 @@
+{
+  "heart": {
+    "summaryFa": "قلب از حفره‌ها، دریچه‌ها، دیوارهٔ عضلانی و سامانهٔ هدایتی تشکیل شده است.",
+    "summaryEn": "The heart combines chambers, valves, muscular walls and a conduction system.",
+    "sources": [
+      {
+        "title": "OpenStax · Heart anatomy",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy"
+      },
+      {
+        "title": "OpenStax · Cardiac conduction",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity"
+      },
+      {
+        "title": "University of Leeds · Cardiac histology",
+        "url": "https://histology.leeds.ac.uk/home/circulatory/heart/"
+      },
+      {
+        "title": "University of Leeds · Cardiac muscle",
+        "url": "https://histology.leeds.ac.uk/home/tissue_types/muscle/muscle_cardiac/"
+      }
+    ],
+    "tree": [
+      {
+        "id": "chambers",
+        "fa": "حفره‌ها",
+        "en": "Chambers",
+        "noteFa": "دو دهلیز دریافت‌کننده و دو بطن پمپ‌کنندهٔ خون.",
+        "noteEn": "Two receiving atria and two pumping ventricles.",
+        "labels": [],
+        "children": [
+          {
+            "id": "right-atrium",
+            "fa": "دهلیز راست",
+            "en": "Right atrium",
+            "noteFa": "خون وریدی بدن و قلب را دریافت می‌کند.",
+            "noteEn": "Receives venous blood from the body and heart.",
+            "labels": [
+              "Right atrium"
+            ]
+          },
+          {
+            "id": "left-atrium",
+            "fa": "دهلیز چپ",
+            "en": "Left atrium",
+            "noteFa": "خون اکسیژن‌دار ریه‌ها را دریافت می‌کند.",
+            "noteEn": "Receives oxygenated blood from the lungs.",
+            "labels": [
+              "Left atrium"
+            ]
+          },
+          {
+            "id": "right-ventricle",
+            "fa": "بطن راست",
+            "en": "Right ventricle",
+            "noteFa": "خون را به گردش ریوی می‌فرستد.",
+            "noteEn": "Pumps blood into the pulmonary circulation.",
+            "labels": [
+              "Right ventricle"
+            ]
+          },
+          {
+            "id": "left-ventricle",
+            "fa": "بطن چپ",
+            "en": "Left ventricle",
+            "noteFa": "خون را با فشار به گردش عمومی می‌فرستد.",
+            "noteEn": "Pumps blood under pressure into the systemic circulation.",
+            "labels": [
+              "Left ventricle"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "valves",
+        "fa": "دریچه‌ها",
+        "en": "Valves",
+        "noteFa": "گرادیان فشار آن‌ها را باز و بسته می‌کند؛ جریان را یک‌طرفه نگه می‌دارند.",
+        "noteEn": "Pressure gradients open and close them to maintain one-way flow.",
+        "labels": [],
+        "children": [
+          {
+            "id": "tricuspid",
+            "fa": "سه‌لتی",
+            "en": "Tricuspid",
+            "noteFa": "دریچهٔ میان دهلیز راست و بطن راست.",
+            "noteEn": "Valve between the right atrium and right ventricle.",
+            "labels": [],
+            "children": [
+              {
+                "id": "tricuspid-anterior",
+                "fa": "لت قدامی",
+                "en": "Anterior cusp",
+                "noteFa": "بخشی از دریچهٔ سه‌لتی؛ مانع برگشت خون هنگام انقباض بطن.",
+                "noteEn": "Tricuspid component limiting backflow during ventricular contraction.",
+                "labels": []
+              },
+              {
+                "id": "tricuspid-inferior",
+                "fa": "لت تحتانی",
+                "en": "Inferior cusp",
+                "noteFa": "لت تحتانی دریچهٔ سه‌لتی، مرتبط با طناب‌های وتری.",
+                "noteEn": "Inferior tricuspid leaflet, supported by tendinous cords.",
+                "labels": [
+                  "Inferior leaflet of right atrioventricular valve"
+                ]
+              },
+              {
+                "id": "tricuspid-septal",
+                "fa": "لت سپتالی",
+                "en": "Septal cusp",
+                "noteFa": "لت نزدیک تیغهٔ بین‌بطنی در دریچهٔ سه‌لتی.",
+                "noteEn": "Tricuspid leaflet adjacent to the interventricular septum.",
+                "labels": [
+                  "Septal leaflet of right atrioventricular valve"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "mitral",
+            "fa": "میترال",
+            "en": "Mitral",
+            "noteFa": "دریچهٔ میان دهلیز چپ و بطن چپ.",
+            "noteEn": "Valve between the left atrium and left ventricle.",
+            "labels": [],
+            "children": [
+              {
+                "id": "mitral-anterior",
+                "fa": "لت قدامی",
+                "en": "Anterior leaflet",
+                "noteFa": "لت قدامی میترال؛ همراه لت خلفی دهانه را می‌بندد.",
+                "noteEn": "Anterior mitral leaflet; coapts with the posterior leaflet.",
+                "labels": []
+              },
+              {
+                "id": "mitral-posterior",
+                "fa": "لت خلفی",
+                "en": "Posterior leaflet",
+                "noteFa": "لت خلفی میترال؛ به مهار برگشت دهلیزی کمک می‌کند.",
+                "noteEn": "Posterior mitral leaflet; helps prevent atrial backflow.",
+                "labels": [
+                  "Posterior leaflet of left atrioventricular valve"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "aortic",
+            "fa": "آئورتی",
+            "en": "Aortic",
+            "noteFa": "دریچهٔ خروجی بطن چپ؛ مانع برگشت خون آئورت.",
+            "noteEn": "Left ventricular outlet valve preventing aortic backflow.",
+            "labels": [
+              "Left coronary leaflet",
+              "Right coronary leaflet",
+              "Non-coronary leaflet"
+            ]
+          },
+          {
+            "id": "pulmonary",
+            "fa": "ریوی",
+            "en": "Pulmonary",
+            "noteFa": "دریچهٔ خروجی بطن راست؛ مانع برگشت خون تنهٔ ریوی.",
+            "noteEn": "Right ventricular outlet valve preventing pulmonary-trunk backflow.",
+            "labels": [
+              "Anterior semilunar leaflet of pulmonary valve",
+              "Left semilunar leaflet of pulmonary valve",
+              "Right semilunar leaflet of pulmonary valve"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wall",
+        "fa": "دیواره",
+        "en": "Wall",
+        "noteFa": "پوشش داخلی، عضله و پوشش خارجی قلب.",
+        "noteEn": "Inner lining, contractile muscle and outer cardiac covering.",
+        "labels": [],
+        "children": [
+          {
+            "id": "endocardium",
+            "fa": "اندوکارد",
+            "en": "Endocardium",
+            "noteFa": "پوشش اندوتلیالی داخلی حفره‌ها و دریچه‌ها.",
+            "noteEn": "Endothelial lining of chambers and valves.",
+            "labels": []
+          },
+          {
+            "id": "myocardium",
+            "fa": "میوکارد",
+            "en": "Myocardium",
+            "noteFa": "بافت عضلانی مولد نیروی پمپ قلب.",
+            "noteEn": "Muscle tissue generating cardiac pumping force.",
+            "labels": [],
+            "children": [
+              {
+                "id": "cardiomyocytes",
+                "fa": "کاردیومیوسیت‌ها",
+                "en": "Cardiomyocytes",
+                "noteFa": "سلول‌های عضلانی منشعب با انقباض وابسته به کلسیم.",
+                "noteEn": "Branching muscle cells with calcium-dependent contraction.",
+                "labels": []
+              },
+              {
+                "id": "intercalated-discs",
+                "fa": "دیسک‌های بینابینی",
+                "en": "Intercalated discs",
+                "noteFa": "اتصال مکانیکی و الکتریکی سلول‌های عضلهٔ قلب.",
+                "noteEn": "Mechanical and electrical coupling between cardiac muscle cells.",
+                "labels": [],
+                "children": [
+                  {
+                    "id": "desmosomes",
+                    "fa": "دسموزوم‌ها",
+                    "en": "Desmosomes",
+                    "noteFa": "اتصال مقاوم در برابر تنش انقباضی.",
+                    "noteEn": "Adhesion resisting contractile stress.",
+                    "labels": []
+                  },
+                  {
+                    "id": "gap-junctions",
+                    "fa": "اتصالات شکاف‌دار",
+                    "en": "Gap junctions",
+                    "noteFa": "عبور جریان یونی میان سلول‌های مجاور.",
+                    "noteEn": "Permit ionic current between neighbouring cells.",
+                    "labels": []
+                  },
+                  {
+                    "id": "fascia-adherens",
+                    "fa": "فاسیای چسبنده",
+                    "en": "Fascia adherens",
+                    "noteFa": "اتصال رشته‌های اکتین به مرز سلولی.",
+                    "noteEn": "Anchors actin filaments at cell boundaries.",
+                    "labels": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "epicardium",
+            "fa": "اپیکارد",
+            "en": "Epicardium",
+            "noteFa": "لایهٔ احشایی پریکارد سروزی روی سطح قلب.",
+            "noteEn": "Visceral layer of serous pericardium covering the heart.",
+            "labels": []
+          }
+        ]
+      },
+      {
+        "id": "support",
+        "fa": "ساختارهای پشتیبان",
+        "en": "Supporting structures",
+        "noteFa": "بافت‌های تثبیت‌کنندهٔ حفره‌ها و دریچه‌ها.",
+        "noteEn": "Structures stabilizing chambers and valves.",
+        "labels": [],
+        "children": [
+          {
+            "id": "septa",
+            "fa": "تیغه‌های بین‌حفره‌ای",
+            "en": "Septa",
+            "noteFa": "دو سمت قلب را از یکدیگر جدا می‌کنند.",
+            "noteEn": "Partition the right and left sides of the heart.",
+            "labels": []
+          },
+          {
+            "id": "chordae",
+            "fa": "طناب‌های وتری",
+            "en": "Chordae tendineae",
+            "noteFa": "لت‌های دهلیزی‌بطنی را به عضلات پاپیلری متصل می‌کنند.",
+            "noteEn": "Connect atrioventricular valve leaflets to papillary muscles.",
+            "labels": []
+          },
+          {
+            "id": "papillary",
+            "fa": "عضلات پاپیلری",
+            "en": "Papillary muscles",
+            "noteFa": "با کشیدن طناب‌ها، از واژگونی لت‌ها هنگام سیستول جلوگیری می‌کنند.",
+            "noteEn": "Tension cords to limit leaflet prolapse during systole.",
+            "labels": [
+              "Anterior papillary muscle of right ventricle",
+              "Inferior papillary muscle of right ventricle",
+              "Inferior papillary muscle of left ventricle",
+              "Septal papillary muscle of right ventricle"
+            ]
+          },
+          {
+            "id": "fibrous-skeleton",
+            "fa": "اسکلت فیبری",
+            "en": "Fibrous skeleton",
+            "noteFa": "پشتیبانی حلقه‌های دریچه و عایق‌بندی الکتریکی دهلیز از بطن.",
+            "noteEn": "Supports valve rings and electrically insulates atria from ventricles.",
+            "labels": []
+          }
+        ]
+      },
+      {
+        "id": "pericardium",
+        "fa": "پریکارد",
+        "en": "Pericardium",
+        "noteFa": "کیسهٔ اطراف قلب؛ تثبیت و کاهش اصطکاک حرکتی.",
+        "noteEn": "Surrounding sac providing anchorage and reduced friction.",
+        "labels": [],
+        "children": [
+          {
+            "id": "fibrous-pericardium",
+            "fa": "پریکارد فیبری",
+            "en": "Fibrous pericardium",
+            "noteFa": "پوشش محکم محدودکنندهٔ اتساع ناگهانی.",
+            "noteEn": "Tough covering limiting sudden distension.",
+            "labels": []
+          },
+          {
+            "id": "parietal-serous",
+            "fa": "برگ جداری سروزی",
+            "en": "Parietal serous layer",
+            "noteFa": "سطح لغزندهٔ داخلی کیسهٔ پریکارد.",
+            "noteEn": "Smooth inner surface of the pericardial sac.",
+            "labels": []
+          },
+          {
+            "id": "pericardial-cavity",
+            "fa": "حفرهٔ پریکارد",
+            "en": "Pericardial cavity",
+            "noteFa": "فضای بالقوه با مایع کاهندهٔ اصطکاک.",
+            "noteEn": "Potential space with friction-reducing fluid.",
+            "labels": []
+          }
+        ]
+      },
+      {
+        "id": "coronary",
+        "fa": "گردش کرونری",
+        "en": "Coronary circulation",
+        "noteFa": "عروق تغذیه‌کننده و تخلیه‌کنندهٔ بافت قلب.",
+        "noteEn": "Vessels supplying and draining cardiac tissue.",
+        "labels": [
+          "Left coronary artery",
+          "Right coronary artery",
+          "Anterior interventricular artery",
+          "Circumflex artery of heart",
+          "Coronary sinus"
+        ]
+      },
+      {
+        "id": "conduction",
+        "fa": "سامانهٔ هدایت",
+        "en": "Conduction system",
+        "noteFa": "سلول‌های تخصص‌یافتهٔ آغاز و انتشار هماهنگ تحریک قلب.",
+        "noteEn": "Specialized cells initiating and coordinating cardiac excitation.",
+        "labels": [],
+        "children": [
+          {
+            "id": "sa-node",
+            "fa": "گره سینوسی‌دهلیزی",
+            "en": "Sinoatrial node",
+            "noteFa": "ضربان‌ساز معمول قلب؛ آغازکنندهٔ تحریک دهلیزی.",
+            "noteEn": "Usual cardiac pacemaker initiating atrial excitation.",
+            "labels": []
+          },
+          {
+            "id": "av-node",
+            "fa": "گره دهلیزی‌بطنی",
+            "en": "Atrioventricular node",
+            "noteFa": "هدایت دهلیزی‌بطنی را برای تکمیل پرشدن بطن‌ها کند می‌کند.",
+            "noteEn": "Delays atrioventricular conduction, allowing ventricular filling.",
+            "labels": []
+          },
+          {
+            "id": "his",
+            "fa": "دستهٔ هیس",
+            "en": "His bundle",
+            "noteFa": "مسیر هدایت طبیعی از گره دهلیزی‌بطنی به بطن‌ها.",
+            "noteEn": "Normal conduction pathway from AV node to ventricles.",
+            "labels": []
+          },
+          {
+            "id": "bundle-branches",
+            "fa": "شاخه‌های دسته‌ای",
+            "en": "Bundle branches",
+            "noteFa": "پیام الکتریکی را در دو سوی تیغهٔ بین‌بطنی توزیع می‌کنند.",
+            "noteEn": "Distribute impulses along both sides of the ventricular septum.",
+            "labels": []
+          },
+          {
+            "id": "purkinje",
+            "fa": "الیاف پورکینژ",
+            "en": "Purkinje fibres",
+            "noteFa": "رسانش سریع تحریک در شبکهٔ زیراندوکاردی بطن‌ها.",
+            "noteEn": "Rapid conduction through the subendocardial ventricular network.",
+            "labels": []
+          }
+        ]
+      }
+    ]
+  },
+  "lungs": {
+    "summaryFa": "لوب‌ها به قطعات برونکوپولمونری تقسیم می‌شوند؛ تبادل گاز در آلوئول‌ها انجام می‌شود.",
+    "summaryEn": "Lobes contain bronchopulmonary segments; gas exchange occurs in alveoli.",
+    "sources": [
+      {
+        "title": "OpenStax · The lungs",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs"
+      },
+      {
+        "title": "OpenStax · Respiratory structures",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system"
+      },
+      {
+        "title": "University of Leeds · Alveolar histology",
+        "url": "https://histology.leeds.ac.uk/home/respiratory/alveoli/"
+      },
+      {
+        "title": "University of Leeds · Respiratory region",
+        "url": "https://histology.leeds.ac.uk/home/respiratory/respiratory/"
+      }
+    ],
+    "tree": [
+      {
+        "id": "right-lung",
+        "fa": "ریهٔ راست",
+        "en": "Right lung",
+        "noteFa": "ریهٔ سه‌لوبی؛ جایگاه تهویه و تبادل گاز.",
+        "noteEn": "Three-lobed lung supporting ventilation and gas exchange.",
+        "labels": [],
+        "children": [
+          {
+            "id": "right-upper",
+            "fa": "لوب فوقانی",
+            "en": "Superior lobe",
+            "noteFa": "لوب بالایی ریهٔ راست، بالای شیار افقی.",
+            "noteEn": "Upper right lobe above the horizontal fissure.",
+            "labels": [
+              "Superior lobe of right lung"
+            ]
+          },
+          {
+            "id": "right-middle",
+            "fa": "لوب میانی",
+            "en": "Middle lobe",
+            "noteFa": "لوب میان شیار افقی و مایل ریهٔ راست.",
+            "noteEn": "Lobe between right horizontal and oblique fissures.",
+            "labels": [
+              "Middle lobe of right lung"
+            ]
+          },
+          {
+            "id": "right-lower",
+            "fa": "لوب تحتانی",
+            "en": "Inferior lobe",
+            "noteFa": "لوب زیر شیار مایل، با سطح مجاور دیافراگم.",
+            "noteEn": "Lobe below the oblique fissure, adjoining the diaphragm.",
+            "labels": [
+              "Inferior lobe of right lung"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "left-lung",
+        "fa": "ریهٔ چپ",
+        "en": "Left lung",
+        "noteFa": "ریهٔ دولوبی با بریدگی قلبی در بخش قدامی.",
+        "noteEn": "Two-lobed lung with an anterior cardiac notch.",
+        "labels": [],
+        "children": [
+          {
+            "id": "left-upper",
+            "fa": "لوب فوقانی",
+            "en": "Superior lobe",
+            "noteFa": "لوب بالای شیار مایل؛ شامل زبانک ریه.",
+            "noteEn": "Lobe above the oblique fissure, including the lingula.",
+            "labels": [
+              "Superior lobe of left lung"
+            ]
+          },
+          {
+            "id": "left-lower",
+            "fa": "لوب تحتانی",
+            "en": "Inferior lobe",
+            "noteFa": "لوب زیر شیار مایل ریهٔ چپ.",
+            "noteEn": "Left lobe below the oblique fissure.",
+            "labels": [
+              "Inferior lobe of left lung"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "airways",
+        "fa": "درخت نایژه‌ای",
+        "en": "Bronchial tree",
+        "noteFa": "شبکهٔ شاخه‌شوندهٔ رساندن هوا به بخش تنفسی.",
+        "noteEn": "Branching network delivering air to respiratory regions.",
+        "labels": [],
+        "children": [
+          {
+            "id": "main-bronchi",
+            "fa": "نایژه‌های اصلی",
+            "en": "Main bronchi",
+            "noteFa": "هر نایژهٔ اصلی وارد یک ریه می‌شود.",
+            "noteEn": "Each main bronchus enters one lung.",
+            "labels": [
+              "Left main bronchus",
+              "Right main bronchus"
+            ]
+          },
+          {
+            "id": "lobar-bronchi",
+            "fa": "نایژه‌های لوبی",
+            "en": "Lobar bronchi",
+            "noteFa": "هوا را به لوب‌های ریه هدایت می‌کنند.",
+            "noteEn": "Conduct air into individual lung lobes.",
+            "labels": [
+              "Right superior lobar bronchus",
+              "Middle lobar bronchus",
+              "Left inferior lobar bronchus",
+              "Left superior lobar bronchus",
+              "Right inferior lobar bronchus",
+              "Intermediate bronchus"
+            ]
+          },
+          {
+            "id": "segmental-bronchi",
+            "fa": "نایژه‌های قطعه‌ای",
+            "en": "Segmental bronchi",
+            "noteFa": "راه هوایی هر قطعهٔ برونکوپولمونری.",
+            "noteEn": "Airways supplying bronchopulmonary segments.",
+            "labels": [
+              "(Anteromedial basal segmental bronchus of left lung)",
+              "Anterior basal segmental bronchus of left lung (BVIII)",
+              "Anterior basal segmental bronchus of right lung (BVIII)",
+              "Anterior segmental bronchus of left lung (BIII)",
+              "Anterior segmental bronchus of right lung (BIII)",
+              "Apical segmental bronchus of right lung (BI)",
+              "Apicoposterior segmental bronchus of left lung (BI+BII)",
+              "Inferior lingular segmental bronchus of left lung (BV)",
+              "Lateral basal segmental bronchus of left lung (BIX)",
+              "Lateral basal segmental bronchus of right lung (BIX)",
+              "Lateral segmental bronchus of right lung (BIV)",
+              "Medial basal segmental bronchus of left lung (BVII)",
+              "Medial basal segmental bronchus of right lung (BVII)",
+              "Medial segmental bronchus of right lung (BV)",
+              "Posterior basal segmental bronchus of left lung (BX)",
+              "Posterior basal segmental bronchus of right lung (BX)",
+              "Posterior segmental bronchus of right lung (BII)",
+              "Superior lingular segmental bronchus of left lung (BIV)",
+              "Superior segmental bronchus of left lung (BVI)",
+              "Superior segmental bronchus of right lung (BVI)"
+            ]
+          },
+          {
+            "id": "terminal-bronchioles",
+            "fa": "نایژک‌های انتهایی",
+            "en": "Terminal bronchioles",
+            "noteFa": "آخرین بخش صرفاً هدایتی؛ فاقد آلوئول در دیواره.",
+            "noteEn": "Final purely conducting airways, without wall alveoli.",
+            "labels": []
+          },
+          {
+            "id": "respiratory-bronchioles",
+            "fa": "نایژک‌های تنفسی",
+            "en": "Respiratory bronchioles",
+            "noteFa": "شروع ناحیهٔ تنفسی؛ دارای آلوئول در دیواره.",
+            "noteEn": "Beginning of the respiratory zone, with wall alveoli.",
+            "labels": []
+          },
+          {
+            "id": "club-cells",
+            "fa": "سلول‌های کلاب",
+            "en": "Club cells",
+            "noteFa": "سلول‌های ترشحی نایژکی با نقش محافظت و ترمیم.",
+            "noteEn": "Bronchiolar secretory cells supporting protection and repair.",
+            "labels": []
+          },
+          {
+            "id": "ciliated-airway-cells",
+            "fa": "سلول‌های مژک‌دار",
+            "en": "Ciliated airway cells",
+            "noteFa": "جابه‌جایی مخاط و ذرات به سمت حلق.",
+            "noteEn": "Move mucus and particles toward the pharynx.",
+            "labels": []
+          },
+          {
+            "id": "airway-smooth-muscle",
+            "fa": "عضلهٔ صاف راه هوایی",
+            "en": "Airway smooth muscle",
+            "noteFa": "تنظیم قطر مجرا و مقاومت جریان هوا.",
+            "noteEn": "Regulates airway diameter and airflow resistance.",
+            "labels": []
+          }
+        ]
+      },
+      {
+        "id": "alveolar",
+        "fa": "بخش آلوئولی",
+        "en": "Alveolar region",
+        "noteFa": "محل اصلی انتشار اکسیژن و دی‌اکسیدکربن.",
+        "noteEn": "Principal site of oxygen and carbon-dioxide diffusion.",
+        "labels": [],
+        "children": [
+          {
+            "id": "alveolar-ducts",
+            "fa": "مجاری آلوئولی",
+            "en": "Alveolar ducts",
+            "noteFa": "گذرگاه‌های انتهایی که دیواره‌شان عمدتاً آلوئولی است.",
+            "noteEn": "Distal passages whose walls are largely alveolar openings.",
+            "labels": []
+          },
+          {
+            "id": "alveolar-sacs",
+            "fa": "کیسه‌های آلوئولی",
+            "en": "Alveolar sacs",
+            "noteFa": "فضای مشترک بازشونده به چند آلوئول.",
+            "noteEn": "Shared spaces opening into multiple alveoli.",
+            "labels": []
+          },
+          {
+            "id": "alveoli",
+            "fa": "آلوئول‌ها",
+            "en": "Alveoli",
+            "noteFa": "کیسه‌های میکروسکوپی مجاور مویرگ برای تبادل گاز.",
+            "noteEn": "Microscopic sacs adjoining capillaries for gas exchange.",
+            "labels": [],
+            "children": [
+              {
+                "id": "type-one",
+                "fa": "پنوموسیت نوع یک",
+                "en": "Type I pneumocyte",
+                "noteFa": "سلول‌های نازک پوشانندهٔ بیشتر سطح تبادل گاز.",
+                "noteEn": "Thin cells covering most of the gas-exchange surface.",
+                "labels": []
+              },
+              {
+                "id": "type-two",
+                "fa": "پنوموسیت نوع دو",
+                "en": "Type II pneumocyte",
+                "noteFa": "سورفکتانت می‌سازند و در ترمیم پوشش آلوئولی نقش دارند.",
+                "noteEn": "Produce surfactant and replenish alveolar epithelial cells.",
+                "labels": []
+              },
+              {
+                "id": "macrophages",
+                "fa": "ماکروفاژهای آلوئولی",
+                "en": "Alveolar macrophages",
+                "noteFa": "ذرات و بقایای سلولی را فاگوسیتوز می‌کنند.",
+                "noteEn": "Phagocytose inhaled particles and cellular debris.",
+                "labels": []
+              },
+              {
+                "id": "blood-air-barrier",
+                "fa": "سد خون–هوا",
+                "en": "Blood-air barrier",
+                "noteFa": "مسیر بسیار نازک انتشار میان هوای آلوئول و خون.",
+                "noteEn": "Thin diffusion pathway between alveolar air and blood.",
+                "labels": [],
+                "children": [
+                  {
+                    "id": "capillary-endothelium",
+                    "fa": "اندوتلیوم مویرگی",
+                    "en": "Capillary endothelium",
+                    "noteFa": "لایهٔ خونی نازک سد تبادل گاز.",
+                    "noteEn": "Thin blood-facing layer of the gas-exchange barrier.",
+                    "labels": []
+                  },
+                  {
+                    "id": "fused-basal-laminae",
+                    "fa": "تیغه‌های پایهٔ نزدیک یا جوش‌خورده",
+                    "en": "Closely apposed or fused basal laminae",
+                    "noteFa": "کوتاه‌کردن فاصلهٔ انتشار در بخش نازک سد.",
+                    "noteEn": "Shorten diffusion distance in the thin barrier region.",
+                    "labels": []
+                  }
+                ]
+              },
+              {
+                "id": "alveolar-septa",
+                "fa": "تیغه‌های بین‌آلوئولی",
+                "en": "Interalveolar septa",
+                "noteFa": "دیوارهٔ مشترک حاوی مویرگ و بافت کشسان.",
+                "noteEn": "Shared walls containing capillaries and elastic tissue.",
+                "labels": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pleura",
+        "fa": "پردهٔ جنب",
+        "en": "Pleura",
+        "noteFa": "پردهٔ سروزی دوبرگی پیرامون ریه.",
+        "noteEn": "Two-layered serous membrane surrounding the lung.",
+        "labels": [
+          "Pleura"
+        ],
+        "children": [
+          {
+            "id": "visceral-pleura",
+            "fa": "جنب احشایی",
+            "en": "Visceral pleura",
+            "noteFa": "مستقیماً سطح ریه و شیارهای آن را می‌پوشاند.",
+            "noteEn": "Directly covers the lung surface and fissures.",
+            "labels": []
+          },
+          {
+            "id": "parietal-pleura",
+            "fa": "جنب جداری",
+            "en": "Parietal pleura",
+            "noteFa": "سطح داخلی قفسهٔ سینه و دیافراگم را می‌پوشاند.",
+            "noteEn": "Lines the thoracic wall and diaphragm.",
+            "labels": []
+          }
+        ]
+      }
+    ]
+  },
+  "liver": {
+    "summaryFa": "کبد دارای تقسیم‌بندی لوبی، شبکهٔ عروقی و واحدهای میکروسکوپی موسوم به لوبول است.",
+    "summaryEn": "The liver has lobes, vascular networks and microscopic lobules.",
+    "sources": [
+      {
+        "title": "OpenStax · Liver, pancreas and gallbladder",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder"
+      },
+      {
+        "title": "Z-Anatomy source labels · liver segments",
+        "url": "https://github.com/nqwrc/3d-anatomy"
+      },
+      {
+        "title": "AASLD · Normal liver histology",
+        "url": "https://www.aasld.org/liver-fellow-network/core-series/pathology-pearls/normal-liver-histology-101"
+      },
+      {
+        "title": "Southern Illinois University · Liver histology",
+        "url": "https://histology.siu.edu/erg/liver.htm"
+      },
+      {
+        "title": "Colorado State University · Hepatic sinusoids",
+        "url": "https://vivo.colostate.edu/hbooks/pathphys/digestion/liver/histo_sinusoids.html"
+      }
+    ],
+    "tree": [
+      {
+        "id": "liver",
+        "fa": "کبد",
+        "en": "Liver",
+        "noteFa": "پردازش مواد غذایی، تولید صفرا و ساخت پروتئین‌های پلاسما.",
+        "noteEn": "Processes nutrients, produces bile and synthesizes plasma proteins.",
+        "labels": [
+          "Liver"
+        ],
+        "children": [
+          {
+            "id": "lobes",
+            "fa": "لوب‌ها",
+            "en": "Lobes",
+            "noteFa": "تقسیمات ظاهری کبد؛ متفاوت از قطعات عملکردی.",
+            "noteEn": "Surface anatomical divisions, distinct from functional segments.",
+            "labels": [],
+            "children": [
+              {
+                "id": "right-lobe",
+                "fa": "لوب راست",
+                "en": "Right lobe",
+                "noteFa": "بزرگ‌ترین لوب ظاهری کبد، در سمت راست.",
+                "noteEn": "Largest surface lobe, on the right.",
+                "labels": []
+              },
+              {
+                "id": "left-lobe",
+                "fa": "لوب چپ",
+                "en": "Left lobe",
+                "noteFa": "لوب امتداد‌یافته به سمت چپ رباط داسی.",
+                "noteEn": "Lobe extending left of the falciform ligament.",
+                "labels": []
+              },
+              {
+                "id": "caudate-lobe",
+                "fa": "لوب دمی",
+                "en": "Caudate lobe",
+                "noteFa": "لوب خلفی نزدیک ورید اجوف؛ متناظر با قطعهٔ یک.",
+                "noteEn": "Posterior lobe near the vena cava; corresponds to segment I.",
+                "labels": []
+              },
+              {
+                "id": "quadrate-lobe",
+                "fa": "لوب مربعی",
+                "en": "Quadrate lobe",
+                "noteFa": "لوب سطح احشایی میان کیسهٔ صفرا و شکاف رباط گرد.",
+                "noteEn": "Visceral lobe between gallbladder and round-ligament fissure.",
+                "labels": []
+              }
+            ]
+          },
+          {
+            "id": "segments",
+            "fa": "قطعات شماره‌گذاری‌شده",
+            "en": "Numbered segments",
+            "noteFa": "قلمروهای شاخه‌های باب و صفراوی؛ مرزها با لوب‌های ظاهری یکسان نیستند.",
+            "noteEn": "Portal and biliary territories differing from surface lobe boundaries.",
+            "labels": [],
+            "children": [
+              {
+                "id": "segment-1",
+                "fa": "قطعهٔ 1",
+                "en": "Segment I",
+                "noteFa": "قطعهٔ دمی، با تخلیهٔ وریدی مستقل‌تر به ورید اجوف.",
+                "noteEn": "Caudate segment with relatively independent caval drainage.",
+                "labels": [
+                  "Posterior segment of liver (I)"
+                ]
+              },
+              {
+                "id": "segment-2",
+                "fa": "قطعهٔ 2",
+                "en": "Segment II",
+                "noteFa": "بخش فوقانی قلمرو جانبی چپ کبد.",
+                "noteEn": "Superior part of the left lateral liver territory.",
+                "labels": [
+                  "Left posterior lateral segment of liver (II)"
+                ]
+              },
+              {
+                "id": "segment-3",
+                "fa": "قطعهٔ 3",
+                "en": "Segment III",
+                "noteFa": "بخش تحتانی قلمرو جانبی چپ کبد.",
+                "noteEn": "Inferior part of the left lateral liver territory.",
+                "labels": [
+                  "Left anterior lateral segment of liver (III)"
+                ]
+              },
+              {
+                "id": "segment-4",
+                "fa": "قطعهٔ 4",
+                "en": "Segment IV",
+                "noteFa": "قلمرو میانی چپ؛ به بخش‌های فوقانی و تحتانی تقسیم می‌شود.",
+                "noteEn": "Left medial territory, subdivided into superior and inferior portions.",
+                "labels": [
+                  "Left medial segment of liver (IV)"
+                ]
+              },
+              {
+                "id": "segment-5",
+                "fa": "قطعهٔ 5",
+                "en": "Segment V",
+                "noteFa": "بخش تحتانی قلمرو قدامی راست.",
+                "noteEn": "Inferior part of the right anterior territory.",
+                "labels": [
+                  "Anterior medial segment of liver (V)"
+                ]
+              },
+              {
+                "id": "segment-6",
+                "fa": "قطعهٔ 6",
+                "en": "Segment VI",
+                "noteFa": "بخش تحتانی قلمرو خلفی راست.",
+                "noteEn": "Inferior part of the right posterior territory.",
+                "labels": [
+                  "Anterior lateral segment of liver (VI)"
+                ]
+              },
+              {
+                "id": "segment-7",
+                "fa": "قطعهٔ 7",
+                "en": "Segment VII",
+                "noteFa": "بخش فوقانی قلمرو خلفی راست.",
+                "noteEn": "Superior part of the right posterior territory.",
+                "labels": [
+                  "Posterior lateral segment of liver (VII)"
+                ]
+              },
+              {
+                "id": "segment-8",
+                "fa": "قطعهٔ 8",
+                "en": "Segment VIII",
+                "noteFa": "بخش فوقانی قلمرو قدامی راست.",
+                "noteEn": "Superior part of the right anterior territory.",
+                "labels": [
+                  "Posterior medial segment of liver (VIII)"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lobule",
+        "fa": "لوبول",
+        "en": "Lobule",
+        "noteFa": "آرایش میکروسکوپی هپاتوسیت‌ها پیرامون ورید مرکزی.",
+        "noteEn": "Microscopic hepatocyte organization around a central vein.",
+        "labels": [],
+        "children": [
+          {
+            "id": "hepatocytes",
+            "fa": "هپاتوسیت‌ها",
+            "en": "Hepatocytes",
+            "noteFa": "سلول‌های اصلی متابولیسم، سم‌زدایی و تولید صفرا.",
+            "noteEn": "Principal cells for metabolism, detoxification and bile production.",
+            "labels": []
+          },
+          {
+            "id": "sinusoids",
+            "fa": "سینوزوئیدها",
+            "en": "Sinusoids",
+            "noteFa": "کانال‌های خونی میان صفحات هپاتوسیتی.",
+            "noteEn": "Blood channels between hepatocyte plates.",
+            "labels": []
+          },
+          {
+            "id": "central-vein",
+            "fa": "ورید مرکزی",
+            "en": "Central vein",
+            "noteFa": "خون سینوزوئیدهای لوبول را جمع می‌کند.",
+            "noteEn": "Collects blood from lobular sinusoids.",
+            "labels": []
+          },
+          {
+            "id": "bile-canaliculi",
+            "fa": "کانالیکول‌های صفراوی",
+            "en": "Bile canaliculi",
+            "noteFa": "مجرای بسیار ظریف میان سلول‌ها برای آغاز جریان صفرا.",
+            "noteEn": "Tiny intercellular channels initiating bile flow.",
+            "labels": []
+          },
+          {
+            "id": "portal-tract",
+            "fa": "فضای باب",
+            "en": "Portal tract",
+            "noteFa": "بافت پیرامون شاخه‌های عروقی و مجرای صفراوی.",
+            "noteEn": "Tissue surrounding vascular branches and a bile duct.",
+            "labels": [],
+            "children": [
+              {
+                "id": "portal-venule",
+                "fa": "ونول باب",
+                "en": "Portal venule",
+                "noteFa": "ورود خون باب به سینوزوئیدها.",
+                "noteEn": "Delivers portal blood to sinusoids.",
+                "labels": []
+              },
+              {
+                "id": "hepatic-arteriole",
+                "fa": "آرتریول کبدی",
+                "en": "Hepatic arteriole",
+                "noteFa": "رساندن خون شریانی به بافت کبد.",
+                "noteEn": "Delivers arterial blood to hepatic tissue.",
+                "labels": []
+              },
+              {
+                "id": "interlobular-bile-duct",
+                "fa": "مجرای صفراوی بین‌لوبولی",
+                "en": "Interlobular bile duct",
+                "noteFa": "دریافت صفرا از مجاری کوچک‌تر.",
+                "noteEn": "Receives bile from smaller ductules.",
+                "labels": []
+              }
+            ]
+          },
+          {
+            "id": "kupffer",
+            "fa": "سلول‌های کوپفر",
+            "en": "Kupffer cells",
+            "noteFa": "ماکروفاژهای پاک‌سازی خون سینوزوئیدی.",
+            "noteEn": "Macrophages clearing material from sinusoidal blood.",
+            "labels": []
+          },
+          {
+            "id": "disse",
+            "fa": "فضای دیسه",
+            "en": "Space of Disse",
+            "noteFa": "فضای تبادل میان اندوتلیوم و هپاتوسیت‌ها.",
+            "noteEn": "Exchange space between endothelium and hepatocytes.",
+            "labels": []
+          },
+          {
+            "id": "stellate",
+            "fa": "سلول‌های ستاره‌ای کبد",
+            "en": "Hepatic stellate cells",
+            "noteFa": "ذخیرهٔ ویتامین A؛ در فعال‌شدن، تولید ماتریکس.",
+            "noteEn": "Store vitamin A; produce matrix when activated.",
+            "labels": []
+          },
+          {
+            "id": "cholangiocytes",
+            "fa": "کلانژیوسیت‌ها",
+            "en": "Cholangiocytes",
+            "noteFa": "اپی‌تلیوم تنظیم‌کنندهٔ ترکیب و جریان صفرا در مجاری.",
+            "noteEn": "Duct epithelium modifying bile composition and flow.",
+            "labels": []
+          }
+        ]
+      },
+      {
+        "id": "vessels",
+        "fa": "عروق مرتبط",
+        "en": "Associated vessels",
+        "noteFa": "ورید باب و شریان کبدی خون‌رسانی؛ وریدهای کبدی تخلیه می‌کنند.",
+        "noteEn": "Portal vein and hepatic artery supply; hepatic veins drain.",
+        "labels": [
+          "Hepatic portal vein",
+          "Proper hepatic artery",
+          "Hepatic veins"
+        ]
+      },
+      {
+        "id": "bile-ducts",
+        "fa": "مجاری صفراوی",
+        "en": "Bile ducts",
+        "noteFa": "صفرا را از کبد به مسیر خارج‌کبدی منتقل می‌کنند.",
+        "noteEn": "Carry bile toward the extrahepatic biliary pathway.",
+        "labels": [
+          "Bile duct"
+        ]
+      }
+    ]
+  },
+  "kidneys": {
+    "summaryFa": "نفرون‌ها تصفیه و پردازش مایع را انجام می‌دهند؛ مسیر جمع‌کننده آن را به لگنچه می‌رساند.",
+    "summaryEn": "Nephrons filter and process fluid; collecting pathways deliver it to the renal pelvis.",
+    "sources": [
+      {
+        "title": "OpenStax · Kidney gross anatomy",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney"
+      },
+      {
+        "title": "OpenStax · Kidney microscopic anatomy",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney"
+      },
+      {
+        "title": "University of Leeds · Renal corpuscle",
+        "url": "https://histology.leeds.ac.uk/home/urinary/renal_corpuscle/"
+      },
+      {
+        "title": "University of Leeds · Nephron",
+        "url": "https://histology.leeds.ac.uk/home/urinary/nephron/"
+      },
+      {
+        "title": "University of Leeds · Juxtaglomerular region",
+        "url": "https://histology.leeds.ac.uk/home/urinary/dct/"
+      }
+    ],
+    "tree": [
+      {
+        "id": "kidney",
+        "fa": "کلیه",
+        "en": "Kidney",
+        "noteFa": "تنظیم مایعات، الکترولیت‌ها و دفع مواد زائد.",
+        "noteEn": "Regulates fluid and electrolytes and excretes waste.",
+        "labels": [
+          "Kidney"
+        ],
+        "children": [
+          {
+            "id": "capsule",
+            "fa": "کپسول فیبری",
+            "en": "Fibrous capsule",
+            "noteFa": "پوشش همبند محافظ سطح کلیه.",
+            "noteEn": "Protective connective-tissue covering of the kidney.",
+            "labels": []
+          },
+          {
+            "id": "cortex",
+            "fa": "قشر",
+            "en": "Cortex",
+            "noteFa": "حاوی جسمک‌های کلیوی و لوله‌های پیچ‌خورده.",
+            "noteEn": "Contains renal corpuscles and convoluted tubules.",
+            "labels": []
+          },
+          {
+            "id": "medulla",
+            "fa": "مدولا",
+            "en": "Medulla",
+            "noteFa": "حاوی قوس‌ها و مجاری لازم برای تغلیظ ادرار.",
+            "noteEn": "Contains loops and ducts supporting urinary concentration.",
+            "labels": [],
+            "children": [
+              {
+                "id": "pyramids",
+                "fa": "هرم‌های کلیوی",
+                "en": "Renal pyramids",
+                "noteFa": "توده‌های مخروطی مدولا با رأس رو به کالیس.",
+                "noteEn": "Conical medullary units pointing toward calyces.",
+                "labels": []
+              },
+              {
+                "id": "papillae",
+                "fa": "پاپیلاهای کلیوی",
+                "en": "Renal papillae",
+                "noteFa": "رأس هرم؛ مجاری پاپیلری به کالیس کوچک باز می‌شوند.",
+                "noteEn": "Pyramid tips where papillary ducts open into minor calyces.",
+                "labels": []
+              }
+            ]
+          },
+          {
+            "id": "columns",
+            "fa": "ستون‌های کلیوی",
+            "en": "Renal columns",
+            "noteFa": "امتداد قشر بین هرم‌های مدولا.",
+            "noteEn": "Cortical extensions between medullary pyramids.",
+            "labels": []
+          },
+          {
+            "id": "hilum",
+            "fa": "ناف کلیه",
+            "en": "Renal hilum",
+            "noteFa": "درگاه عبور عروق، اعصاب و لگنچه.",
+            "noteEn": "Gateway for vessels, nerves and renal pelvis.",
+            "labels": []
+          }
+        ]
+      },
+      {
+        "id": "drainage",
+        "fa": "مسیر جمع‌آوری ادرار",
+        "en": "Urine collecting pathway",
+        "noteFa": "مسیر ادرار از پاپیلا تا حالب.",
+        "noteEn": "Urine pathway from papillae to ureter.",
+        "labels": [],
+        "children": [
+          {
+            "id": "minor-calyces",
+            "fa": "کالیس‌های کوچک",
+            "en": "Minor calyces",
+            "noteFa": "ادرار یک یا چند پاپیلا را دریافت می‌کنند.",
+            "noteEn": "Receive urine from one or more papillae.",
+            "labels": []
+          },
+          {
+            "id": "major-calyces",
+            "fa": "کالیس‌های بزرگ",
+            "en": "Major calyces",
+            "noteFa": "کالیس‌های کوچک را به لگنچه متصل می‌کنند.",
+            "noteEn": "Join minor calyces to the renal pelvis.",
+            "labels": []
+          },
+          {
+            "id": "pelvis",
+            "fa": "لگنچه",
+            "en": "Renal pelvis",
+            "noteFa": "قیف جمع‌کنندهٔ ادرار پیش از حالب.",
+            "noteEn": "Urine-collecting funnel continuous with the ureter.",
+            "labels": [
+              "Renal pelvis"
+            ]
+          },
+          {
+            "id": "ureter",
+            "fa": "حالب",
+            "en": "Ureter",
+            "noteFa": "ادرار را با حرکات دودی به مثانه می‌رساند.",
+            "noteEn": "Propels urine to the bladder by peristalsis.",
+            "labels": [
+              "Ureter"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "nephron",
+        "fa": "نفرون",
+        "en": "Nephron",
+        "noteFa": "واحد تصفیه و تغییر ترکیب مایع لوله‌ای.",
+        "noteEn": "Unit of filtration and tubular-fluid processing.",
+        "labels": [],
+        "children": [
+          {
+            "id": "corpuscle",
+            "fa": "جسمک کلیوی",
+            "en": "Renal corpuscle",
+            "noteFa": "گلومرول همراه کپسول؛ نقطهٔ آغاز تصفیه.",
+            "noteEn": "Glomerulus and capsule; site where filtration begins.",
+            "labels": [],
+            "children": [
+              {
+                "id": "glomerulus",
+                "fa": "گلومرول",
+                "en": "Glomerulus",
+                "noteFa": "کلاف مویرگی که آب و حل‌شونده‌ها را تصفیه می‌کند.",
+                "noteEn": "Capillary tuft filtering water and dissolved substances.",
+                "labels": [],
+                "children": [
+                  {
+                    "id": "podocytes",
+                    "fa": "پودوسیت‌ها",
+                    "en": "Podocytes",
+                    "noteFa": "زوائد پایی آن‌ها شکاف‌های تصفیه را می‌سازد.",
+                    "noteEn": "Their foot processes define filtration slits.",
+                    "labels": [],
+                    "children": [
+                      {
+                        "id": "slit-diaphragm",
+                        "fa": "دیافراگم شکاف تصفیه",
+                        "en": "Slit diaphragm",
+                        "noteFa": "اتصال تخصصی میان زوائد پایی در سد پروتئینی.",
+                        "noteEn": "Specialized junction between foot processes in the protein barrier.",
+                        "labels": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "fenestrated-endothelium",
+                    "fa": "اندوتلیوم منفذدار",
+                    "en": "Fenestrated endothelium",
+                    "noteFa": "آب و حل‌شونده‌ها را عبور می‌دهد و سلول‌های خون را نگه می‌دارد.",
+                    "noteEn": "Permits fluid passage while retaining blood cells.",
+                    "labels": []
+                  },
+                  {
+                    "id": "glomerular-basement",
+                    "fa": "غشای پایهٔ گلومرولی",
+                    "en": "Glomerular basement membrane",
+                    "noteFa": "بخش ماتریکسی سد تصفیهٔ پروتئین‌ها.",
+                    "noteEn": "Matrix component of the protein-filtration barrier.",
+                    "labels": []
+                  },
+                  {
+                    "id": "mesangial",
+                    "fa": "سلول‌های مزانژیال",
+                    "en": "Mesangial cells",
+                    "noteFa": "پشتیبانی مویرگ‌ها، پاک‌سازی ماتریکس و تنظیم سطح تصفیه.",
+                    "noteEn": "Support capillaries, clear matrix and adjust filtration surface.",
+                    "labels": []
+                  }
+                ]
+              },
+              {
+                "id": "bowman",
+                "fa": "کپسول بومن",
+                "en": "Bowman capsule",
+                "noteFa": "مایع تصفیه‌شده را به لولهٔ نزدیک هدایت می‌کند.",
+                "noteEn": "Directs filtrate into the proximal tubule.",
+                "labels": []
+              }
+            ]
+          },
+          {
+            "id": "proximal",
+            "fa": "لولهٔ پیچ‌خوردهٔ نزدیک",
+            "en": "Proximal convoluted tubule",
+            "noteFa": "بخش عمدهٔ بازجذب آب، سدیم و مواد غذایی.",
+            "noteEn": "Major site of water, sodium and nutrient reabsorption.",
+            "labels": []
+          },
+          {
+            "id": "loop",
+            "fa": "قوس هنله",
+            "en": "Nephron loop",
+            "noteFa": "با خواص متفاوت دو شاخه به شیب اسمزی کمک می‌کند.",
+            "noteEn": "Different limb properties contribute to the medullary osmotic gradient.",
+            "labels": [],
+            "children": [
+              {
+                "id": "descending",
+                "fa": "شاخهٔ نزولی",
+                "en": "Descending limb",
+                "noteFa": "بخش نازک آن عمدتاً نسبت به آب نفوذپذیر است.",
+                "noteEn": "Its thin portion is highly permeable to water.",
+                "labels": []
+              },
+              {
+                "id": "ascending",
+                "fa": "شاخهٔ صعودی",
+                "en": "Ascending limb",
+                "noteFa": "نمک را بازجذب می‌کند و نسبت به آب کم‌نفوذ است.",
+                "noteEn": "Reabsorbs salt while remaining poorly permeable to water.",
+                "labels": []
+              }
+            ]
+          },
+          {
+            "id": "distal",
+            "fa": "لولهٔ پیچ‌خوردهٔ دور",
+            "en": "Distal convoluted tubule",
+            "noteFa": "تنظیم بیشتر الکترولیت‌ها، از جمله سدیم و کلسیم.",
+            "noteEn": "Further adjusts electrolytes, including sodium and calcium.",
+            "labels": []
+          }
+        ]
+      },
+      {
+        "id": "collecting-duct",
+        "fa": "مجرای جمع‌کننده",
+        "en": "Collecting duct",
+        "noteFa": "تنظیم نهایی آب و اسید–باز؛ پاسخ‌گو به هورمون‌ها.",
+        "noteEn": "Final hormonal regulation of water and acid-base balance.",
+        "labels": [],
+        "children": [
+          {
+            "id": "principal-cells",
+            "fa": "سلول‌های اصلی مجرا",
+            "en": "Principal cells",
+            "noteFa": "تنظیم بازجذب سدیم و آب و ترشح پتاسیم.",
+            "noteEn": "Regulate sodium and water reabsorption and potassium secretion.",
+            "labels": []
+          },
+          {
+            "id": "intercalated-cells",
+            "fa": "سلول‌های بینابینی",
+            "en": "Intercalated cells",
+            "noteFa": "تنظیم اسید–باز با انتقال یون هیدروژن یا بی‌کربنات.",
+            "noteEn": "Regulate acid-base balance through hydrogen or bicarbonate transport.",
+            "labels": []
+          }
+        ]
+      },
+      {
+        "id": "jga",
+        "fa": "دستگاه جوکستاگلومرولی",
+        "en": "Juxtaglomerular apparatus",
+        "noteFa": "سامانهٔ حسگر لوله‌ای–عروقی برای تنظیم تصفیه و رنین.",
+        "noteEn": "Tubulovascular sensing complex regulating filtration and renin release.",
+        "labels": [],
+        "children": [
+          {
+            "id": "macula-densa",
+            "fa": "ماکولا دنسا",
+            "en": "Macula densa",
+            "noteFa": "حسگر تحویل نمک در انتهای شاخهٔ ضخیم صعودی.",
+            "noteEn": "Senses salt delivery near the thick ascending-limb ending.",
+            "labels": []
+          },
+          {
+            "id": "granular-cells",
+            "fa": "سلول‌های گرانولار",
+            "en": "Granular cells",
+            "noteFa": "سلول‌های عضلانی تغییریافتهٔ عمدتاً آرتریول آوران؛ ترشح رنین.",
+            "noteEn": "Modified mainly afferent arteriolar muscle cells secreting renin.",
+            "labels": []
+          },
+          {
+            "id": "extraglomerular-mesangial",
+            "fa": "مزانژیوم خارج‌گلومرولی",
+            "en": "Extraglomerular mesangium",
+            "noteFa": "سلول‌های پشتیبان در مجاورت ماکولا دنسا و آرتریول‌ها.",
+            "noteEn": "Supporting cells near macula densa and arterioles.",
+            "labels": []
+          }
+        ]
+      }
+    ]
+  },
+  "stomach": {
+    "summaryFa": "معده دارای نواحی ورودی، مخزن و خروجی و دیواره‌ای با سه جهت عضلهٔ صاف است.",
+    "summaryEn": "The stomach has inlet, reservoir and outlet regions with three smooth-muscle orientations.",
+    "sources": [
+      {
+        "title": "OpenStax · The stomach",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach"
+      },
+      {
+        "title": "OpenStax · Digestive wall layers",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system"
+      },
+      {
+        "title": "University of Leeds · Stomach histology",
+        "url": "https://histology.leeds.ac.uk/home/digestive/stomach/"
+      }
+    ],
+    "tree": [
+      {
+        "id": "stomach",
+        "fa": "معده",
+        "en": "Stomach",
+        "noteFa": "ذخیره، مخلوط‌کردن و آغاز هضم پروتئین غذا.",
+        "noteEn": "Stores and mixes food and begins protein digestion.",
+        "labels": [
+          "Stomach"
+        ],
+        "children": [
+          {
+            "id": "cardia",
+            "fa": "کاردیا",
+            "en": "Cardia",
+            "noteFa": "بخش اطراف ورود مری؛ غدد عمدتاً مخاطی دارد.",
+            "noteEn": "Region around oesophageal entry, with mainly mucous glands.",
+            "labels": []
+          },
+          {
+            "id": "fundus",
+            "fa": "فوندوس",
+            "en": "Fundus",
+            "noteFa": "گنبد بالای دهانهٔ مری، برای ذخیرهٔ غذا و گاز.",
+            "noteEn": "Dome above oesophageal entry, accommodating food and gas.",
+            "labels": []
+          },
+          {
+            "id": "body",
+            "fa": "تنه",
+            "en": "Body",
+            "noteFa": "بخش اصلی مخزن و ترشح شیرهٔ معده.",
+            "noteEn": "Main reservoir and gastric-juice secreting region.",
+            "labels": []
+          },
+          {
+            "id": "pylorus",
+            "fa": "پیلور",
+            "en": "Pylorus",
+            "noteFa": "بخش انتهایی تنظیم‌کنندهٔ خروج محتویات معده.",
+            "noteEn": "Distal region regulating gastric emptying.",
+            "labels": [],
+            "children": [
+              {
+                "id": "antrum",
+                "fa": "آنتروم",
+                "en": "Antrum",
+                "noteFa": "بخش پهن پیلور؛ در آسیاب‌کردن و تنظیم هورمونی نقش دارد.",
+                "noteEn": "Wide pyloric region supporting grinding and hormonal regulation.",
+                "labels": []
+              },
+              {
+                "id": "canal",
+                "fa": "کانال پیلور",
+                "en": "Pyloric canal",
+                "noteFa": "گذرگاه باریک پیش از اسفنکتر پیلور.",
+                "noteEn": "Narrow passage preceding the pyloric sphincter.",
+                "labels": []
+              },
+              {
+                "id": "sphincter",
+                "fa": "اسفنکتر پیلور",
+                "en": "Pyloric sphincter",
+                "noteFa": "ضخیم‌شدن عضلهٔ حلقوی برای کنترل تخلیه به دوازدهه.",
+                "noteEn": "Circular muscle thickening controlling emptying into the duodenum.",
+                "labels": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wall",
+        "fa": "دیواره",
+        "en": "Wall",
+        "noteFa": "لایه‌های ترشحی، پشتیبان، عضلانی و پوششی.",
+        "noteEn": "Secretory, supporting, muscular and covering layers.",
+        "labels": [],
+        "children": [
+          {
+            "id": "mucosa",
+            "fa": "مخاط",
+            "en": "Mucosa",
+            "noteFa": "سطح محافظ ترشح‌کنندهٔ شیرهٔ معده.",
+            "noteEn": "Protective lining secreting gastric juice.",
+            "labels": [],
+            "children": [
+              {
+                "id": "pits",
+                "fa": "چاله‌های معدی",
+                "en": "Gastric pits",
+                "noteFa": "فرورفتگی‌های سطحی که غدد به آن‌ها تخلیه می‌شوند.",
+                "noteEn": "Surface invaginations receiving gastric-gland secretions.",
+                "labels": []
+              },
+              {
+                "id": "glands",
+                "fa": "غدد معدی",
+                "en": "Gastric glands",
+                "noteFa": "واحدهای لوله‌ای ترشح اسید، آنزیم و مخاط.",
+                "noteEn": "Tubular units secreting acid, enzymes and mucus.",
+                "labels": []
+              },
+              {
+                "id": "lamina-propria",
+                "fa": "لامینا پروپریا",
+                "en": "Lamina propria",
+                "noteFa": "بافت همبند میان غدد با عروق و سلول‌های ایمنی.",
+                "noteEn": "Interglandular connective tissue with vessels and immune cells.",
+                "labels": []
+              },
+              {
+                "id": "muscularis-mucosae",
+                "fa": "عضلهٔ مخاطی",
+                "en": "Muscularis mucosae",
+                "noteFa": "حرکت‌های موضعی مخاط و کمک به تخلیهٔ غدد.",
+                "noteEn": "Local mucosal movements assisting glandular drainage.",
+                "labels": []
+              },
+              {
+                "id": "stem-cells",
+                "fa": "سلول‌های بنیادی غدد",
+                "en": "Glandular stem cells",
+                "noteFa": "نوسازی سلول‌های اپی‌تلیوم معده.",
+                "noteEn": "Renew gastric epithelial cells.",
+                "labels": []
+              }
+            ]
+          },
+          {
+            "id": "submucosa",
+            "fa": "زیرمخاط",
+            "en": "Submucosa",
+            "noteFa": "بافت همبند حامل عروق و شبکهٔ عصبی.",
+            "noteEn": "Connective tissue carrying vessels and a nerve plexus.",
+            "labels": []
+          },
+          {
+            "id": "muscularis",
+            "fa": "لایهٔ عضلانی",
+            "en": "Muscularis",
+            "noteFa": "سه جهت عضلهٔ صاف برای اختلاط و پیش‌رانی.",
+            "noteEn": "Three smooth-muscle orientations for mixing and propulsion.",
+            "labels": [],
+            "children": [
+              {
+                "id": "oblique",
+                "fa": "مایل داخلی",
+                "en": "Inner oblique",
+                "noteFa": "الیاف مایل داخلی به ورز دادن محتویات کمک می‌کنند.",
+                "noteEn": "Inner oblique fibres assist mechanical churning.",
+                "labels": []
+              },
+              {
+                "id": "circular",
+                "fa": "حلقوی میانی",
+                "en": "Middle circular",
+                "noteFa": "انقباض حلقوی، لومن را تنگ می‌کند.",
+                "noteEn": "Circular contraction narrows the lumen.",
+                "labels": []
+              },
+              {
+                "id": "longitudinal",
+                "fa": "طولی خارجی",
+                "en": "Outer longitudinal",
+                "noteFa": "الیاف طولی بخش‌هایی از دیواره را کوتاه می‌کنند.",
+                "noteEn": "Longitudinal fibres shorten portions of the wall.",
+                "labels": []
+              }
+            ]
+          },
+          {
+            "id": "serosa",
+            "fa": "سروزا",
+            "en": "Serosa",
+            "noteFa": "پوشش صفاقی کاهندهٔ اصطکاک سطح خارجی.",
+            "noteEn": "Peritoneal covering reducing external friction.",
+            "labels": []
+          }
+        ]
+      },
+      {
+        "id": "gland-cells",
+        "fa": "سلول‌های غدد",
+        "en": "Gland cells",
+        "noteFa": "انواع سلولی با ترشح‌های متفاوت در مخاط معده.",
+        "noteEn": "Mucosal cell types with distinct secretory products.",
+        "labels": [],
+        "children": [
+          {
+            "id": "mucous",
+            "fa": "مخاطی",
+            "en": "Mucous",
+            "noteFa": "مخاط محافظ پوشش معده تولید می‌کنند.",
+            "noteEn": "Produce mucus protecting the gastric lining.",
+            "labels": []
+          },
+          {
+            "id": "parietal",
+            "fa": "جداری",
+            "en": "Parietal",
+            "noteFa": "اسید کلریدریک و فاکتور داخلی جذب ویتامین B12 می‌سازند.",
+            "noteEn": "Produce hydrochloric acid and intrinsic factor for B12 absorption.",
+            "labels": []
+          },
+          {
+            "id": "chief",
+            "fa": "اصلی",
+            "en": "Chief",
+            "noteFa": "پپسینوژن و لیپاز معدی ترشح می‌کنند.",
+            "noteEn": "Secrete pepsinogen and gastric lipase.",
+            "labels": []
+          },
+          {
+            "id": "endocrine",
+            "fa": "درون‌ریز",
+            "en": "Endocrine",
+            "noteFa": "پیام‌رسان‌های تنظیم‌کنندهٔ ترشح و حرکت معده.",
+            "noteEn": "Signals regulating gastric secretion and motility.",
+            "labels": [],
+            "children": [
+              {
+                "id": "g-cells",
+                "fa": "سلول‌های G",
+                "en": "G cells",
+                "noteFa": "گاسترین ترشح می‌کنند و ترشح اسید را تقویت می‌کنند.",
+                "noteEn": "Secrete gastrin, promoting acid secretion.",
+                "labels": []
+              },
+              {
+                "id": "d-cells",
+                "fa": "سلول‌های D",
+                "en": "D cells",
+                "noteFa": "سوماتواستاتین ترشح می‌کنند؛ مهار موضعی ترشحات.",
+                "noteEn": "Secrete somatostatin, inhibiting local secretions.",
+                "labels": []
+              },
+              {
+                "id": "ecl-cells",
+                "fa": "سلول‌های ECL",
+                "en": "ECL cells",
+                "noteFa": "هیستامین آزاد می‌کنند و سلول جداری را تحریک می‌کنند.",
+                "noteEn": "Release histamine stimulating parietal cells.",
+                "labels": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "pancreas": {
+    "summaryFa": "پانکراس هم آسینوس‌های برون‌ریز دارد و هم جزایر درون‌ریز.",
+    "summaryEn": "The pancreas contains exocrine acini and endocrine islets.",
+    "sources": [
+      {
+        "title": "OpenStax · Liver, pancreas and gallbladder",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder"
+      },
+      {
+        "title": "OpenStax · Endocrine pancreas",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-9-the-endocrine-pancreas"
+      },
+      {
+        "title": "University of Leeds · Pancreatic histology",
+        "url": "https://histology.leeds.ac.uk/home/digestive/pancreas/"
+      }
+    ],
+    "tree": [
+      {
+        "id": "pancreas",
+        "fa": "پانکراس",
+        "en": "Pancreas",
+        "noteFa": "غدهٔ دوکارکردی گوارشی و تنظیم هورمونی سوخت‌وساز.",
+        "noteEn": "Gland combining digestive secretion with metabolic hormone regulation.",
+        "labels": [
+          "Pancreas"
+        ],
+        "children": [
+          {
+            "id": "head",
+            "fa": "سر",
+            "en": "Head",
+            "noteFa": "بخش پهن در قوس دوازدهه.",
+            "noteEn": "Broad part enclosed by the duodenal curve.",
+            "labels": []
+          },
+          {
+            "id": "body",
+            "fa": "تنه",
+            "en": "Body",
+            "noteFa": "بخش میانی، امتدادیافته در پشت معده.",
+            "noteEn": "Middle portion extending behind the stomach.",
+            "labels": []
+          },
+          {
+            "id": "tail",
+            "fa": "دم",
+            "en": "Tail",
+            "noteFa": "انتهای باریک نزدیک ناف طحال.",
+            "noteEn": "Narrow end approaching the splenic hilum.",
+            "labels": []
+          }
+        ]
+      },
+      {
+        "id": "exocrine",
+        "fa": "بخش برون‌ریز",
+        "en": "Exocrine tissue",
+        "noteFa": "ترشح آنزیم و بی‌کربنات به دوازدهه.",
+        "noteEn": "Secretes enzymes and bicarbonate into the duodenum.",
+        "labels": [],
+        "children": [
+          {
+            "id": "acini",
+            "fa": "آسینوس‌ها",
+            "en": "Acini",
+            "noteFa": "خوشه‌های سلولی سازندهٔ آنزیم‌های گوارشی.",
+            "noteEn": "Cell clusters producing digestive enzymes.",
+            "labels": []
+          },
+          {
+            "id": "main-duct",
+            "fa": "مجرای اصلی",
+            "en": "Main duct",
+            "noteFa": "راه عمدهٔ تخلیهٔ شیرهٔ پانکراس.",
+            "noteEn": "Main drainage route for pancreatic juice.",
+            "labels": [
+              "Pancreatic duct"
+            ]
+          },
+          {
+            "id": "accessory-duct",
+            "fa": "مجرای فرعی",
+            "en": "Accessory duct",
+            "noteFa": "مسیر فرعی متغیر تخلیه به پاپیلای کوچک دوازدهه.",
+            "noteEn": "Variable accessory drainage route to the minor duodenal papilla.",
+            "labels": [
+              "Accessory pancreatic duct"
+            ]
+          },
+          {
+            "id": "centroacinar",
+            "fa": "سلول‌های سنتروآسینار",
+            "en": "Centroacinar cells",
+            "noteFa": "آغاز مجرای میان‌گذاری در مرکز آسینوس.",
+            "noteEn": "Beginning of intercalated ducts within acini.",
+            "labels": []
+          },
+          {
+            "id": "intercalated-ducts",
+            "fa": "مجاری میان‌گذاری",
+            "en": "Intercalated ducts",
+            "noteFa": "افزودن مایع غنی از بی‌کربنات به ترشح آسینار.",
+            "noteEn": "Add bicarbonate-rich fluid to acinar secretion.",
+            "labels": []
+          },
+          {
+            "id": "interlobular-ducts",
+            "fa": "مجاری بین‌لوبولی",
+            "en": "Interlobular ducts",
+            "noteFa": "جمع‌آوری ترشح لوبول‌ها به مجاری بزرگ‌تر.",
+            "noteEn": "Collect lobular secretion into larger ducts.",
+            "labels": []
+          },
+          {
+            "id": "zymogen-granules",
+            "fa": "گرانول‌های زیموژن",
+            "en": "Zymogen granules",
+            "noteFa": "ذخیرهٔ پیش‌سازهای آنزیمی در قطب رأسی سلول آسینار.",
+            "noteEn": "Store enzyme precursors at the acinar-cell apex.",
+            "labels": []
+          }
+        ]
+      },
+      {
+        "id": "islets",
+        "fa": "جزایر پانکراسی",
+        "en": "Pancreatic islets",
+        "noteFa": "خوشه‌های درون‌ریز، آزادکنندهٔ هورمون به خون.",
+        "noteEn": "Endocrine clusters releasing hormones into blood.",
+        "labels": [],
+        "children": [
+          {
+            "id": "alpha",
+            "fa": "سلول آلفا",
+            "en": "Alpha cell",
+            "noteFa": "گلوکاگون ترشح می‌کند؛ افزایش دسترس‌پذیری گلوکز.",
+            "noteEn": "Secretes glucagon, increasing glucose availability.",
+            "labels": []
+          },
+          {
+            "id": "beta",
+            "fa": "سلول بتا",
+            "en": "Beta cell",
+            "noteFa": "انسولین ترشح می‌کند؛ تقویت ذخیره و مصرف مواد غذایی.",
+            "noteEn": "Secretes insulin, promoting nutrient use and storage.",
+            "labels": []
+          },
+          {
+            "id": "delta",
+            "fa": "سلول دلتا",
+            "en": "Delta cell",
+            "noteFa": "سوماتواستاتین ترشح و فعالیت سلول‌های مجاور را تعدیل می‌کند.",
+            "noteEn": "Secretes somatostatin, modulating neighbouring cell activity.",
+            "labels": []
+          },
+          {
+            "id": "pp",
+            "fa": "سلول PP",
+            "en": "PP cell",
+            "noteFa": "پلی‌پپتید پانکراسی ترشح می‌کند؛ تعدیل عملکرد گوارشی.",
+            "noteEn": "Secretes pancreatic polypeptide, modulating digestive function.",
+            "labels": []
+          }
+        ]
+      }
+    ]
+  },
+  "gallbladder": {
+    "summaryFa": "کیسهٔ صفرا مخزن صفرا است و از راه مجرای سیستیک با درخت صفراوی ارتباط دارد.",
+    "summaryEn": "The gallbladder stores bile and joins the biliary tree through the cystic duct.",
+    "sources": [
+      {
+        "title": "OpenStax · Liver, pancreas and gallbladder",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder"
+      },
+      {
+        "title": "University of Leeds · Gallbladder histology",
+        "url": "https://histology.leeds.ac.uk/home/digestive/gallbladder/"
+      }
+    ],
+    "tree": [
+      {
+        "id": "gallbladder",
+        "fa": "کیسهٔ صفرا",
+        "en": "Gallbladder",
+        "noteFa": "صفرا را ذخیره و با جذب آب تغلیظ می‌کند.",
+        "noteEn": "Stores bile and concentrates it by absorbing water.",
+        "labels": [
+          "Gallbladder"
+        ],
+        "children": [
+          {
+            "id": "fundus",
+            "fa": "فوندوس",
+            "en": "Fundus",
+            "noteFa": "انتهای گرد و دور از گردن کیسهٔ صفرا.",
+            "noteEn": "Rounded end furthest from the gallbladder neck.",
+            "labels": []
+          },
+          {
+            "id": "body",
+            "fa": "تنه",
+            "en": "Body",
+            "noteFa": "بخش عمدهٔ مخزن صفرا.",
+            "noteEn": "Main bile-reservoir portion.",
+            "labels": []
+          },
+          {
+            "id": "neck",
+            "fa": "گردن",
+            "en": "Neck",
+            "noteFa": "بخش باریک متصل به مجرای سیستیک.",
+            "noteEn": "Narrow portion joining the cystic duct.",
+            "labels": []
+          },
+          {
+            "id": "absorptive-epithelium",
+            "fa": "اپی‌تلیوم جذب‌کننده",
+            "en": "Absorptive epithelium",
+            "noteFa": "جذب آب و نمک برای تغلیظ صفرا.",
+            "noteEn": "Absorbs water and salt to concentrate bile.",
+            "labels": []
+          },
+          {
+            "id": "lamina-propria",
+            "fa": "لامینا پروپریا",
+            "en": "Lamina propria",
+            "noteFa": "بافت همبند پشتیبان چین‌های مخاطی.",
+            "noteEn": "Connective tissue supporting mucosal folds.",
+            "labels": []
+          },
+          {
+            "id": "smooth-muscle",
+            "fa": "عضلهٔ صاف",
+            "en": "Smooth muscle",
+            "noteFa": "انقباض آن صفرا را به مجرای سیستیک می‌فرستد.",
+            "noteEn": "Contraction drives bile into the cystic duct.",
+            "labels": []
+          },
+          {
+            "id": "perimuscular",
+            "fa": "بافت همبند پیرامون عضله",
+            "en": "Perimuscular connective tissue",
+            "noteFa": "حامل عروق و اعصاب دیوارهٔ کیسه.",
+            "noteEn": "Carries vessels and nerves of the wall.",
+            "labels": []
+          }
+        ]
+      },
+      {
+        "id": "cystic-duct",
+        "fa": "مجرای سیستیک",
+        "en": "Cystic duct",
+        "noteFa": "راه ارتباط دوسویهٔ کیسهٔ صفرا با مجاری صفراوی.",
+        "noteEn": "Two-way connection between gallbladder and biliary ducts.",
+        "labels": []
+      },
+      {
+        "id": "bile-duct",
+        "fa": "مجرای صفراوی مشترک",
+        "en": "Common bile duct",
+        "noteFa": "صفرا را به دوازدهه هدایت می‌کند.",
+        "noteEn": "Conducts bile into the duodenum.",
+        "labels": [
+          "Bile duct"
+        ]
+      }
+    ]
+  },
+  "small-intestine": {
+    "summaryFa": "رودهٔ باریک سه بخش دارد؛ چین‌ها، پرزها و ریزپرزها سطح جذب را افزایش می‌دهند.",
+    "summaryEn": "Three regions form the small intestine; folds, villi and microvilli enlarge its absorptive surface.",
+    "sources": [
+      {
+        "title": "OpenStax · Small and large intestines",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
+      },
+      {
+        "title": "OpenStax · Digestive wall layers",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system"
+      },
+      {
+        "title": "University of Leeds · Small-intestinal histology",
+        "url": "https://histology.leeds.ac.uk/home/digestive/small_intestine/"
+      }
+    ],
+    "tree": [
+      {
+        "id": "regions",
+        "fa": "بخش‌ها",
+        "en": "Regions",
+        "noteFa": "دوازدهه، ژژنوم و ایلئوم با نقش‌های گوارشی مکمل.",
+        "noteEn": "Duodenum, jejunum and ileum with complementary digestive roles.",
+        "labels": [],
+        "children": [
+          {
+            "id": "duodenum",
+            "fa": "دوازدهه",
+            "en": "Duodenum",
+            "noteFa": "دریافت شیرهٔ پانکراس و صفرا و خنثی‌کردن اسید ورودی.",
+            "noteEn": "Receives pancreatic juice and bile and neutralizes incoming acid.",
+            "labels": [
+              "Duodenum"
+            ],
+            "children": [
+              {
+                "id": "brunner-glands",
+                "fa": "غدد برونر",
+                "en": "Brunner glands",
+                "noteFa": "ترشح مخاط قلیایی محافظ در زیرمخاط.",
+                "noteEn": "Secrete protective alkaline mucus from the submucosa.",
+                "labels": []
+              }
+            ]
+          },
+          {
+            "id": "jejunum",
+            "fa": "ژژنوم",
+            "en": "Jejunum",
+            "noteFa": "بخش عمدهٔ جذب بسیاری از مواد غذایی.",
+            "noteEn": "Major site of absorption for many nutrients.",
+            "labels": [
+              "Jejunum"
+            ]
+          },
+          {
+            "id": "ileum",
+            "fa": "ایلئوم",
+            "en": "Ileum",
+            "noteFa": "جذب نمک‌های صفراوی و کمپلکس ویتامین B12–فاکتور داخلی.",
+            "noteEn": "Absorbs bile salts and vitamin B12–intrinsic-factor complexes.",
+            "labels": [],
+            "children": [
+              {
+                "id": "peyer-patches",
+                "fa": "پلاک‌های پی‌یر",
+                "en": "Peyer patches",
+                "noteFa": "تجمع بافت لنفی برای پایش ایمنی روده.",
+                "noteEn": "Aggregated lymphoid tissue for intestinal immune surveillance.",
+                "labels": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wall",
+        "fa": "لایه‌های دیواره",
+        "en": "Wall layers",
+        "noteFa": "لایه‌های جذب، پشتیبانی و حرکت دیوارهٔ روده.",
+        "noteEn": "Wall layers for absorption, support and movement.",
+        "labels": [],
+        "children": [
+          {
+            "id": "mucosa",
+            "fa": "مخاط",
+            "en": "Mucosa",
+            "noteFa": "پوشش دارای پرز و کریپت برای جذب و ترشح.",
+            "noteEn": "Villus-and-crypt lining for absorption and secretion.",
+            "labels": []
+          },
+          {
+            "id": "submucosa",
+            "fa": "زیرمخاط",
+            "en": "Submucosa",
+            "noteFa": "حامل عروق، اعصاب و در دوازدهه غدد برونر.",
+            "noteEn": "Carries vessels, nerves and duodenal Brunner glands.",
+            "labels": []
+          },
+          {
+            "id": "muscularis",
+            "fa": "لایهٔ عضلانی",
+            "en": "Muscularis",
+            "noteFa": "عضلهٔ حلقوی و طولی برای اختلاط و حرکات دودی.",
+            "noteEn": "Circular and longitudinal muscle for mixing and peristalsis.",
+            "labels": []
+          },
+          {
+            "id": "outer",
+            "fa": "سروزا یا ادوانتیسیا",
+            "en": "Serosa or adventitia",
+            "noteFa": "سروزا روی سطوح صفاقی و ادونتیسیا در محل اتصال.",
+            "noteEn": "Serosa on peritoneal surfaces; adventitia at attached surfaces.",
+            "labels": []
+          }
+        ]
+      },
+      {
+        "id": "surface",
+        "fa": "سطح جذب",
+        "en": "Absorptive surface",
+        "noteFa": "چین‌ها و زوائدی که سطح جذب را افزایش می‌دهند.",
+        "noteEn": "Folds and projections increasing absorptive surface area.",
+        "labels": [],
+        "children": [
+          {
+            "id": "folds",
+            "fa": "چین‌های حلقوی",
+            "en": "Circular folds",
+            "noteFa": "چین‌های پایدار مخاط و زیرمخاط.",
+            "noteEn": "Permanent folds of mucosa and submucosa.",
+            "labels": []
+          },
+          {
+            "id": "villi",
+            "fa": "پرزها",
+            "en": "Villi",
+            "noteFa": "برآمدگی مخاط با مویرگ و رگ لنفی مرکزی.",
+            "noteEn": "Mucosal projections containing capillaries and a central lacteal.",
+            "labels": [],
+            "children": [
+              {
+                "id": "lacteals",
+                "fa": "لاکتئال‌ها",
+                "en": "Lacteals",
+                "noteFa": "مویرگ‌های لنفی جذب‌کنندهٔ شیلومیکرون.",
+                "noteEn": "Lymphatic capillaries absorbing chylomicrons.",
+                "labels": []
+              },
+              {
+                "id": "villous-capillaries",
+                "fa": "مویرگ‌های پرزی",
+                "en": "Villous capillaries",
+                "noteFa": "دریافت مواد محلول جذب‌شده از اپی‌تلیوم.",
+                "noteEn": "Receive absorbed water-soluble nutrients from epithelium.",
+                "labels": []
+              }
+            ]
+          },
+          {
+            "id": "microvilli",
+            "fa": "ریزپرزها",
+            "en": "Microvilli",
+            "noteFa": "زوائد رأسی انتروسیت؛ محل آنزیم‌ها و ناقل‌های جذب.",
+            "noteEn": "Apical enterocyte projections bearing enzymes and transporters.",
+            "labels": []
+          },
+          {
+            "id": "crypts",
+            "fa": "کریپت‌ها",
+            "en": "Crypts",
+            "noteFa": "غدد بین پرزها؛ محل ترشح و نوسازی اپی‌تلیوم.",
+            "noteEn": "Glands between villi supporting secretion and epithelial renewal.",
+            "labels": [],
+            "children": [
+              {
+                "id": "enterocytes",
+                "fa": "انتروسیت‌ها",
+                "en": "Enterocytes",
+                "noteFa": "جذب مواد غذایی و هضم نهایی سطحی.",
+                "noteEn": "Absorb nutrients and perform final surface digestion.",
+                "labels": []
+              },
+              {
+                "id": "goblet-cells",
+                "fa": "سلول‌های جامی",
+                "en": "Goblet cells",
+                "noteFa": "ساخت مخاط محافظ و روان‌کننده.",
+                "noteEn": "Produce protective lubricating mucus.",
+                "labels": []
+              },
+              {
+                "id": "paneth-cells",
+                "fa": "سلول‌های پانت",
+                "en": "Paneth cells",
+                "noteFa": "ترشح مولکول‌های ضد‌میکروبی در قاعدهٔ کریپت.",
+                "noteEn": "Secrete antimicrobial molecules at the crypt base.",
+                "labels": []
+              },
+              {
+                "id": "intestinal-stem",
+                "fa": "سلول‌های بنیادی روده",
+                "en": "Intestinal stem cells",
+                "noteFa": "تأمین مداوم سلول‌های تازهٔ پوشش روده.",
+                "noteEn": "Continuously replenish intestinal epithelial cells.",
+                "labels": []
+              },
+              {
+                "id": "enteroendocrine",
+                "fa": "سلول‌های انترواندوکرین",
+                "en": "Enteroendocrine cells",
+                "noteFa": "ترشح هورمون‌های تنظیم هضم و اشتها.",
+                "noteEn": "Secrete hormones regulating digestion and appetite.",
+                "labels": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "large-intestine": {
+    "summaryFa": "رودهٔ بزرگ شامل سکوم، کولون، راست‌روده و مجرای مقعد است.",
+    "summaryEn": "The large intestine includes the cecum, colon, rectum and anal canal.",
+    "sources": [
+      {
+        "title": "OpenStax · Small and large intestines",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines"
+      },
+      {
+        "title": "OpenStax · Digestive wall layers",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system"
+      },
+      {
+        "title": "University of Leeds · Colonic histology",
+        "url": "https://histology.leeds.ac.uk/home/digestive/large_intestine/"
+      }
+    ],
+    "tree": [
+      {
+        "id": "cecum",
+        "fa": "سکوم",
+        "en": "Cecum",
+        "noteFa": "کیسهٔ آغاز رودهٔ بزرگ پس از دریچهٔ ایلئوسکال.",
+        "noteEn": "Initial large-intestinal pouch beyond the ileocecal valve.",
+        "labels": [],
+        "children": [
+          {
+            "id": "appendix",
+            "fa": "آپاندیس",
+            "en": "Appendix",
+            "noteFa": "زائدهٔ باریک سکوم با بافت لنفی فراوان.",
+            "noteEn": "Narrow cecal appendage rich in lymphoid tissue.",
+            "labels": [
+              "Vermiform appendix"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "colon",
+        "fa": "کولون",
+        "en": "Colon",
+        "noteFa": "بازجذب آب و الکترولیت و فشرده‌سازی محتویات.",
+        "noteEn": "Reabsorbs water and electrolytes and compacts contents.",
+        "labels": [],
+        "children": [
+          {
+            "id": "ascending",
+            "fa": "صعودی",
+            "en": "Ascending",
+            "noteFa": "بخش صعودکننده در سمت راست شکم.",
+            "noteEn": "Upward-running segment on the right abdomen.",
+            "labels": [
+              "Ascending colon"
+            ]
+          },
+          {
+            "id": "transverse",
+            "fa": "عرضی",
+            "en": "Transverse",
+            "noteFa": "بخش عبوری میان خم کبدی و طحالی.",
+            "noteEn": "Segment between hepatic and splenic flexures.",
+            "labels": [
+              "Transverse colon"
+            ]
+          },
+          {
+            "id": "descending",
+            "fa": "نزولی",
+            "en": "Descending",
+            "noteFa": "بخش پایین‌رونده در سمت چپ شکم.",
+            "noteEn": "Downward-running segment on the left abdomen.",
+            "labels": [
+              "Descending colon"
+            ]
+          },
+          {
+            "id": "sigmoid",
+            "fa": "سیگموئید",
+            "en": "Sigmoid",
+            "noteFa": "بخش Sشکل متصل‌کنندهٔ کولون به راست‌روده.",
+            "noteEn": "S-shaped segment connecting colon to rectum.",
+            "labels": [
+              "Sigmoid colon"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "rectum",
+        "fa": "راست‌روده",
+        "en": "Rectum",
+        "noteFa": "مخزن موقت مدفوع پیش از دفع.",
+        "noteEn": "Temporary stool reservoir before defecation.",
+        "labels": []
+      },
+      {
+        "id": "anal-canal",
+        "fa": "مجرای مقعد",
+        "en": "Anal canal",
+        "noteFa": "مسیر انتهایی دفع، با سازوکارهای حفظ کنترل مدفوع.",
+        "noteEn": "Terminal passage with continence mechanisms.",
+        "labels": [],
+        "children": [
+          {
+            "id": "internal-sphincter",
+            "fa": "اسفنکتر داخلی مقعد",
+            "en": "Internal anal sphincter",
+            "noteFa": "عضلهٔ صاف با کنترل غیرارادی خروج مدفوع.",
+            "noteEn": "Smooth muscle providing involuntary continence.",
+            "labels": []
+          },
+          {
+            "id": "external-sphincter",
+            "fa": "اسفنکتر خارجی مقعد",
+            "en": "External anal sphincter",
+            "noteFa": "عضلهٔ مخطط برای کنترل ارادی دفع.",
+            "noteEn": "Skeletal muscle supporting voluntary continence.",
+            "labels": []
+          }
+        ]
+      },
+      {
+        "id": "taeniae",
+        "fa": "نوارهای طولی کولون",
+        "en": "Taeniae coli",
+        "noteFa": "سه نوار ضخیم عضلهٔ طولی کولون.",
+        "noteEn": "Three thickened longitudinal muscle bands of the colon.",
+        "labels": [
+          "Free taenia",
+          "Mesocolic taenia",
+          "Omental taenia"
+        ]
+      },
+      {
+        "id": "haustra",
+        "fa": "هاستراها",
+        "en": "Haustra",
+        "noteFa": "کیسه‌وارگی‌های کولون ناشی از آرایش و انقباض عضله.",
+        "noteEn": "Colonic sacculations associated with muscle arrangement and contraction.",
+        "labels": []
+      },
+      {
+        "id": "wall",
+        "fa": "لایه‌های دیواره",
+        "en": "Wall layers",
+        "noteFa": "لایه‌های مخاطی، همبند، عضلانی و پوشش خارجی.",
+        "noteEn": "Mucosal, connective, muscular and outer covering layers.",
+        "labels": [],
+        "children": [
+          {
+            "id": "mucosa",
+            "fa": "مخاط",
+            "en": "Mucosa",
+            "noteFa": "دارای کریپت و سلول جامی؛ فاقد پرز طبیعی رودهٔ باریک.",
+            "noteEn": "Crypt-rich lining with goblet cells, lacking normal intestinal villi.",
+            "labels": [],
+            "children": [
+              {
+                "id": "colonocytes",
+                "fa": "کولونوسیت‌ها",
+                "en": "Colonocytes",
+                "noteFa": "بازجذب آب و الکترولیت از محتویات کولون.",
+                "noteEn": "Reabsorb water and electrolytes from colonic contents.",
+                "labels": []
+              },
+              {
+                "id": "goblet-cells",
+                "fa": "سلول‌های جامی",
+                "en": "Goblet cells",
+                "noteFa": "مخاط لازم برای حفاظت و عبور مدفوع.",
+                "noteEn": "Provide mucus protecting the lining and easing stool passage.",
+                "labels": []
+              },
+              {
+                "id": "colonic-crypts",
+                "fa": "کریپت‌های کولون",
+                "en": "Colonic crypts",
+                "noteFa": "غدد مستقیم محل ترشح و نوسازی اپی‌تلیوم.",
+                "noteEn": "Straight glands supporting secretion and epithelial renewal.",
+                "labels": []
+              }
+            ]
+          },
+          {
+            "id": "submucosa",
+            "fa": "زیرمخاط",
+            "en": "Submucosa",
+            "noteFa": "بافت پشتیبان با عروق و شبکهٔ عصبی.",
+            "noteEn": "Supporting tissue containing vessels and a nerve plexus.",
+            "labels": []
+          },
+          {
+            "id": "muscularis",
+            "fa": "لایهٔ عضلانی",
+            "en": "Muscularis",
+            "noteFa": "عضلات صاف پیش‌برندهٔ محتویات به سمت راست‌روده.",
+            "noteEn": "Smooth muscle propelling contents toward the rectum.",
+            "labels": []
+          },
+          {
+            "id": "outer",
+            "fa": "سروزا یا ادوانتیسیا",
+            "en": "Serosa or adventitia",
+            "noteFa": "سروزا یا ادونتیسیا بسته به پوشش صفاقی.",
+            "noteEn": "Serosa or adventitia according to peritoneal coverage.",
+            "labels": []
+          }
+        ]
+      }
+    ]
+  },
+  "bladder": {
+    "summaryFa": "مثانه مخزن قابل‌اتساع ادرار است؛ عضلهٔ دترسور تخلیه را انجام می‌دهد.",
+    "summaryEn": "The bladder stores urine; its detrusor muscle drives emptying.",
+    "sources": [
+      {
+        "title": "OpenStax · Urine transport",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport"
+      },
+      {
+        "title": "University of Leeds · Bladder histology",
+        "url": "https://histology.leeds.ac.uk/home/urinary/bladder/"
+      }
+    ],
+    "tree": [
+      {
+        "id": "bladder",
+        "fa": "مثانه",
+        "en": "Urinary bladder",
+        "noteFa": "مخزن عضلانی ذخیره و تخلیهٔ ادرار.",
+        "noteEn": "Muscular reservoir storing and expelling urine.",
+        "labels": [
+          "Urinary bladder"
+        ],
+        "children": [
+          {
+            "id": "dome",
+            "fa": "گنبد",
+            "en": "Dome",
+            "noteFa": "سقف قابل اتساع مثانه هنگام پرشدن.",
+            "noteEn": "Distensible upper bladder region during filling.",
+            "labels": []
+          },
+          {
+            "id": "body",
+            "fa": "تنه",
+            "en": "Body",
+            "noteFa": "بخش عمدهٔ قابل گسترش مخزن.",
+            "noteEn": "Main expandable reservoir portion.",
+            "labels": []
+          },
+          {
+            "id": "base",
+            "fa": "قاعده",
+            "en": "Base",
+            "noteFa": "سطح خلفی مثانه، نزدیک ورودی حالب‌ها.",
+            "noteEn": "Posterior bladder surface near the ureteric entries.",
+            "labels": []
+          },
+          {
+            "id": "neck",
+            "fa": "گردن",
+            "en": "Neck",
+            "noteFa": "بخش باریک خروجی، متصل به پیشابراه.",
+            "noteEn": "Narrow outlet region continuous with the urethra.",
+            "labels": []
+          },
+          {
+            "id": "trigone",
+            "fa": "مثلث مثانه",
+            "en": "Trigone",
+            "noteFa": "ناحیهٔ صاف میان دو دهانهٔ حالب و دهانهٔ پیشابراه.",
+            "noteEn": "Smooth region between ureteric openings and urethral outlet.",
+            "labels": []
+          }
+        ]
+      },
+      {
+        "id": "wall",
+        "fa": "دیواره",
+        "en": "Wall",
+        "noteFa": "پوشش آب‌بند و لایه‌های پشتیبان و عضلانی.",
+        "noteEn": "Barrier lining with supporting and muscular layers.",
+        "labels": [],
+        "children": [
+          {
+            "id": "urothelium",
+            "fa": "اوروتلیوم",
+            "en": "Urothelium",
+            "noteFa": "اپی‌تلیوم کشسان با سد مؤثر در برابر ادرار.",
+            "noteEn": "Distensible epithelium forming an effective urinary barrier.",
+            "labels": [],
+            "children": [
+              {
+                "id": "umbrella-cells",
+                "fa": "سلول‌های چتری",
+                "en": "Umbrella cells",
+                "noteFa": "سلول‌های سطحی بزرگ، کشسان و سدکنندهٔ ادرار.",
+                "noteEn": "Large distensible surface cells forming the urinary barrier.",
+                "labels": []
+              },
+              {
+                "id": "intermediate-cells",
+                "fa": "سلول‌های میانی",
+                "en": "Intermediate cells",
+                "noteFa": "لایه‌های میانی سازگار با تغییر اتساع.",
+                "noteEn": "Middle layers accommodating changes in distension.",
+                "labels": []
+              },
+              {
+                "id": "basal-cells",
+                "fa": "سلول‌های قاعده‌ای",
+                "en": "Basal cells",
+                "noteFa": "لایهٔ زیرین با نقش حفظ و بازسازی اپی‌تلیوم.",
+                "noteEn": "Basal population supporting epithelial maintenance and repair.",
+                "labels": []
+              }
+            ]
+          },
+          {
+            "id": "lamina-propria",
+            "fa": "لامینا پروپریا",
+            "en": "Lamina propria",
+            "noteFa": "بافت همبند زیر پوشش، حاوی عروق و اعصاب.",
+            "noteEn": "Subepithelial connective tissue containing vessels and nerves.",
+            "labels": []
+          },
+          {
+            "id": "detrusor",
+            "fa": "عضلهٔ دترسور",
+            "en": "Detrusor muscle",
+            "noteFa": "عضلهٔ صاف دیواره؛ انقباض آن ادرار را تخلیه می‌کند.",
+            "noteEn": "Wall smooth muscle whose contraction expels urine.",
+            "labels": []
+          },
+          {
+            "id": "outer-cover",
+            "fa": "پوشش خارجی",
+            "en": "Outer covering",
+            "noteFa": "سروزا در سطح فوقانی و بافت همبند در سطوح دیگر.",
+            "noteEn": "Superior serosa and connective tissue on other surfaces.",
+            "labels": []
+          }
+        ]
+      },
+      {
+        "id": "openings",
+        "fa": "دهانه‌ها و خروجی",
+        "en": "Openings and outlet",
+        "noteFa": "ورودی حالب‌ها و خروجی متصل به پیشابراه.",
+        "noteEn": "Ureteric inlets and outlet into the urethra.",
+        "labels": [],
+        "children": [
+          {
+            "id": "ureteric",
+            "fa": "دو دهانهٔ حالبی",
+            "en": "Two ureteric openings",
+            "noteFa": "محل ورود ادرار از دو حالب.",
+            "noteEn": "Sites where urine enters from both ureters.",
+            "labels": []
+          },
+          {
+            "id": "internal-urethral",
+            "fa": "دهانهٔ داخلی پیشابراه",
+            "en": "Internal urethral opening",
+            "noteFa": "دهانهٔ خروج ادرار در گردن مثانه.",
+            "noteEn": "Urinary outlet opening at the bladder neck.",
+            "labels": []
+          },
+          {
+            "id": "urethra",
+            "fa": "پیشابراه",
+            "en": "Urethra",
+            "noteFa": "ادرار را از مثانه به خارج منتقل می‌کند.",
+            "noteEn": "Carries urine from the bladder to the exterior.",
+            "labels": [
+              "Urethra"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "eye": {
+    "summaryFa": "کرهٔ چشم سه پوشش اصلی دارد؛ قرنیه و عدسی نور را روی شبکیه متمرکز می‌کنند.",
+    "summaryEn": "The eyeball has three coats; cornea and lens focus light onto the retina.",
+    "sources": [
+      {
+        "title": "OpenStax · Sensory anatomy",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+      },
+      {
+        "title": "National Eye Institute · About the eye",
+        "url": "https://www.nei.nih.gov/eye-health-information/healthy-vision/nei-for-kids/about-eye"
+      },
+      {
+        "title": "Duke University · Eye histology",
+        "url": "https://histology.oit.duke.edu/NormalBody/EyeEar/Eye.html"
+      },
+      {
+        "title": "University of Minnesota Histology Guide · Eye",
+        "url": "https://histologyguide.org/slideview/MHS-229-eye/20-slide-1.html"
+      }
+    ],
+    "tree": [
+      {
+        "id": "fibrous",
+        "fa": "پوشش فیبری",
+        "en": "Fibrous coat",
+        "noteFa": "پوشش مقاوم بیرونی شامل صلبیه و قرنیه.",
+        "noteEn": "Strong outer coat comprising sclera and cornea.",
+        "labels": [],
+        "children": [
+          {
+            "id": "sclera",
+            "fa": "صلبیه",
+            "en": "Sclera",
+            "noteFa": "حفظ شکل کرهٔ چشم و محل اتصال عضلات بیرونی.",
+            "noteEn": "Maintains globe shape and anchors extraocular muscles.",
+            "labels": [
+              "Sclera"
+            ]
+          },
+          {
+            "id": "cornea",
+            "fa": "قرنیه",
+            "en": "Cornea",
+            "noteFa": "سطح شفاف جلویی با سهم عمده در شکست نور.",
+            "noteEn": "Transparent anterior surface providing much of the eye's refraction.",
+            "labels": [
+              "Cornea"
+            ],
+            "children": [
+              {
+                "id": "corneal-epithelium",
+                "fa": "اپی‌تلیوم قرنیه",
+                "en": "Corneal epithelium",
+                "noteFa": "پوشش محافظ تجدیدشوندهٔ جلوی قرنیه.",
+                "noteEn": "Renewable protective anterior corneal covering.",
+                "labels": []
+              },
+              {
+                "id": "corneal-stroma",
+                "fa": "استرومای قرنیه",
+                "en": "Corneal stroma",
+                "noteFa": "آرایش منظم کلاژن برای استحکام و شفافیت.",
+                "noteEn": "Ordered collagen provides strength and transparency.",
+                "labels": []
+              },
+              {
+                "id": "corneal-endothelium",
+                "fa": "اندوتلیوم قرنیه",
+                "en": "Corneal endothelium",
+                "noteFa": "تنظیم آب استروما برای حفظ شفافیت.",
+                "noteEn": "Regulates stromal hydration to maintain transparency.",
+                "labels": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "uvea",
+        "fa": "یووه‌آ",
+        "en": "Uvea",
+        "noteFa": "لایهٔ عروقی شامل مشیمیه، جسم مژگانی و عنبیه.",
+        "noteEn": "Vascular coat comprising choroid, ciliary body and iris.",
+        "labels": [],
+        "children": [
+          {
+            "id": "choroid",
+            "fa": "مشیمیه",
+            "en": "Choroid",
+            "noteFa": "خون‌رسانی لایه‌های بیرونی شبکیه و جذب نور پراکنده.",
+            "noteEn": "Supplies outer retina and absorbs scattered light.",
+            "labels": []
+          },
+          {
+            "id": "ciliary-body",
+            "fa": "جسم مژگانی",
+            "en": "Ciliary body",
+            "noteFa": "تولید زلالیه و تنظیم شکل عدسی برای تطابق.",
+            "noteEn": "Produces aqueous humour and adjusts lens shape for accommodation.",
+            "labels": [],
+            "children": [
+              {
+                "id": "ciliary-muscle",
+                "fa": "عضلهٔ مژگانی",
+                "en": "Ciliary muscle",
+                "noteFa": "تغییر کشش زنول‌ها برای تطابق عدسی.",
+                "noteEn": "Changes zonular tension for lens accommodation.",
+                "labels": []
+              },
+              {
+                "id": "ciliary-processes",
+                "fa": "زوائد مژگانی",
+                "en": "Ciliary processes",
+                "noteFa": "اپی‌تلیوم تخصصی آن‌ها زلالیه ترشح می‌کند.",
+                "noteEn": "Their specialized epithelium secretes aqueous humour.",
+                "labels": []
+              }
+            ]
+          },
+          {
+            "id": "iris",
+            "fa": "عنبیه",
+            "en": "Iris",
+            "noteFa": "با تغییر قطر مردمک مقدار نور ورودی را تنظیم می‌کند.",
+            "noteEn": "Regulates incoming light by changing pupil diameter.",
+            "labels": [
+              "Iris"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "retina",
+        "fa": "شبکیه",
+        "en": "Retina",
+        "noteFa": "بافت حساس به نور و پردازش اولیهٔ پیام بینایی.",
+        "noteEn": "Light-sensitive tissue performing initial visual processing.",
+        "labels": [
+          "Retina"
+        ],
+        "children": [
+          {
+            "id": "pigment",
+            "fa": "اپی‌تلیوم رنگدانه‌ای",
+            "en": "Pigment epithelium",
+            "noteFa": "حمایت متابولیک گیرنده‌ها و بازیافت قطعات خارجی آن‌ها.",
+            "noteEn": "Supports photoreceptors and recycles their outer segments.",
+            "labels": []
+          },
+          {
+            "id": "neural",
+            "fa": "شبکیهٔ عصبی",
+            "en": "Neural retina",
+            "noteFa": "شبکهٔ گیرنده‌ها و نورون‌های پردازش و انتقال بینایی.",
+            "noteEn": "Photoreceptor and neuronal network processing visual signals.",
+            "labels": [],
+            "children": [
+              {
+                "id": "rods",
+                "fa": "سلول‌های استوانه‌ای",
+                "en": "Rods",
+                "noteFa": "گیرنده‌های حساس به نور کم؛ دید شبانه بدون تمایز رنگ.",
+                "noteEn": "Dim-light receptors supporting vision without colour discrimination.",
+                "labels": []
+              },
+              {
+                "id": "cones",
+                "fa": "سلول‌های مخروطی",
+                "en": "Cones",
+                "noteFa": "دید رنگی و دقت فضایی در روشنایی کافی.",
+                "noteEn": "Support colour and high-resolution vision in sufficient light.",
+                "labels": []
+              },
+              {
+                "id": "bipolar-cells",
+                "fa": "سلول‌های دوقطبی",
+                "en": "Bipolar cells",
+                "noteFa": "پیوند گیرنده‌های نوری با مسیر خروجی شبکیه.",
+                "noteEn": "Relay photoreceptor signals toward retinal output cells.",
+                "labels": []
+              },
+              {
+                "id": "ganglion-cells",
+                "fa": "سلول‌های گانگلیونی",
+                "en": "Ganglion cells",
+                "noteFa": "نورون‌های خروجی؛ آکسون‌ها عصب بینایی را تشکیل می‌دهند.",
+                "noteEn": "Output neurons whose axons form the optic nerve.",
+                "labels": []
+              },
+              {
+                "id": "horizontal-cells",
+                "fa": "سلول‌های افقی",
+                "en": "Horizontal cells",
+                "noteFa": "یکپارچه‌سازی جانبی پیام‌های گیرنده‌های نوری.",
+                "noteEn": "Lateral integration of photoreceptor signals.",
+                "labels": []
+              },
+              {
+                "id": "amacrine-cells",
+                "fa": "سلول‌های آماکرین",
+                "en": "Amacrine cells",
+                "noteFa": "تعدیل زمان‌بندی و پردازش پیام بین سلول‌های دوقطبی و گانگلیونی.",
+                "noteEn": "Modulate signalling between bipolar and ganglion cells.",
+                "labels": []
+              },
+              {
+                "id": "muller-glia",
+                "fa": "گلیای مولر",
+                "en": "Müller glia",
+                "noteFa": "حمایت ساختاری و تنظیم محیط شیمیایی شبکیه.",
+                "noteEn": "Structural support and regulation of retinal chemical conditions.",
+                "labels": []
+              }
+            ]
+          },
+          {
+            "id": "macula",
+            "fa": "ماکولا",
+            "en": "Macula",
+            "noteFa": "ناحیهٔ مرکزی شبکیه برای دید دقیق.",
+            "noteEn": "Central retinal region supporting detailed vision.",
+            "labels": [],
+            "children": [
+              {
+                "id": "fovea",
+                "fa": "فووآ",
+                "en": "Fovea",
+                "noteFa": "گودی مرکزی با تراکم زیاد مخروط‌ها و بیشترین حدت بینایی.",
+                "noteEn": "Central depression with dense cones and highest visual acuity.",
+                "labels": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "lens",
+        "fa": "عدسی",
+        "en": "Lens",
+        "noteFa": "عدسی شفاف با قدرت قابل تنظیم برای تمرکز تصویر.",
+        "noteEn": "Transparent adjustable lens focusing images.",
+        "labels": [
+          "Lens"
+        ]
+      },
+      {
+        "id": "zonules",
+        "fa": "الیاف نگهدارندهٔ عدسی",
+        "en": "Lens zonules",
+        "noteFa": "الیاف انتقال کشش از جسم مژگانی به کپسول عدسی.",
+        "noteEn": "Fibres transmitting ciliary-body tension to the lens capsule.",
+        "labels": [
+          "Suspensory ligament of eyeball"
+        ]
+      },
+      {
+        "id": "chambers",
+        "fa": "فضاها",
+        "en": "Chambers",
+        "noteFa": "فضاهای حاوی زلالیه و زجاجیه.",
+        "noteEn": "Spaces containing aqueous humour and vitreous.",
+        "labels": [],
+        "children": [
+          {
+            "id": "anterior-chamber",
+            "fa": "اتاق قدامی",
+            "en": "Anterior chamber",
+            "noteFa": "فضای زلالیه میان قرنیه و عنبیه.",
+            "noteEn": "Aqueous-filled space between cornea and iris.",
+            "labels": [
+              "Anterior chamber of eyeball"
+            ]
+          },
+          {
+            "id": "posterior-chamber",
+            "fa": "اتاق خلفی",
+            "en": "Posterior chamber",
+            "noteFa": "فضای باریک زلالیه پشت عنبیه و جلوی عدسی.",
+            "noteEn": "Narrow aqueous-filled space behind iris and before lens.",
+            "labels": []
+          },
+          {
+            "id": "vitreous",
+            "fa": "حفرهٔ زجاجیه",
+            "en": "Vitreous chamber",
+            "noteFa": "فضای پشت عدسی با ژل زجاجیه.",
+            "noteEn": "Space behind the lens containing vitreous gel.",
+            "labels": [
+              "Posterior segment of eyeball"
+            ]
+          },
+          {
+            "id": "trabecular-meshwork",
+            "fa": "شبکهٔ ترابکولار",
+            "en": "Trabecular meshwork",
+            "noteFa": "مسیر عمدهٔ خروج زلالیه در زاویهٔ اتاق قدامی.",
+            "noteEn": "Major aqueous outflow pathway at the anterior chamber angle.",
+            "labels": []
+          },
+          {
+            "id": "schlemm-canal",
+            "fa": "کانال اشلم",
+            "en": "Schlemm canal",
+            "noteFa": "جمع‌آوری زلالیه از شبکهٔ ترابکولار به مسیر وریدی.",
+            "noteEn": "Collects trabecular outflow toward venous drainage.",
+            "labels": []
+          }
+        ]
+      },
+      {
+        "id": "optic-nerve",
+        "fa": "عصب بینایی",
+        "en": "Optic nerve",
+        "noteFa": "آکسون‌های سلول‌های گانگلیونی شبکیه را به مغز می‌برد.",
+        "noteEn": "Carries retinal ganglion-cell axons toward the brain.",
+        "labels": [
+          "Optic nerve (II)"
+        ]
+      }
+    ]
+  },
+  "ear": {
+    "summaryFa": "گوش خارجی و میانی صوت را منتقل می‌کنند؛ گوش داخلی در شنوایی و تعادل نقش دارد.",
+    "summaryEn": "Outer and middle ear transmit sound; the inner ear supports hearing and balance.",
+    "sources": [
+      {
+        "title": "OpenStax · Sensory anatomy",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception"
+      },
+      {
+        "title": "NIH/NIDCD · How do we hear?",
+        "url": "https://www.nidcd.nih.gov/health/how-do-we-hear"
+      },
+      {
+        "title": "Duke University · Ear histology",
+        "url": "https://histology.oit.duke.edu/NormalBody/EyeEar/Ear.html"
+      },
+      {
+        "title": "Indiana University School of Medicine · Special senses",
+        "url": "https://vmicro.iusm.iu.edu/hs_vm/ppt/Special_Senses.pdf"
+      }
+    ],
+    "tree": [
+      {
+        "id": "outer-ear",
+        "fa": "گوش خارجی",
+        "en": "Outer ear",
+        "noteFa": "جمع‌آوری و هدایت صدا تا پردهٔ صماخ.",
+        "noteEn": "Collects and guides sound to the eardrum.",
+        "labels": [],
+        "children": [
+          {
+            "id": "pinna",
+            "fa": "لالهٔ گوش",
+            "en": "Auricle",
+            "noteFa": "چین‌های لاله به جمع‌آوری و مکان‌یابی صدا کمک می‌کنند.",
+            "noteEn": "Auricular folds assist sound collection and localization.",
+            "labels": []
+          },
+          {
+            "id": "ear-canal",
+            "fa": "مجرای گوش",
+            "en": "Ear canal",
+            "noteFa": "صدا را به پرده می‌رساند؛ پوست آن نقش محافظ دارد.",
+            "noteEn": "Conducts sound to the eardrum; its skin provides protection.",
+            "labels": []
+          },
+          {
+            "id": "eardrum",
+            "fa": "پردهٔ صماخ",
+            "en": "Tympanic membrane",
+            "noteFa": "نوسان هوا را به حرکت زنجیرهٔ استخوانچه‌ای تبدیل می‌کند.",
+            "noteEn": "Converts air vibration into ossicular movement.",
+            "labels": [
+              "Tympanic membrane"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "middle-ear",
+        "fa": "گوش میانی",
+        "en": "Middle ear",
+        "noteFa": "حفرهٔ هوادار انتقال مکانیکی صدا به گوش داخلی.",
+        "noteEn": "Air-filled cavity mechanically transmitting sound inward.",
+        "labels": [],
+        "children": [
+          {
+            "id": "malleus",
+            "fa": "چکشی",
+            "en": "Malleus",
+            "noteFa": "استخوانچهٔ متصل به پردهٔ صماخ.",
+            "noteEn": "Ossicle attached to the tympanic membrane.",
+            "labels": [
+              "Malleus"
+            ]
+          },
+          {
+            "id": "incus",
+            "fa": "سندانی",
+            "en": "Incus",
+            "noteFa": "پیوند مکانیکی بین چکشی و رکابی.",
+            "noteEn": "Mechanical link between malleus and stapes.",
+            "labels": [
+              "Incus"
+            ]
+          },
+          {
+            "id": "stapes",
+            "fa": "رکابی",
+            "en": "Stapes",
+            "noteFa": "صفحهٔ پایه، ارتعاش را به پنجرهٔ بیضی منتقل می‌کند.",
+            "noteEn": "Footplate transmits vibration to the oval window.",
+            "labels": [
+              "Stapes"
+            ]
+          },
+          {
+            "id": "auditory-tube",
+            "fa": "شیپور استاش",
+            "en": "Auditory tube",
+            "noteFa": "تهویه و برابرسازی فشار گوش میانی با نازوفارنکس.",
+            "noteEn": "Ventilates and equalizes middle-ear pressure via the nasopharynx.",
+            "labels": [
+              "Auditory tube"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "inner-ear",
+        "fa": "گوش داخلی",
+        "en": "Inner ear",
+        "noteFa": "سامانهٔ مایع‌دار گیرنده‌های شنوایی و تعادل.",
+        "noteEn": "Fluid-filled system containing hearing and balance receptors.",
+        "labels": [],
+        "children": [
+          {
+            "id": "cochlea",
+            "fa": "حلزون",
+            "en": "Cochlea",
+            "noteFa": "ساختار مارپیچی تبدیل ارتعاش به پیام شنوایی.",
+            "noteEn": "Spiral structure converting vibration into auditory signals.",
+            "labels": [
+              "Cochlea"
+            ],
+            "children": [
+              {
+                "id": "scala-vestibuli",
+                "fa": "نردبان دهلیزی",
+                "en": "Scala vestibuli",
+                "noteFa": "فضای پری‌لنف از پنجرهٔ بیضی به سوی رأس حلزون.",
+                "noteEn": "Perilymphatic space extending from oval window toward cochlear apex.",
+                "labels": []
+              },
+              {
+                "id": "cochlear-duct",
+                "fa": "مجرای حلزونی",
+                "en": "Cochlear duct",
+                "noteFa": "فضای اندولنف حاوی اندام کورتی.",
+                "noteEn": "Endolymph-filled compartment containing the organ of Corti.",
+                "labels": [],
+                "children": [
+                  {
+                    "id": "stria-vascularis",
+                    "fa": "نوار عروقی",
+                    "en": "Stria vascularis",
+                    "noteFa": "حفظ ترکیب یونی اندولنف و پتانسیل درون‌حلزونی.",
+                    "noteEn": "Maintains endolymph ions and the endocochlear potential.",
+                    "labels": []
+                  },
+                  {
+                    "id": "basilar-membrane",
+                    "fa": "غشای پایه",
+                    "en": "Basilar membrane",
+                    "noteFa": "پاسخ مکانیکی مکان‌وابسته برای تفکیک فرکانس‌ها.",
+                    "noteEn": "Place-dependent mechanical response separates sound frequencies.",
+                    "labels": []
+                  },
+                  {
+                    "id": "vestibular-membrane",
+                    "fa": "غشای دهلیزی",
+                    "en": "Vestibular membrane",
+                    "noteFa": "جداکردن مجرای حلزونی از نردبان دهلیزی.",
+                    "noteEn": "Separates cochlear duct from scala vestibuli.",
+                    "labels": []
+                  }
+                ]
+              },
+              {
+                "id": "scala-tympani",
+                "fa": "نردبان صماخی",
+                "en": "Scala tympani",
+                "noteFa": "فضای پری‌لنف که در قاعده به پنجرهٔ گرد می‌رسد.",
+                "noteEn": "Perilymphatic space reaching the round window at its base.",
+                "labels": []
+              },
+              {
+                "id": "organ-corti",
+                "fa": "اندام کورتی",
+                "en": "Organ of Corti",
+                "noteFa": "اپی‌تلیوم حسی روی غشای پایه برای دریافت صدا.",
+                "noteEn": "Sensory epithelium on the basilar membrane detecting sound.",
+                "labels": [],
+                "children": [
+                  {
+                    "id": "inner-hair-cells",
+                    "fa": "سلول‌های مویی داخلی",
+                    "en": "Inner hair cells",
+                    "noteFa": "منبع اصلی پیام حسی شنوایی به عصب حلزونی.",
+                    "noteEn": "Main source of auditory sensory input to cochlear nerves.",
+                    "labels": []
+                  },
+                  {
+                    "id": "outer-hair-cells",
+                    "fa": "سلول‌های مویی خارجی",
+                    "en": "Outer hair cells",
+                    "noteFa": "تقویت مکانیکی و تیزکردن تنظیم فرکانسی حلزون.",
+                    "noteEn": "Mechanically amplify and sharpen cochlear frequency tuning.",
+                    "labels": []
+                  },
+                  {
+                    "id": "tectorial-membrane",
+                    "fa": "غشای تکتوریال",
+                    "en": "Tectorial membrane",
+                    "noteFa": "ساختار ژلاتینی مرتبط با خم‌شدن دسته‌های مویی.",
+                    "noteEn": "Gelatinous structure involved in hair-bundle deflection.",
+                    "labels": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "vestibule",
+            "fa": "دهلیز",
+            "en": "Vestibule",
+            "noteFa": "بخش مرکزی لابیرنت استخوانی حاوی اوتریکول و ساکول.",
+            "noteEn": "Central bony-labyrinth region containing utricle and saccule.",
+            "labels": [
+              "Vestibule"
+            ],
+            "children": [
+              {
+                "id": "utricle",
+                "fa": "اوتریکول",
+                "en": "Utricle",
+                "noteFa": "ماکولای آن عمدتاً شتاب خطی افقی و کجی سر را حس می‌کند.",
+                "noteEn": "Its macula chiefly senses horizontal acceleration and head tilt.",
+                "labels": []
+              },
+              {
+                "id": "saccule",
+                "fa": "ساکول",
+                "en": "Saccule",
+                "noteFa": "ماکولای آن عمدتاً شتاب خطی عمودی را حس می‌کند.",
+                "noteEn": "Its macula chiefly senses vertical linear acceleration.",
+                "labels": []
+              }
+            ]
+          },
+          {
+            "id": "canals",
+            "fa": "مجاری نیم‌دایره‌ای",
+            "en": "Semicircular canals",
+            "noteFa": "سه مجرا؛ گیرنده‌های مجاری غشایی شتاب زاویه‌ای را حس می‌کنند.",
+            "noteEn": "Three canals whose membranous-duct receptors sense angular acceleration.",
+            "labels": [],
+            "children": [
+              {
+                "id": "crista-ampullaris",
+                "fa": "کریستای آمپولی",
+                "en": "Crista ampullaris",
+                "noteFa": "پشتهٔ حسی داخل آمپول مجاری نیم‌دایره‌ای.",
+                "noteEn": "Sensory ridge within semicircular-duct ampullae.",
+                "labels": []
+              },
+              {
+                "id": "cupula",
+                "fa": "کوپولا",
+                "en": "Cupula",
+                "noteFa": "ژل جابه‌جاشونده با جریان اندولنف و خم‌کنندهٔ موها.",
+                "noteEn": "Gel displaced by endolymph flow to deflect hair bundles.",
+                "labels": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "nerve",
+        "fa": "عصب دهلیزی‌حلزونی",
+        "en": "Vestibulocochlear nerve",
+        "noteFa": "عصب جمجمه‌ای هشتم؛ انتقال شنوایی و تعادل.",
+        "noteEn": "Eighth cranial nerve carrying hearing and balance information.",
+        "labels": [
+          "Vestibulocochlear nerve (VIII)"
+        ],
+        "children": [
+          {
+            "id": "cochlear-nerve",
+            "fa": "شاخهٔ حلزونی",
+            "en": "Cochlear branch",
+            "noteFa": "پیام‌های شنوایی را از حلزون به ساقهٔ مغز می‌برد.",
+            "noteEn": "Carries cochlear auditory signals to the brainstem.",
+            "labels": [
+              "Cochlear nerve"
+            ]
+          },
+          {
+            "id": "vestibular-nerve",
+            "fa": "شاخهٔ دهلیزی",
+            "en": "Vestibular branch",
+            "noteFa": "پیام‌های تعادل را از گیرنده‌های دهلیزی منتقل می‌کند.",
+            "noteEn": "Carries balance signals from vestibular receptors.",
+            "labels": [
+              "Vestibular nerve"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "thyroid": {
+    "summaryFa": "تیروئید دو لوب و یک ایسموس دارد؛ پاراتیروئیدها غدد مجاور و مستقل هستند.",
+    "summaryEn": "The thyroid has two lobes and an isthmus; parathyroids are adjacent, separate glands.",
+    "sources": [
+      {
+        "title": "OpenStax · Thyroid gland",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-4-the-thyroid-gland"
+      },
+      {
+        "title": "OpenStax · Parathyroid glands",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-5-the-parathyroid-glands"
+      },
+      {
+        "title": "University of Leeds · Thyroid histology",
+        "url": "https://histology.leeds.ac.uk/home/glandular/thyroid/"
+      }
+    ],
+    "tree": [
+      {
+        "id": "thyroid",
+        "fa": "تیروئید",
+        "en": "Thyroid",
+        "noteFa": "هورمون‌های تیروئیدی، تنظیم‌کنندهٔ سوخت‌وساز و رشد، می‌سازد.",
+        "noteEn": "Produces thyroid hormones regulating metabolism and growth.",
+        "labels": [
+          "Thyroid gland"
+        ],
+        "children": [
+          {
+            "id": "right-lobe",
+            "fa": "لوب راست",
+            "en": "Right lobe",
+            "noteFa": "لوب سمت راست نای؛ دارای فولیکول‌های هورمون‌ساز.",
+            "noteEn": "Lobe right of the trachea containing hormone-producing follicles.",
+            "labels": []
+          },
+          {
+            "id": "left-lobe",
+            "fa": "لوب چپ",
+            "en": "Left lobe",
+            "noteFa": "لوب سمت چپ نای؛ دارای فولیکول‌های هورمون‌ساز.",
+            "noteEn": "Lobe left of the trachea containing hormone-producing follicles.",
+            "labels": []
+          },
+          {
+            "id": "isthmus",
+            "fa": "ایسموس",
+            "en": "Isthmus",
+            "noteFa": "پل بافتی میان دو لوب در جلوی نای.",
+            "noteEn": "Tissue bridge connecting lobes anterior to the trachea.",
+            "labels": []
+          }
+        ]
+      },
+      {
+        "id": "follicle",
+        "fa": "فولیکول تیروئید",
+        "en": "Thyroid follicle",
+        "noteFa": "واحد کروی تولید و ذخیرهٔ پیش‌ساز هورمون تیروئید.",
+        "noteEn": "Spherical unit producing and storing thyroid-hormone precursors.",
+        "labels": [],
+        "children": [
+          {
+            "id": "follicular",
+            "fa": "سلول فولیکولی",
+            "en": "Follicular cell",
+            "noteFa": "سلول سازنده و آزادکنندهٔ T3 و T4.",
+            "noteEn": "Cell synthesizing and releasing T3 and T4.",
+            "labels": []
+          },
+          {
+            "id": "colloid",
+            "fa": "کلوئید",
+            "en": "Colloid",
+            "noteFa": "مخزن خارج‌سلولی تیروگلوبولین در مرکز فولیکول.",
+            "noteEn": "Extracellular thyroglobulin reservoir within the follicle.",
+            "labels": []
+          },
+          {
+            "id": "follicular-basal-lamina",
+            "fa": "تیغهٔ پایهٔ فولیکول",
+            "en": "Follicular basal lamina",
+            "noteFa": "تکیه‌گاه پیرامونی اپی‌تلیوم فولیکولی.",
+            "noteEn": "Peripheral support for follicular epithelium.",
+            "labels": []
+          },
+          {
+            "id": "perifollicular-capillaries",
+            "fa": "مویرگ‌های پیرامون فولیکول",
+            "en": "Perifollicular capillaries",
+            "noteFa": "دریافت هورمون و رساندن مواد اولیه.",
+            "noteEn": "Receive hormones and deliver substrates.",
+            "labels": []
+          }
+        ]
+      },
+      {
+        "id": "c-cells",
+        "fa": "سلول‌های پارافولیکولی C",
+        "en": "Parafollicular C cells",
+        "noteFa": "کلسی‌تونین ترشح می‌کنند؛ مهار فعالیت استئوکلاست‌ها.",
+        "noteEn": "Secrete calcitonin, inhibiting osteoclast activity.",
+        "labels": []
+      },
+      {
+        "id": "parathyroids",
+        "fa": "پاراتیروئیدها؛ غدد مجاور",
+        "en": "Parathyroids; adjacent glands",
+        "noteFa": "غدد مجاور و مستقل از تیروئید؛ تنظیم کلسیم با PTH.",
+        "noteEn": "Separate adjacent glands regulating calcium through PTH.",
+        "labels": [],
+        "children": [
+          {
+            "id": "superior-parathyroid",
+            "fa": "پاراتیروئیدهای فوقانی",
+            "en": "Superior parathyroids",
+            "noteFa": "معمولاً پشت بخش فوقانی تیروئید قرار دارند.",
+            "noteEn": "Usually lie behind the upper thyroid region.",
+            "labels": [
+              "Superior parathyroid gland"
+            ]
+          },
+          {
+            "id": "inferior-parathyroid",
+            "fa": "پاراتیروئیدهای تحتانی",
+            "en": "Inferior parathyroids",
+            "noteFa": "غدد با موقعیت متغیرتر، اغلب نزدیک قطب تحتانی تیروئید.",
+            "noteEn": "More variably positioned glands, often near inferior thyroid poles.",
+            "labels": [
+              "Inferior parathyroid gland"
+            ]
+          },
+          {
+            "id": "chief-cells",
+            "fa": "سلول‌های اصلی",
+            "en": "Chief cells",
+            "noteFa": "منبع اصلی هورمون پاراتیروئید، برای تنظیم کلسیم.",
+            "noteEn": "Principal source of parathyroid hormone regulating calcium.",
+            "labels": []
+          },
+          {
+            "id": "oxyphil",
+            "fa": "سلول‌های اکسی‌فیل",
+            "en": "Oxyphil cells",
+            "noteFa": "سلول‌های غنی از میتوکندری؛ نقش دقیقشان کاملاً روشن نیست.",
+            "noteEn": "Mitochondria-rich cells whose exact physiological role remains incompletely defined.",
+            "labels": []
+          }
+        ]
+      }
+    ]
+  },
+  "adrenal": {
+    "summaryFa": "فوق‌کلیه قشر سه‌ناحیه‌ای و مدولای نورواندوکرین دارد.",
+    "summaryEn": "Each adrenal has a three-zone cortex and a neuroendocrine medulla.",
+    "sources": [
+      {
+        "title": "OpenStax · Adrenal glands",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-6-the-adrenal-glands"
+      },
+      {
+        "title": "University of Leeds · Adrenal histology",
+        "url": "https://histology.leeds.ac.uk/home/glandular/adrenal/"
+      }
+    ],
+    "tree": [
+      {
+        "id": "adrenal",
+        "fa": "غدهٔ فوق‌کلیه",
+        "en": "Adrenal gland",
+        "noteFa": "غدهٔ درون‌ریز با قشر استروئیدی و مدولای کاتکولامینی.",
+        "noteEn": "Endocrine gland with steroid-producing cortex and catecholamine-producing medulla.",
+        "labels": [
+          "Suprarenal gland"
+        ],
+        "children": [
+          {
+            "id": "capsule",
+            "fa": "کپسول",
+            "en": "Capsule",
+            "noteFa": "پوشش همبند محافظ غده.",
+            "noteEn": "Protective connective-tissue covering.",
+            "labels": []
+          },
+          {
+            "id": "cortex",
+            "fa": "قشر",
+            "en": "Cortex",
+            "noteFa": "سه ناحیهٔ سازندهٔ هورمون‌های استروئیدی.",
+            "noteEn": "Three zones producing steroid hormones.",
+            "labels": [],
+            "children": [
+              {
+                "id": "glomerulosa",
+                "fa": "ناحیهٔ گلومرولوزا",
+                "en": "Zona glomerulosa",
+                "noteFa": "آلدوسترون می‌سازد؛ تنظیم سدیم، پتاسیم و حجم مایع.",
+                "noteEn": "Produces aldosterone regulating sodium, potassium and fluid volume.",
+                "labels": []
+              },
+              {
+                "id": "fasciculata",
+                "fa": "ناحیهٔ فاسیکولاتا",
+                "en": "Zona fasciculata",
+                "noteFa": "کورتیزول می‌سازد؛ تنظیم متابولیسم و پاسخ به تنش.",
+                "noteEn": "Produces cortisol regulating metabolism and stress responses.",
+                "labels": []
+              },
+              {
+                "id": "reticularis",
+                "fa": "ناحیهٔ رتیکولاریس",
+                "en": "Zona reticularis",
+                "noteFa": "آندروژن‌های فوق‌کلیوی، از جمله DHEA، می‌سازد.",
+                "noteEn": "Produces adrenal androgens including DHEA.",
+                "labels": []
+              }
+            ]
+          },
+          {
+            "id": "medulla",
+            "fa": "مدولا",
+            "en": "Medulla",
+            "noteFa": "بخش درونی با ترشح کاتکولامین در پاسخ سمپاتیک.",
+            "noteEn": "Inner region releasing catecholamines during sympathetic activation.",
+            "labels": [],
+            "children": [
+              {
+                "id": "chromaffin",
+                "fa": "سلول‌های کرومافین",
+                "en": "Chromaffin cells",
+                "noteFa": "سلول‌های نورواندوکرین ترشح‌کنندهٔ آدرنالین و نورآدرنالین.",
+                "noteEn": "Neuroendocrine cells secreting adrenaline and noradrenaline.",
+                "labels": []
+              },
+              {
+                "id": "medullary-sinusoids",
+                "fa": "سینوزوئیدهای مدولا",
+                "en": "Medullary sinusoids",
+                "noteFa": "دریافت هورمون‌های آزادشده به جریان خون.",
+                "noteEn": "Receive hormones released into the circulation.",
+                "labels": []
+              },
+              {
+                "id": "sympathetic-terminals",
+                "fa": "پایانه‌های سمپاتیک پیش‌گرهی",
+                "en": "Preganglionic sympathetic terminals",
+                "noteFa": "تحریک مستقیم سلول‌های کرومافین.",
+                "noteEn": "Directly stimulate chromaffin cells.",
+                "labels": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "pituitary": {
+    "summaryFa": "هیپوفیز بخش غده‌ای قدامی و بخش عصبی خلفی دارد و به هیپوتالاموس متصل است.",
+    "summaryEn": "The pituitary combines anterior glandular and posterior neural tissue linked to the hypothalamus.",
+    "sources": [
+      {
+        "title": "OpenStax · Pituitary gland and hypothalamus",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus"
+      },
+      {
+        "title": "University of Leeds · Pituitary histology",
+        "url": "https://histology.leeds.ac.uk/home/glandular/pituitary/"
+      }
+    ],
+    "tree": [
+      {
+        "id": "adenohypophysis",
+        "fa": "آدنوهیپوفیز",
+        "en": "Adenohypophysis",
+        "noteFa": "بخش غده‌ای سازندهٔ هورمون‌های رشد و تنظیم غدد دیگر.",
+        "noteEn": "Glandular portion producing growth and endocrine-regulatory hormones.",
+        "labels": [
+          "Adenohypophysis"
+        ],
+        "children": [
+          {
+            "id": "somatotroph",
+            "fa": "سوماتوتروف",
+            "en": "Somatotroph",
+            "noteFa": "ترشح هورمون رشد و تقویت رشد بافتی.",
+            "noteEn": "Secretes growth hormone promoting tissue growth.",
+            "labels": []
+          },
+          {
+            "id": "lactotroph",
+            "fa": "لاکتوتروف",
+            "en": "Lactotroph",
+            "noteFa": "ترشح پرولاکتین برای تحریک تولید شیر.",
+            "noteEn": "Secretes prolactin stimulating milk production.",
+            "labels": []
+          },
+          {
+            "id": "corticotroph",
+            "fa": "کورتیکوتروف",
+            "en": "Corticotroph",
+            "noteFa": "ترشح ACTH برای تحریک قشر فوق‌کلیه.",
+            "noteEn": "Secretes ACTH stimulating the adrenal cortex.",
+            "labels": []
+          },
+          {
+            "id": "thyrotroph",
+            "fa": "تیروتروف",
+            "en": "Thyrotroph",
+            "noteFa": "ترشح TSH برای تحریک سلول‌های فولیکولی تیروئید.",
+            "noteEn": "Secretes TSH stimulating thyroid follicular cells.",
+            "labels": []
+          },
+          {
+            "id": "gonadotroph",
+            "fa": "گنادوتروف",
+            "en": "Gonadotroph",
+            "noteFa": "ترشح FSH و LH برای تنظیم عملکرد غدد جنسی.",
+            "noteEn": "Secretes FSH and LH regulating gonadal function.",
+            "labels": []
+          },
+          {
+            "id": "pars-distalis",
+            "fa": "پارس دیستالیس",
+            "en": "Pars distalis",
+            "noteFa": "بزرگ‌ترین بخش غده‌ای و محل عمدهٔ سلول‌های ترشحی.",
+            "noteEn": "Largest glandular region housing most secretory cells.",
+            "labels": []
+          },
+          {
+            "id": "pars-tuberalis",
+            "fa": "پارس توبِرالیس",
+            "en": "Pars tuberalis",
+            "noteFa": "بخش غده‌ای پیرامون ساقهٔ هیپوفیز.",
+            "noteEn": "Glandular region surrounding the pituitary stalk.",
+            "labels": []
+          },
+          {
+            "id": "pars-intermedia",
+            "fa": "پارس اینترمدیا",
+            "en": "Pars intermedia",
+            "noteFa": "بخش میانی کم‌رشد در هیپوفیز انسان بالغ.",
+            "noteEn": "Poorly developed intermediate region in the adult human pituitary.",
+            "labels": []
+          }
+        ]
+      },
+      {
+        "id": "neurohypophysis",
+        "fa": "نوروهیپوفیز",
+        "en": "Neurohypophysis",
+        "noteFa": "ذخیره و آزادسازی هورمون‌های ساخته‌شده در هیپوتالاموس.",
+        "noteEn": "Stores and releases hormones synthesized in the hypothalamus.",
+        "labels": [
+          "Neurohypophysis"
+        ],
+        "children": [
+          {
+            "id": "axons",
+            "fa": "پایانه‌های آکسونی",
+            "en": "Axon terminals",
+            "noteFa": "وازوپرسین و اکسی‌توسین را از پایانه‌ها به خون آزاد می‌کنند.",
+            "noteEn": "Release vasopressin and oxytocin from axon terminals into blood.",
+            "labels": []
+          },
+          {
+            "id": "pituicytes",
+            "fa": "پیتویسیت‌ها",
+            "en": "Pituicytes",
+            "noteFa": "سلول‌های گلیال پشتیبان آکسون‌های ترشحی.",
+            "noteEn": "Glial cells supporting neurosecretory axons.",
+            "labels": []
+          },
+          {
+            "id": "herring-bodies",
+            "fa": "اجسام هرینگ",
+            "en": "Herring bodies",
+            "noteFa": "اتساع‌های آکسونی حاوی گرانول‌های نوروهورمون.",
+            "noteEn": "Axonal swellings containing neurohormone granules.",
+            "labels": []
+          }
+        ]
+      },
+      {
+        "id": "stalk",
+        "fa": "ساقهٔ هیپوفیز",
+        "en": "Pituitary stalk",
+        "noteFa": "ارتباط عصبی و عروقی هیپوفیز با هیپوتالاموس.",
+        "noteEn": "Neural and vascular connection with the hypothalamus.",
+        "labels": []
+      },
+      {
+        "id": "portal-system",
+        "fa": "سامانهٔ باب هیپوفیزی",
+        "en": "Hypophyseal portal system",
+        "noteFa": "هورمون‌های تنظیمی هیپوتالاموس را به بخش قدامی می‌رساند.",
+        "noteEn": "Carries hypothalamic regulatory hormones to the anterior pituitary.",
+        "labels": []
+      }
+    ]
+  },
+  "male-reproductive": {
+    "summaryFa": "بیضه‌ها تولید می‌کنند، مجاری منتقل می‌کنند و غدد ضمیمه ترشحات مایع منی را می‌افزایند.",
+    "summaryEn": "Testes produce sperm, ducts transport them and accessory glands add seminal fluid.",
+    "sources": [
+      {
+        "title": "OpenStax · Testicular reproductive anatomy",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system"
+      },
+      {
+        "title": "University of Leeds · Testicular histology",
+        "url": "https://histology.leeds.ac.uk/home/male/testis/"
+      },
+      {
+        "title": "University of Leeds · Epididymal histology",
+        "url": "https://histology.leeds.ac.uk/home/male/epidymis/"
+      },
+      {
+        "title": "University of Leeds · Accessory glands",
+        "url": "https://histology.leeds.ac.uk/home/male/accessory/"
+      },
+      {
+        "title": "University of Leeds · Spermatogenesis",
+        "url": "https://histology.leeds.ac.uk/home/male/spermatogenesis/"
+      },
+      {
+        "title": "University of Leeds · Sertoli cells",
+        "url": "https://histology.leeds.ac.uk/home/male/sertoli_cells/"
+      },
+      {
+        "title": "University of Leeds · Penile histology",
+        "url": "https://histology.leeds.ac.uk/home/male/penis/"
+      }
+    ],
+    "tree": [
+      {
+        "id": "testes",
+        "fa": "بیضه‌ها",
+        "en": "Testes",
+        "noteFa": "تولید اسپرم و هورمون‌های جنسی، به‌ویژه تستوسترون.",
+        "noteEn": "Produce sperm and sex hormones, especially testosterone.",
+        "labels": [
+          "Testis"
+        ],
+        "children": [
+          {
+            "id": "tunica",
+            "fa": "تونیکا آلبوژینه",
+            "en": "Tunica albuginea",
+            "noteFa": "کپسول همبند محکم پیرامون بیضه.",
+            "noteEn": "Firm connective-tissue capsule surrounding the testis.",
+            "labels": []
+          },
+          {
+            "id": "lobules",
+            "fa": "لوبول‌ها",
+            "en": "Lobules",
+            "noteFa": "تقسیمات دارای لوله‌های منی‌ساز.",
+            "noteEn": "Compartments containing seminiferous tubules.",
+            "labels": []
+          },
+          {
+            "id": "tubules",
+            "fa": "لوله‌های منی‌ساز",
+            "en": "Seminiferous tubules",
+            "noteFa": "جایگاه تولید سلول‌های اسپرم.",
+            "noteEn": "Sites of sperm-cell production.",
+            "labels": [],
+            "children": [
+              {
+                "id": "germ",
+                "fa": "سلول‌های زایا",
+                "en": "Germ cells",
+                "noteFa": "مراحل سلولی تقسیم و تمایز به اسپرم.",
+                "noteEn": "Cell stages dividing and differentiating into sperm.",
+                "labels": [],
+                "children": [
+                  {
+                    "id": "spermatogonia",
+                    "fa": "اسپرماتوگونی‌ها",
+                    "en": "Spermatogonia",
+                    "noteFa": "جمعیت اولیهٔ تکثیرشونده در کنار غشای پایه.",
+                    "noteEn": "Initial proliferating germ-cell population near the basal lamina.",
+                    "labels": []
+                  },
+                  {
+                    "id": "primary-spermatocytes",
+                    "fa": "اسپرماتوسیت‌های اولیه",
+                    "en": "Primary spermatocytes",
+                    "noteFa": "سلول‌های واردشونده به تقسیم نخست میوز.",
+                    "noteEn": "Cells entering the first meiotic division.",
+                    "labels": []
+                  },
+                  {
+                    "id": "secondary-spermatocytes",
+                    "fa": "اسپرماتوسیت‌های ثانویه",
+                    "en": "Secondary spermatocytes",
+                    "noteFa": "سلول‌های کوتاه‌عمر پیش از میوز دوم.",
+                    "noteEn": "Short-lived cells preceding the second meiotic division.",
+                    "labels": []
+                  },
+                  {
+                    "id": "spermatids",
+                    "fa": "اسپرماتیدها",
+                    "en": "Spermatids",
+                    "noteFa": "سلول‌های هاپلوئید در حال تبدیل شکل به اسپرم.",
+                    "noteEn": "Haploid cells remodelling into spermatozoa.",
+                    "labels": []
+                  },
+                  {
+                    "id": "spermatozoa",
+                    "fa": "اسپرماتوزوآ",
+                    "en": "Spermatozoa",
+                    "noteFa": "گامت‌های دارای سر حامل ژنوم و دم حرکتی.",
+                    "noteEn": "Gametes with genome-containing heads and motile tails.",
+                    "labels": []
+                  }
+                ]
+              },
+              {
+                "id": "sertoli",
+                "fa": "سلول‌های سرتولی",
+                "en": "Sertoli cells",
+                "noteFa": "حمایت سلول‌های زایا و ایجاد سد خونی–بیضه‌ای.",
+                "noteEn": "Support germ cells and form the blood-testis barrier.",
+                "labels": [],
+                "children": [
+                  {
+                    "id": "sertoli-junctions",
+                    "fa": "اتصالات سرتولی",
+                    "en": "Sertoli tight junctions",
+                    "noteFa": "جداسازی محفظه‌های قاعده‌ای و مجاور لومن.",
+                    "noteEn": "Separate basal and adluminal compartments.",
+                    "labels": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "leydig",
+            "fa": "سلول‌های لایدیگ",
+            "en": "Leydig cells",
+            "noteFa": "تولید تستوسترون در فضای بین لوله‌ها.",
+            "noteEn": "Produce testosterone between seminiferous tubules.",
+            "labels": []
+          },
+          {
+            "id": "rete",
+            "fa": "شبکهٔ بیضه",
+            "en": "Rete testis",
+            "noteFa": "شبکهٔ جمع‌آوری مایع و اسپرم از لوله‌ها.",
+            "noteEn": "Network collecting tubular fluid and sperm.",
+            "labels": []
+          }
+        ]
+      },
+      {
+        "id": "epididymis",
+        "fa": "اپیدیدیم",
+        "en": "Epididymis",
+        "noteFa": "مجرای پیچ‌خوردهٔ بلوغ و ذخیرهٔ اسپرم.",
+        "noteEn": "Coiled duct supporting sperm maturation and storage.",
+        "labels": [
+          "Epididymis"
+        ],
+        "children": [
+          {
+            "id": "head",
+            "fa": "سر",
+            "en": "Head",
+            "noteFa": "دریافت خروجی مجاری وابران بیضه.",
+            "noteEn": "Receives the efferent testicular ductules.",
+            "labels": []
+          },
+          {
+            "id": "body",
+            "fa": "تنه",
+            "en": "Body",
+            "noteFa": "بخش میانی مسیر بلوغ اسپرم.",
+            "noteEn": "Middle portion of the sperm-maturation pathway.",
+            "labels": []
+          },
+          {
+            "id": "tail",
+            "fa": "دم",
+            "en": "Tail",
+            "noteFa": "ذخیرهٔ اسپرم و اتصال به واز دفران.",
+            "noteEn": "Stores sperm and continues into the ductus deferens.",
+            "labels": []
+          }
+        ]
+      },
+      {
+        "id": "ducts",
+        "fa": "مجاری",
+        "en": "Ducts",
+        "noteFa": "راه‌های انتقال اسپرم و مایع منی.",
+        "noteEn": "Passages transporting sperm and seminal fluid.",
+        "labels": [],
+        "children": [
+          {
+            "id": "deferens",
+            "fa": "واز دفران",
+            "en": "Ductus deferens",
+            "noteFa": "مجرای عضلانی انتقال اسپرم هنگام انزال.",
+            "noteEn": "Muscular duct transporting sperm during ejaculation.",
+            "labels": [
+              "Ductus deferens"
+            ]
+          },
+          {
+            "id": "ejaculatory",
+            "fa": "مجاری انزالی",
+            "en": "Ejaculatory ducts",
+            "noteFa": "انتقال ترشحات و اسپرم به پیشابراه پروستاتی.",
+            "noteEn": "Carry sperm and glandular secretions into the prostatic urethra.",
+            "labels": [
+              "Ejaculatory duct"
+            ]
+          },
+          {
+            "id": "urethra",
+            "fa": "پیشابراه",
+            "en": "Urethra",
+            "noteFa": "مسیر خروج ادرار و، هنگام انزال، مایع منی.",
+            "noteEn": "Outlet for urine and, during ejaculation, semen.",
+            "labels": [
+              "Urethra"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "seminal-glands",
+        "fa": "غدد منی",
+        "en": "Seminal glands",
+        "noteFa": "ترشح مایع غنی از فروکتوز و بخش عمدهٔ حجم منی.",
+        "noteEn": "Secrete fructose-rich fluid contributing much of semen volume.",
+        "labels": [
+          "Seminal gland"
+        ]
+      },
+      {
+        "id": "prostate",
+        "fa": "پروستات",
+        "en": "Prostate",
+        "noteFa": "غدهٔ پیرامون پیشابراه پروستاتی با ترشح ترکیبات مایع منی.",
+        "noteEn": "Gland around prostatic urethra contributing seminal-fluid components.",
+        "labels": [
+          "Prostate"
+        ],
+        "children": [
+          {
+            "id": "glands",
+            "fa": "بافت غده‌ای",
+            "en": "Glandular tissue",
+            "noteFa": "اپی‌تلیوم ترشح‌کنندهٔ مایع و پروتئین‌های پروستاتی.",
+            "noteEn": "Epithelium secreting prostatic fluid and proteins.",
+            "labels": []
+          },
+          {
+            "id": "stroma",
+            "fa": "استرومای فیبروعضلانی",
+            "en": "Fibromuscular stroma",
+            "noteFa": "بافت همبند و عضلهٔ صاف پشتیبان و کمک‌کنندهٔ تخلیه.",
+            "noteEn": "Connective tissue and smooth muscle supporting glandular emptying.",
+            "labels": []
+          }
+        ]
+      },
+      {
+        "id": "bulbourethral",
+        "fa": "غدد بولبواورترال",
+        "en": "Bulbourethral glands",
+        "noteFa": "ترشح مخاط برای روان‌سازی پیشابراه.",
+        "noteEn": "Secrete mucus lubricating the urethra.",
+        "labels": []
+      },
+      {
+        "id": "penis",
+        "fa": "آلت تناسلی",
+        "en": "Penis",
+        "noteFa": "اندام دارای بافت نعوظی و مسیر پیشابراه.",
+        "noteEn": "Organ containing erectile tissue and the urethral passage.",
+        "labels": [],
+        "children": [
+          {
+            "id": "cavernosa",
+            "fa": "اجسام غاری",
+            "en": "Corpora cavernosa",
+            "noteFa": "دو ستون اصلی بافت نعوظی پرشونده از خون.",
+            "noteEn": "Paired principal columns of blood-filled erectile tissue.",
+            "labels": [
+              "Corpus cavernosum of penis"
+            ]
+          },
+          {
+            "id": "spongiosum",
+            "fa": "جسم اسفنجی",
+            "en": "Corpus spongiosum",
+            "noteFa": "بافت نعوظی پیرامون پیشابراه اسفنجی.",
+            "noteEn": "Erectile tissue surrounding the spongy urethra.",
+            "labels": [
+              "Corpus spongiosum of penis"
+            ]
+          },
+          {
+            "id": "glans",
+            "fa": "گلنس",
+            "en": "Glans",
+            "noteFa": "انتهای متسع جسم اسفنجی با عصب‌گیری حسی فراوان.",
+            "noteEn": "Expanded spongiosal tip with rich sensory innervation.",
+            "labels": [
+              "Glans penis"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tongue": {
+    "summaryFa": "زبان با عضلات درونی شکل می‌گیرد و با عضلات بیرونی جابه‌جا می‌شود.",
+    "summaryEn": "Intrinsic muscles change tongue shape; extrinsic muscles reposition it.",
+    "sources": [
+      {
+        "title": "OpenStax · Mouth, tongue and salivary glands",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus"
+      },
+      {
+        "title": "University of Leeds · Tongue histology",
+        "url": "https://histology.leeds.ac.uk/home/oral/tongue/"
+      }
+    ],
+    "tree": [
+      {
+        "id": "tongue",
+        "fa": "زبان",
+        "en": "Tongue",
+        "noteFa": "عضو عضلانی حرکت غذا، بلع، گفتار و چشایی.",
+        "noteEn": "Muscular organ for food manipulation, swallowing, speech and taste.",
+        "labels": [
+          "Tongue"
+        ]
+      },
+      {
+        "id": "intrinsic",
+        "fa": "عضلات درونی",
+        "en": "Intrinsic muscles",
+        "noteFa": "شکل زبان را بدون اتصال به استخوان تغییر می‌دهند.",
+        "noteEn": "Change tongue shape without attaching to bone.",
+        "labels": [],
+        "children": [
+          {
+            "id": "superior-longitudinal",
+            "fa": "طولی فوقانی",
+            "en": "Superior longitudinal",
+            "noteFa": "کوتاه‌کردن زبان و بالا بردن نوک آن.",
+            "noteEn": "Shortens the tongue and raises its tip.",
+            "labels": []
+          },
+          {
+            "id": "inferior-longitudinal",
+            "fa": "طولی تحتانی",
+            "en": "Inferior longitudinal",
+            "noteFa": "کوتاه‌کردن زبان و پایین‌آوردن نوک آن.",
+            "noteEn": "Shortens the tongue and lowers its tip.",
+            "labels": []
+          },
+          {
+            "id": "transverse",
+            "fa": "عرضی",
+            "en": "Transverse",
+            "noteFa": "باریک و کشیده‌کردن زبان.",
+            "noteEn": "Narrows and lengthens the tongue.",
+            "labels": []
+          },
+          {
+            "id": "vertical",
+            "fa": "عمودی",
+            "en": "Vertical",
+            "noteFa": "پهن و مسطح‌کردن زبان.",
+            "noteEn": "Flattens and broadens the tongue.",
+            "labels": []
+          }
+        ]
+      },
+      {
+        "id": "extrinsic",
+        "fa": "عضلات بیرونی",
+        "en": "Extrinsic muscles",
+        "noteFa": "زبان را نسبت به فک، هیوئید و کام جابه‌جا می‌کنند.",
+        "noteEn": "Position the tongue relative to jaw, hyoid and palate.",
+        "labels": [],
+        "children": [
+          {
+            "id": "genioglossus",
+            "fa": "ژنیوگلوسوس",
+            "en": "Genioglossus",
+            "noteFa": "عمدتاً بیرون‌آوردن زبان و پایین‌بردن بخش مرکزی.",
+            "noteEn": "Chiefly protrudes the tongue and depresses its centre.",
+            "labels": [
+              "Genioglossus muscle"
+            ]
+          },
+          {
+            "id": "hyoglossus",
+            "fa": "هیوگلوسوس",
+            "en": "Hyoglossus",
+            "noteFa": "پایین‌بردن و کمک به عقب‌کشیدن زبان.",
+            "noteEn": "Depresses and assists retraction of the tongue.",
+            "labels": [
+              "Hyoglossus muscle"
+            ]
+          },
+          {
+            "id": "styloglossus",
+            "fa": "استایلوگلوسوس",
+            "en": "Styloglossus",
+            "noteFa": "عقب‌کشیدن و بالا بردن کناره‌های زبان.",
+            "noteEn": "Retracts the tongue and elevates its sides.",
+            "labels": []
+          },
+          {
+            "id": "palatoglossus",
+            "fa": "پالاتوگلوسوس",
+            "en": "Palatoglossus",
+            "noteFa": "بالابردن بخش خلفی زبان و باریک‌کردن مدخل حلق.",
+            "noteEn": "Elevates posterior tongue and narrows the oropharyngeal opening.",
+            "labels": []
+          }
+        ]
+      },
+      {
+        "id": "mucosa",
+        "fa": "مخاط",
+        "en": "Mucosa",
+        "noteFa": "پوشش محافظ دارای پاپیلاها و گیرنده‌های چشایی.",
+        "noteEn": "Protective covering with papillae and taste receptors.",
+        "labels": [],
+        "children": [
+          {
+            "id": "papillae",
+            "fa": "پاپیلاها",
+            "en": "Papillae",
+            "noteFa": "برآمدگی‌های سطحی برای اصطکاک یا حمل جوانهٔ چشایی.",
+            "noteEn": "Surface projections providing friction or housing taste buds.",
+            "labels": [],
+            "children": [
+              {
+                "id": "filiform",
+                "fa": "پاپیلای نخی",
+                "en": "Filiform papillae",
+                "noteFa": "اصطکاک مکانیکی؛ فاقد جوانهٔ چشایی.",
+                "noteEn": "Provide mechanical friction; lack taste buds.",
+                "labels": []
+              },
+              {
+                "id": "fungiform",
+                "fa": "پاپیلای قارچی",
+                "en": "Fungiform papillae",
+                "noteFa": "برآمدگی‌های پراکنده دارای جوانه‌های چشایی.",
+                "noteEn": "Scattered projections containing taste buds.",
+                "labels": []
+              },
+              {
+                "id": "circumvallate",
+                "fa": "پاپیلای جامی",
+                "en": "Circumvallate papillae",
+                "noteFa": "پاپیلاهای بزرگ نزدیک شیار انتهایی با جوانه‌های جانبی.",
+                "noteEn": "Large papillae near the terminal sulcus with lateral taste buds.",
+                "labels": []
+              },
+              {
+                "id": "foliate",
+                "fa": "پاپیلای برگی",
+                "en": "Foliate papillae",
+                "noteFa": "چین‌های کنارهٔ خلفی زبان، دارای جوانه‌های چشایی.",
+                "noteEn": "Posterolateral folds containing taste buds.",
+                "labels": []
+              }
+            ]
+          },
+          {
+            "id": "taste-buds",
+            "fa": "جوانه‌های چشایی",
+            "en": "Taste buds",
+            "noteFa": "خوشه‌های گیرندهٔ مواد شیمیایی محلول در بزاق.",
+            "noteEn": "Receptor clusters detecting chemicals dissolved in saliva.",
+            "labels": []
+          }
+        ]
+      }
+    ]
+  },
+  "salivary": {
+    "summaryFa": "غدد بزاقی عمده از راه مجاری به حفرهٔ دهان تخلیه می‌شوند.",
+    "summaryEn": "Major salivary glands drain into the oral cavity through ducts.",
+    "sources": [
+      {
+        "title": "OpenStax · Mouth, tongue and salivary glands",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus"
+      },
+      {
+        "title": "University of Leeds · Salivary histology",
+        "url": "https://histology.leeds.ac.uk/home/oral/salivary/"
+      }
+    ],
+    "tree": [
+      {
+        "id": "parotid",
+        "fa": "پاروتید",
+        "en": "Parotid",
+        "noteFa": "غدهٔ عمدتاً سروزی؛ تولید بزاق رقیق دارای آنزیم.",
+        "noteEn": "Predominantly serous gland producing watery enzyme-containing saliva.",
+        "labels": [
+          "Parotid gland"
+        ],
+        "children": [
+          {
+            "id": "parotid-duct",
+            "fa": "مجرای پاروتید",
+            "en": "Parotid duct",
+            "noteFa": "ترشح پاروتید را مقابل آسیای دوم بالا تخلیه می‌کند.",
+            "noteEn": "Empties parotid secretion opposite the upper second molar.",
+            "labels": [
+              "Parotid duct"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "submandibular",
+        "fa": "زیرآرواره‌ای",
+        "en": "Submandibular",
+        "noteFa": "غدهٔ مختلط، با غلبهٔ ترشح سروزی.",
+        "noteEn": "Mixed gland with predominantly serous secretion.",
+        "labels": [
+          "Submandibular gland"
+        ],
+        "children": [
+          {
+            "id": "submandibular-duct",
+            "fa": "مجرای زیرآرواره‌ای",
+            "en": "Submandibular duct",
+            "noteFa": "بزاق را کنار فرنولوم زبان وارد دهان می‌کند.",
+            "noteEn": "Delivers saliva beside the lingual frenulum.",
+            "labels": [
+              "Submandibular duct"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sublingual",
+        "fa": "زیرزبانی",
+        "en": "Sublingual",
+        "noteFa": "غدهٔ مختلط با غلبهٔ ترشح مخاطی در کف دهان.",
+        "noteEn": "Mixed, mainly mucous gland in the oral floor.",
+        "labels": [
+          "Sublingual gland"
+        ]
+      },
+      {
+        "id": "minor",
+        "fa": "غدد بزاقی کوچک",
+        "en": "Minor salivary glands",
+        "noteFa": "غدد پراکندهٔ مخاط دهان برای مرطوب‌سازی موضعی.",
+        "noteEn": "Scattered oral mucosal glands providing local lubrication.",
+        "labels": []
+      },
+      {
+        "id": "secretory",
+        "fa": "واحدهای ترشحی",
+        "en": "Secretory units",
+        "noteFa": "آسینوس‌ها و واحدهای لوله‌ای سازندهٔ بزاق.",
+        "noteEn": "Acinar and tubular units producing saliva.",
+        "labels": [],
+        "children": [
+          {
+            "id": "serous",
+            "fa": "سلول‌های سروزی",
+            "en": "Serous cells",
+            "noteFa": "ترشح آبکی حاوی پروتئین و آنزیم.",
+            "noteEn": "Produce watery protein- and enzyme-containing secretion.",
+            "labels": []
+          },
+          {
+            "id": "mucous",
+            "fa": "سلول‌های مخاطی",
+            "en": "Mucous cells",
+            "noteFa": "ترشح موسین برای روان‌سازی و حفاظت.",
+            "noteEn": "Secrete mucins for lubrication and protection.",
+            "labels": []
+          },
+          {
+            "id": "myoepithelial",
+            "fa": "سلول‌های میواپی‌تلیال",
+            "en": "Myoepithelial cells",
+            "noteFa": "انقباض پیرامون واحدهای ترشحی به خروج بزاق کمک می‌کند.",
+            "noteEn": "Contraction around secretory units assists saliva expulsion.",
+            "labels": []
+          },
+          {
+            "id": "intercalated",
+            "fa": "مجاری میان‌گذاری",
+            "en": "Intercalated ducts",
+            "noteFa": "انتقال ترشح اولیه از آسینوس.",
+            "noteEn": "Convey primary secretion from acini.",
+            "labels": []
+          },
+          {
+            "id": "striated",
+            "fa": "مجاری مخطط",
+            "en": "Striated ducts",
+            "noteFa": "تغییر ترکیب الکترولیتی بزاق.",
+            "noteEn": "Modify salivary electrolyte composition.",
+            "labels": []
+          }
+        ]
+      }
+    ]
+  },
+  "larynx": {
+    "summaryFa": "چارچوب غضروفی، عضلات و چین‌های حنجره در عبور هوا، تولید صوت و حفاظت راه هوایی نقش دارند.",
+    "summaryEn": "Cartilage, muscles and laryngeal folds support airflow, phonation and airway protection.",
+    "sources": [
+      {
+        "title": "OpenStax · organs and structures of the respiratory system",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system"
+      },
+      {
+        "title": "University of Leeds · Conducting airways",
+        "url": "https://histology.leeds.ac.uk/home/respiratory/conducting/"
+      }
+    ],
+    "tree": [
+      {
+        "id": "cartilage",
+        "fa": "چارچوب غضروفی",
+        "en": "Cartilaginous framework",
+        "labels": [],
+        "children": [
+          {
+            "id": "thyroid",
+            "fa": "غضروف تیروئید",
+            "en": "Thyroid cartilage",
+            "labels": [
+              "Thyroid cartilage"
+            ],
+            "children": [],
+            "noteFa": "محافظ قدامی حنجره و تکیه‌گاه چین‌های صوتی.",
+            "noteEn": "Anterior laryngeal shield supporting vocal-fold attachments."
+          },
+          {
+            "id": "cricoid",
+            "fa": "غضروف کریکوئید",
+            "en": "Cricoid cartilage",
+            "labels": [
+              "Cricoid cartilage"
+            ],
+            "children": [],
+            "noteFa": "حلقهٔ کامل غضروفی در پایین حنجره.",
+            "noteEn": "Complete cartilaginous ring at the laryngeal base."
+          },
+          {
+            "id": "arytenoid",
+            "fa": "غضروف‌های آریتنوئید",
+            "en": "Arytenoid cartilages",
+            "labels": [
+              "Arytenoid cartilage"
+            ],
+            "children": [],
+            "noteFa": "حرکت آن‌ها وضعیت و کشش چین‌های صوتی را تغییر می‌دهد.",
+            "noteEn": "Their movement changes vocal-fold position and tension."
+          },
+          {
+            "id": "epiglottis",
+            "fa": "اپی‌گلوت",
+            "en": "Epiglottis",
+            "labels": [
+              "Epiglottis"
+            ],
+            "children": [],
+            "noteFa": "غضروف کشسان مشارکت‌کننده در حفاظت مدخل حنجره هنگام بلع.",
+            "noteEn": "Elastic cartilage contributing to laryngeal-inlet protection during swallowing."
+          }
+        ],
+        "noteFa": "حفظ بازبودن مسیر هوا و اتصال ساختارهای صوتی.",
+        "noteEn": "Maintains airway patency and anchors phonatory structures."
+      },
+      {
+        "id": "folds",
+        "fa": "چین‌ها",
+        "en": "Folds",
+        "labels": [],
+        "children": [
+          {
+            "id": "vocal",
+            "fa": "چین صوتی",
+            "en": "Vocal fold",
+            "labels": [],
+            "children": [
+              {
+                "id": "vocal-ligament",
+                "fa": "رباط صوتی",
+                "en": "Vocal ligament",
+                "noteFa": "هستهٔ کشسان پشتیبان چین صوتی.",
+                "noteEn": "Elastic core supporting the vocal fold.",
+                "labels": []
+              },
+              {
+                "id": "vocalis",
+                "fa": "عضلهٔ وکالیس",
+                "en": "Vocalis muscle",
+                "noteFa": "تنظیم ظریف کشش موضعی چین صوتی.",
+                "noteEn": "Finely adjusts local vocal-fold tension.",
+                "labels": []
+              }
+            ],
+            "noteFa": "ارتعاش آن در جریان هوای بازدمی صدا ایجاد می‌کند.",
+            "noteEn": "Vibration in expiratory airflow produces voice."
+          },
+          {
+            "id": "vestibular",
+            "fa": "چین دهلیزی",
+            "en": "Vestibular fold",
+            "labels": [],
+            "children": [],
+            "noteFa": "چین بالایی با نقش محافظت و بسته‌شدن حنجره.",
+            "noteEn": "Superior fold supporting protection and laryngeal closure."
+          }
+        ],
+        "noteFa": "چین‌های محافظ و صوت‌ساز در لومن حنجره.",
+        "noteEn": "Protective and sound-producing folds in the laryngeal lumen."
+      },
+      {
+        "id": "muscles",
+        "fa": "عضلات درونی",
+        "en": "Intrinsic muscles",
+        "labels": [],
+        "children": [
+          {
+            "id": "posterior",
+            "fa": "کریکوآریتنوئید خلفی",
+            "en": "Posterior cricoarytenoid",
+            "labels": [
+              "Posterior crico-arytenoid muscle"
+            ],
+            "children": [],
+            "noteFa": "تنها دورکنندهٔ اصلی چین‌های صوتی؛ بازکنندهٔ گلوت.",
+            "noteEn": "Principal vocal-fold abductor opening the glottis."
+          },
+          {
+            "id": "lateral",
+            "fa": "کریکوآریتنوئید جانبی",
+            "en": "Lateral cricoarytenoid",
+            "labels": [
+              "Lateral crico-arytenoid muscle"
+            ],
+            "children": [],
+            "noteFa": "نزدیک‌کنندهٔ چین‌های صوتی با چرخش آریتنوئید.",
+            "noteEn": "Adducts vocal folds by rotating arytenoid cartilage."
+          },
+          {
+            "id": "cricothyroid",
+            "fa": "کریکوتیروئید",
+            "en": "Cricothyroid",
+            "labels": [
+              "Straight part of cricothyroid muscle",
+              "Oblique part of cricothyroid muscle"
+            ],
+            "children": [],
+            "noteFa": "افزایش طول و کشش چین‌های صوتی.",
+            "noteEn": "Lengthens and increases tension of the vocal folds."
+          }
+        ],
+        "noteFa": "کنترل بازشدن گلوت و کشش چین‌های صوتی.",
+        "noteEn": "Control glottic opening and vocal-fold tension."
+      }
+    ]
+  },
+  "pharynx": {
+    "summaryFa": "حلق شامل نازوفارنکس، اوروفارنکس و لارنگوفارنکس است.",
+    "summaryEn": "The pharynx has nasopharyngeal, oropharyngeal and laryngopharyngeal regions.",
+    "sources": [
+      {
+        "title": "OpenStax · the mouth pharynx and esophagus",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus"
+      },
+      {
+        "title": "University of Leeds · Conducting airways",
+        "url": "https://histology.leeds.ac.uk/home/respiratory/conducting/"
+      }
+    ],
+    "tree": [
+      {
+        "id": "regions",
+        "fa": "ناحیه‌های حلق",
+        "en": "Pharyngeal regions",
+        "labels": [],
+        "children": [
+          {
+            "id": "nasopharynx",
+            "fa": "نازوفارنکس",
+            "en": "Nasopharynx",
+            "labels": [
+              "Nasopharynx"
+            ],
+            "children": [],
+            "noteFa": "گذرگاه هوا بالای کام نرم.",
+            "noteEn": "Air passage above the soft palate."
+          },
+          {
+            "id": "oropharynx",
+            "fa": "اوروفارنکس",
+            "en": "Oropharynx",
+            "labels": [
+              "Oropharynx"
+            ],
+            "children": [],
+            "noteFa": "گذرگاه مشترک هوا و غذا پشت دهان.",
+            "noteEn": "Shared air and food passage behind the mouth."
+          },
+          {
+            "id": "laryngopharynx",
+            "fa": "لارنگوفارنکس",
+            "en": "Laryngopharynx",
+            "labels": [
+              "Laryngopharynx"
+            ],
+            "children": [],
+            "noteFa": "هدایت غذا به مری در پشت حنجره.",
+            "noteEn": "Directs food toward the oesophagus behind the larynx."
+          }
+        ],
+        "noteFa": "سه ناحیهٔ پشت بینی، دهان و حنجره.",
+        "noteEn": "Three regions behind nose, mouth and larynx."
+      },
+      {
+        "id": "palate",
+        "fa": "کام نرم",
+        "en": "Soft palate",
+        "labels": [
+          "Soft palate"
+        ],
+        "children": [
+          {
+            "id": "uvula",
+            "fa": "زبانک",
+            "en": "Uvula",
+            "labels": [
+              "Uvula of palate"
+            ],
+            "children": [],
+            "noteFa": "امتداد میانی کام نرم، کمک‌کننده به بسته‌شدن کامی‌حلقی.",
+            "noteEn": "Midline palatal extension assisting velopharyngeal closure."
+          }
+        ],
+        "noteFa": "جداکردن نازوفارنکس از مسیر غذا هنگام بلع.",
+        "noteEn": "Separates nasopharynx from the food pathway during swallowing."
+      },
+      {
+        "id": "mucosa",
+        "fa": "مخاط",
+        "en": "Mucosa",
+        "labels": [],
+        "children": [],
+        "noteFa": "پوشش تنفسی یا مقاوم به سایش، بسته به ناحیه.",
+        "noteEn": "Respiratory or abrasion-resistant lining depending on region."
+      },
+      {
+        "id": "muscular",
+        "fa": "دیوارهٔ عضلانی",
+        "en": "Muscular wall",
+        "labels": [],
+        "children": [
+          {
+            "id": "constrictors",
+            "fa": "عضلات تنگ‌کنندهٔ حلق",
+            "en": "Pharyngeal constrictors",
+            "noteFa": "انقباض پی‌درپی برای راندن لقمه.",
+            "noteEn": "Sequential contraction propels the bolus.",
+            "labels": []
+          },
+          {
+            "id": "longitudinal-pharyngeal",
+            "fa": "عضلات طولی حلق",
+            "en": "Longitudinal pharyngeal muscles",
+            "noteFa": "بالابردن و کوتاه‌کردن حلق در بلع.",
+            "noteEn": "Elevate and shorten the pharynx during swallowing.",
+            "labels": []
+          }
+        ],
+        "noteFa": "عضلات حلقوی و طولی هماهنگ‌کنندهٔ بلع.",
+        "noteEn": "Circular and longitudinal muscles coordinating swallowing."
+      }
+    ]
+  },
+  "oesophagus": {
+    "summaryFa": "مری مجرای عضلانی انتقال لقمه از حلق به معده است.",
+    "summaryEn": "The oesophagus is a muscular passage from the pharynx to the stomach.",
+    "sources": [
+      {
+        "title": "OpenStax · the mouth pharynx and esophagus",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus"
+      },
+      {
+        "title": "University of Leeds · Oesophageal histology",
+        "url": "https://histology.leeds.ac.uk/home/oral/oesophagus/"
+      }
+    ],
+    "tree": [
+      {
+        "id": "oesophagus",
+        "fa": "مری",
+        "en": "Oesophagus",
+        "labels": [
+          "Oesophagus"
+        ],
+        "children": [
+          {
+            "id": "mucosa",
+            "fa": "مخاط",
+            "en": "Mucosa",
+            "labels": [],
+            "children": [],
+            "noteFa": "اپی‌تلیوم سنگفرشی مطبق مقاوم به سایش.",
+            "noteEn": "Stratified squamous epithelium resisting abrasion."
+          },
+          {
+            "id": "submucosa",
+            "fa": "زیرمخاط",
+            "en": "Submucosa",
+            "labels": [],
+            "children": [
+              {
+                "id": "oesophageal-glands",
+                "fa": "غدد مری",
+                "en": "Oesophageal glands",
+                "noteFa": "ترشح مخاط روان‌کنندهٔ عبور لقمه.",
+                "noteEn": "Secrete mucus lubricating bolus passage.",
+                "labels": []
+              }
+            ],
+            "noteFa": "بافت همبند با غدد مخاطی روان‌کننده.",
+            "noteEn": "Connective tissue containing lubricating mucous glands."
+          },
+          {
+            "id": "muscularis",
+            "fa": "لایهٔ عضلانی",
+            "en": "Muscularis externa",
+            "labels": [],
+            "children": [
+              {
+                "id": "circular",
+                "fa": "حلقوی داخلی",
+                "en": "Inner circular layer",
+                "labels": [],
+                "children": [],
+                "noteFa": "تنگ‌کردن موضعی لومن برای حرکت لقمه.",
+                "noteEn": "Local luminal narrowing to propel swallowed material."
+              },
+              {
+                "id": "longitudinal",
+                "fa": "طولی خارجی",
+                "en": "Outer longitudinal layer",
+                "labels": [],
+                "children": [],
+                "noteFa": "کوتاه‌کردن قطعهٔ مری هنگام موج دودی.",
+                "noteEn": "Shortens oesophageal segments during peristalsis."
+              }
+            ],
+            "noteFa": "فوقانی مخطط، میانی مختلط و تحتانی عمدتاً صاف.",
+            "noteEn": "Upper skeletal, middle mixed and lower predominantly smooth muscle."
+          },
+          {
+            "id": "adventitia",
+            "fa": "ادونتیسیا",
+            "en": "Adventitia",
+            "labels": [],
+            "children": [],
+            "noteFa": "بافت اتصال‌دهندهٔ بیشتر طول مری به محیط اطراف.",
+            "noteEn": "Connective covering anchoring most of the oesophagus to surroundings."
+          }
+        ],
+        "noteFa": "انتقال لقمه از حلق به معده با حرکات دودی.",
+        "noteEn": "Transports swallowed material from pharynx to stomach by peristalsis."
+      }
+    ]
+  },
+  "trachea": {
+    "summaryFa": "حلقه‌های غضروفی و عضلهٔ تراکئال از دیوارهٔ نای حمایت می‌کنند.",
+    "summaryEn": "Cartilage rings and the trachealis muscle support the tracheal wall.",
+    "sources": [
+      {
+        "title": "OpenStax · organs and structures of the respiratory system",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system"
+      },
+      {
+        "title": "University of Leeds · Conducting airways",
+        "url": "https://histology.leeds.ac.uk/home/respiratory/conducting/"
+      }
+    ],
+    "tree": [
+      {
+        "id": "trachea",
+        "fa": "نای",
+        "en": "Trachea",
+        "labels": [
+          "Trachea"
+        ],
+        "children": [
+          {
+            "id": "mucosa",
+            "fa": "مخاط مژک‌دار",
+            "en": "Ciliated mucosa",
+            "labels": [],
+            "children": [
+              {
+                "id": "goblet",
+                "fa": "سلول‌های جامی",
+                "en": "Goblet cells",
+                "noteFa": "ترشح موسین برای به‌دام‌انداختن ذرات.",
+                "noteEn": "Secrete mucins trapping inhaled particles.",
+                "labels": []
+              },
+              {
+                "id": "basal",
+                "fa": "سلول‌های قاعده‌ای",
+                "en": "Basal cells",
+                "noteFa": "جمعیت بازسازندهٔ اپی‌تلیوم راه هوایی.",
+                "noteEn": "Regenerative population of the airway epithelium.",
+                "labels": []
+              }
+            ],
+            "noteFa": "مژک‌ها مخاط و ذرات گرفتار را به سمت حلق می‌رانند.",
+            "noteEn": "Cilia move mucus and trapped particles toward the pharynx."
+          },
+          {
+            "id": "submucosa",
+            "fa": "زیرمخاط و غدد",
+            "en": "Submucosa & glands",
+            "labels": [],
+            "children": [],
+            "noteFa": "غدد سروزی–مخاطی برای مرطوب‌سازی و حفاظت راه هوایی.",
+            "noteEn": "Seromucous glands humidify and protect the airway."
+          },
+          {
+            "id": "rings",
+            "fa": "حلقه‌های غضروفی Cشکل",
+            "en": "C-shaped cartilage rings",
+            "labels": [],
+            "children": [],
+            "noteFa": "غضروف هیالین از فروریختن نای جلوگیری می‌کند.",
+            "noteEn": "Hyaline cartilage prevents airway collapse."
+          },
+          {
+            "id": "trachealis",
+            "fa": "عضلهٔ تراکئال",
+            "en": "Trachealis",
+            "labels": [],
+            "children": [],
+            "noteFa": "عضلهٔ صاف خلفی، تنظیم‌کنندهٔ قطر نای.",
+            "noteEn": "Posterior smooth muscle adjusting tracheal diameter."
+          },
+          {
+            "id": "adventitia",
+            "fa": "ادونتیسیا",
+            "en": "Adventitia",
+            "labels": [],
+            "children": [],
+            "noteFa": "بافت همبند اتصال نای به ساختارهای مجاور.",
+            "noteEn": "Connective tissue anchoring trachea to adjacent structures."
+          }
+        ],
+        "noteFa": "گذرگاه هوا میان حنجره و دو نایژهٔ اصلی.",
+        "noteEn": "Airway between larynx and the main bronchi."
+      }
+    ]
+  },
+  "spinal-cord": {
+    "summaryFa": "مادهٔ خاکستری مرکزی و مادهٔ سفید پیرامونی، همراه ریشه‌ها، ساختمان نخاع را شکل می‌دهند.",
+    "summaryEn": "Central gray matter and surrounding white matter connect with spinal nerve roots.",
+    "sources": [
+      {
+        "title": "OpenStax · the central nervous system",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system"
+      },
+      {
+        "title": "University of Leeds · Neural supporting cells",
+        "url": "https://histology.leeds.ac.uk/home/tissue_types/nerves/nerve_support_cell/"
+      }
+    ],
+    "tree": [
+      {
+        "id": "gray",
+        "fa": "مادهٔ خاکستری",
+        "en": "Gray matter",
+        "labels": [],
+        "children": [
+          {
+            "id": "anterior",
+            "fa": "شاخ قدامی",
+            "en": "Anterior horn",
+            "labels": [
+              "Anterior horn of spinal cord"
+            ],
+            "children": [],
+            "noteFa": "نورون‌های حرکتی پیکری عصب‌دهندهٔ عضلهٔ اسکلتی.",
+            "noteEn": "Somatic motor neurons supplying skeletal muscle."
+          },
+          {
+            "id": "posterior",
+            "fa": "شاخ خلفی",
+            "en": "Posterior horn",
+            "labels": [
+              "Posterior horn of spinal cord"
+            ],
+            "children": [],
+            "noteFa": "دریافت و پردازش ورودی‌های حسی ریشهٔ خلفی.",
+            "noteEn": "Receives and processes dorsal-root sensory input."
+          },
+          {
+            "id": "lateral",
+            "fa": "شاخ جانبی",
+            "en": "Lateral horn",
+            "labels": [],
+            "children": [],
+            "noteFa": "در سطوح سینه‌ای و کمری فوقانی، نورون‌های سمپاتیک پیش‌گرهی.",
+            "noteEn": "Thoracic and upper-lumbar region containing preganglionic sympathetic neurons."
+          }
+        ],
+        "noteFa": "جسم سلولی نورون‌ها و مدارهای پردازش و بازتاب.",
+        "noteEn": "Neuronal cell bodies and circuits for processing and reflexes."
+      },
+      {
+        "id": "white",
+        "fa": "مادهٔ سفید",
+        "en": "White matter",
+        "labels": [
+          "White matter of spinal cord"
+        ],
+        "children": [
+          {
+            "id": "ascending",
+            "fa": "راه‌های صعودی",
+            "en": "Ascending tracts",
+            "labels": [],
+            "children": [],
+            "noteFa": "انتقال اطلاعات حسی به سطوح بالاتر.",
+            "noteEn": "Transmit sensory information to higher levels."
+          },
+          {
+            "id": "descending",
+            "fa": "راه‌های نزولی",
+            "en": "Descending tracts",
+            "labels": [],
+            "children": [],
+            "noteFa": "انتقال فرمان‌های حرکتی و تنظیمی از مراکز بالاتر.",
+            "noteEn": "Transmit motor and regulatory commands from higher centres."
+          },
+          {
+            "id": "posterior-columns",
+            "fa": "ستون‌های خلفی",
+            "en": "Posterior columns",
+            "noteFa": "لمس دقیق، ارتعاش و حس وضعیت آگاهانه.",
+            "noteEn": "Convey discriminative touch, vibration and conscious proprioception.",
+            "labels": []
+          },
+          {
+            "id": "anterolateral",
+            "fa": "سامانهٔ قدامی‌جانبی",
+            "en": "Anterolateral system",
+            "noteFa": "انتقال عمدهٔ درد، دما و لمس خشن.",
+            "noteEn": "Major pathway for pain, temperature and crude touch.",
+            "labels": []
+          },
+          {
+            "id": "corticospinal",
+            "fa": "راه قشری‌نخاعی",
+            "en": "Corticospinal tract",
+            "noteFa": "کنترل حرکات ارادی، به‌ویژه حرکات ماهرانه.",
+            "noteEn": "Controls voluntary movement, especially skilled actions.",
+            "labels": []
+          }
+        ],
+        "noteFa": "دسته‌های آکسونی رابط میان سطوح نخاع و مغز.",
+        "noteEn": "Axonal bundles connecting spinal levels and brain."
+      },
+      {
+        "id": "roots",
+        "fa": "ریشه‌ها",
+        "en": "Roots",
+        "labels": [],
+        "children": [
+          {
+            "id": "ventral",
+            "fa": "ریشهٔ قدامی",
+            "en": "Anterior root",
+            "labels": [
+              "Anterior root of spinal nerve"
+            ],
+            "children": [],
+            "noteFa": "خروج آکسون‌های حرکتی از نخاع.",
+            "noteEn": "Carries motor axons out of the spinal cord."
+          },
+          {
+            "id": "dorsal",
+            "fa": "ریشهٔ خلفی",
+            "en": "Posterior root",
+            "labels": [
+              "Posterior root of spinal nerve"
+            ],
+            "children": [],
+            "noteFa": "ورود آکسون‌های حسی با جسم سلولی در گانگلیون ریشهٔ خلفی.",
+            "noteEn": "Carries sensory axons whose somata lie in dorsal-root ganglia."
+          },
+          {
+            "id": "cauda",
+            "fa": "دم اسبی",
+            "en": "Cauda equina",
+            "labels": [
+              "Cauda equina"
+            ],
+            "children": [],
+            "noteFa": "ریشه‌های کمری، خاجی و دنبالچه‌ای زیر مخروط نخاع.",
+            "noteEn": "Lumbar, sacral and coccygeal roots below the conus medullaris."
+          }
+        ],
+        "noteFa": "ارتباط حسی و حرکتی میان نخاع و اعصاب محیطی.",
+        "noteEn": "Sensory and motor connections with peripheral nerves."
+      }
+    ]
+  },
+  "spleen": {
+    "summaryFa": "طحال خون را پایش و سلول‌های خونی فرسوده را پاک‌سازی می‌کند.",
+    "summaryEn": "The spleen surveys blood and removes ageing blood cells.",
+    "sources": [
+      {
+        "title": "OpenStax · Lymphatic organs",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems"
+      },
+      {
+        "title": "University of Leeds · Spleen histology",
+        "url": "https://histology.leeds.ac.uk/home/lymphoid/lymph_spleen/"
+      }
+    ],
+    "tree": [
+      {
+        "id": "spleen",
+        "fa": "طحال",
+        "en": "Spleen",
+        "noteFa": "عضو لنفی خون‌پالای بالای چپ شکم.",
+        "noteEn": "Blood-filtering lymphoid organ in the upper left abdomen.",
+        "labels": [
+          "Spleen"
+        ]
+      },
+      {
+        "id": "capsule",
+        "fa": "کپسول و ترابکول‌ها",
+        "en": "Capsule and trabeculae",
+        "noteFa": "چارچوب همبند محافظ و حامل عروق.",
+        "noteEn": "Protective connective framework carrying vessels.",
+        "labels": []
+      },
+      {
+        "id": "white-pulp",
+        "fa": "پالپ سفید",
+        "en": "White pulp",
+        "noteFa": "بافت لنفی پایش‌کنندهٔ آنتی‌ژن‌های خون.",
+        "noteEn": "Lymphoid tissue surveying blood-borne antigens.",
+        "labels": [],
+        "children": [
+          {
+            "id": "pals",
+            "fa": "غلاف لنفی پیرامون آرتریول",
+            "en": "Periarteriolar lymphoid sheath",
+            "noteFa": "ناحیهٔ عمدتاً لنفوسیت T پیرامون آرتریول‌ها.",
+            "noteEn": "Predominantly T-cell region around arterioles.",
+            "labels": []
+          },
+          {
+            "id": "follicles",
+            "fa": "فولیکول‌های لنفی",
+            "en": "Lymphoid follicles",
+            "noteFa": "ناحیهٔ تجمع و پاسخ لنفوسیت‌های B.",
+            "noteEn": "Regions of B-cell accumulation and response.",
+            "labels": []
+          }
+        ]
+      },
+      {
+        "id": "red-pulp",
+        "fa": "پالپ قرمز",
+        "en": "Red pulp",
+        "noteFa": "شبکهٔ غربال سلول‌های خون و برداشت سلول‌های فرسوده.",
+        "noteEn": "Network screening blood cells and removing ageing cells.",
+        "labels": [],
+        "children": [
+          {
+            "id": "splenic-cords",
+            "fa": "طناب‌های طحالی",
+            "en": "Splenic cords",
+            "noteFa": "بافت شبکه‌ای حاوی سلول‌های خون و ماکروفاژها.",
+            "noteEn": "Reticular tissue containing blood cells and macrophages.",
+            "labels": []
+          },
+          {
+            "id": "venous-sinuses",
+            "fa": "سینوس‌های وریدی",
+            "en": "Venous sinuses",
+            "noteFa": "گذرگاه‌های خونی با دیوارهٔ تخصصی برای غربال سلولی.",
+            "noteEn": "Blood passages with specialized cell-screening walls.",
+            "labels": []
+          }
+        ]
+      },
+      {
+        "id": "hilum",
+        "fa": "ناف طحال",
+        "en": "Splenic hilum",
+        "noteFa": "درگاه عبور عروق و اعصاب.",
+        "noteEn": "Gateway for vessels and nerves.",
+        "labels": []
+      }
+    ]
+  },
+  "thymus": {
+    "summaryFa": "تیموس محیط بلوغ و انتخاب لنفوسیت‌های T را فراهم می‌کند.",
+    "summaryEn": "The thymus provides the environment for T-cell maturation and selection.",
+    "sources": [
+      {
+        "title": "University of Leeds · Thymus histology",
+        "url": "https://histology.leeds.ac.uk/home/lymphoid/thymus/"
+      },
+      {
+        "title": "OpenStax · Lymphatic organs",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems"
+      }
+    ],
+    "tree": [
+      {
+        "id": "left-lobe",
+        "fa": "لوب چپ تیموس",
+        "en": "Left thymic lobe",
+        "noteFa": "یکی از دو لوب عمدهٔ بافت تیموسی.",
+        "noteEn": "One of the two principal thymic lobes.",
+        "labels": [
+          "Left lobe of thymus"
+        ]
+      },
+      {
+        "id": "right-lobe",
+        "fa": "لوب راست تیموس",
+        "en": "Right thymic lobe",
+        "noteFa": "یکی از دو لوب عمدهٔ بافت تیموسی.",
+        "noteEn": "One of the two principal thymic lobes.",
+        "labels": [
+          "Right lobe of thymus"
+        ]
+      },
+      {
+        "id": "septal-framework",
+        "fa": "کپسول و سپتا",
+        "en": "Capsule and septa",
+        "noteFa": "بافت همبند تقسیم‌کنندهٔ غده به لوبول‌های ناکامل.",
+        "noteEn": "Connective tissue defining incomplete lobules.",
+        "labels": []
+      },
+      {
+        "id": "cortex",
+        "fa": "قشر تیموس",
+        "en": "Thymic cortex",
+        "noteFa": "ناحیهٔ پرتراکم تیموسیت‌ها و انتخاب مثبت.",
+        "noteEn": "Dense thymocyte region supporting positive selection.",
+        "labels": []
+      },
+      {
+        "id": "medulla",
+        "fa": "مدولای تیموس",
+        "en": "Thymic medulla",
+        "noteFa": "محیط بلوغ و حذف بسیاری از سلول‌های خودواکنشگر.",
+        "noteEn": "Maturation environment eliminating many self-reactive T cells.",
+        "labels": [],
+        "children": [
+          {
+            "id": "epithelial-reticular",
+            "fa": "سلول‌های اپی‌تلیال رتیکولار",
+            "en": "Epithelial reticular cells",
+            "noteFa": "ایجاد محیط پشتیبان و ارائهٔ آنتی‌ژن برای انتخاب.",
+            "noteEn": "Provide a supporting and antigen-presenting selection environment.",
+            "labels": []
+          },
+          {
+            "id": "hassall-corpuscles",
+            "fa": "اجسام هاسال",
+            "en": "Hassall corpuscles",
+            "noteFa": "گرداب‌های سلول اپی‌تلیال تخصصی در مدولا.",
+            "noteEn": "Concentric specialized epithelial-cell structures in the medulla.",
+            "labels": []
+          }
+        ]
+      }
+    ]
+  },
+  "tonsils": {
+    "summaryFa": "لوزه‌ها بافت لنفی نزدیک ورودی راه هوایی و گوارشی هستند.",
+    "summaryEn": "Tonsils are lymphoid tissues near respiratory and digestive entrances.",
+    "sources": [
+      {
+        "title": "University of Leeds · Tonsil histology",
+        "url": "https://histology.leeds.ac.uk/home/lymphoid/tonsils/"
+      },
+      {
+        "title": "OpenStax · Lymphatic organs",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems"
+      }
+    ],
+    "tree": [
+      {
+        "id": "palatine",
+        "fa": "لوزهٔ کامی",
+        "en": "Palatine tonsil",
+        "noteFa": "پایش ایمنی کناره‌های دهانهٔ حلق.",
+        "noteEn": "Immune surveillance beside the oropharyngeal entrance.",
+        "labels": [
+          "Palatine tonsil"
+        ]
+      },
+      {
+        "id": "crypts",
+        "fa": "کریپت‌های لوزه",
+        "en": "Tonsillar crypts",
+        "noteFa": "فرورفتگی‌های افزایش‌دهندهٔ تماس سطحی با مواد ورودی.",
+        "noteEn": "Invaginations increasing surface contact with incoming material.",
+        "labels": []
+      },
+      {
+        "id": "follicles",
+        "fa": "فولیکول‌های لنفی",
+        "en": "Lymphoid follicles",
+        "noteFa": "جایگاه فعال‌شدن و تکثیر لنفوسیت‌های B.",
+        "noteEn": "Sites of B-cell activation and proliferation.",
+        "labels": []
+      },
+      {
+        "id": "interfollicular",
+        "fa": "ناحیهٔ بین‌فولیکولی",
+        "en": "Interfollicular region",
+        "noteFa": "ناحیهٔ غنی از لنفوسیت T.",
+        "noteEn": "Region enriched in T lymphocytes.",
+        "labels": []
+      },
+      {
+        "id": "reticulated-epithelium",
+        "fa": "اپی‌تلیوم شبکه‌مانند",
+        "en": "Reticulated epithelium",
+        "noteFa": "اپی‌تلیوم نفوذیافته با سلول‌های ایمنی در اطراف کریپت.",
+        "noteEn": "Epithelium infiltrated by immune cells around crypts.",
+        "labels": []
+      },
+      {
+        "id": "partial-capsule",
+        "fa": "کپسول ناقص",
+        "en": "Partial capsule",
+        "noteFa": "بافت همبند در سمت عمقی لوزهٔ کامی.",
+        "noteEn": "Connective covering on the deep palatine-tonsil surface.",
+        "labels": []
+      }
+    ]
+  },
+  "pineal": {
+    "summaryFa": "غدهٔ پینه‌آل با ترشح ملاتونین زمان تاریکی را به بدن پیام می‌دهد.",
+    "summaryEn": "The pineal gland signals biological night through melatonin secretion.",
+    "sources": [
+      {
+        "title": "OpenStax · Pineal gland",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-7-the-pineal-gland"
+      }
+    ],
+    "tree": [
+      {
+        "id": "pineal",
+        "fa": "غدهٔ پینه‌آل",
+        "en": "Pineal gland",
+        "noteFa": "غدهٔ کوچک اپی‌تالاموس با تنظیم عصبی ریتم شبانه‌روزی.",
+        "noteEn": "Small epithalamic gland under neural circadian regulation.",
+        "labels": [
+          "Pineal gland"
+        ]
+      },
+      {
+        "id": "pinealocytes",
+        "fa": "پینه‌آلوسیت‌ها",
+        "en": "Pinealocytes",
+        "noteFa": "سلول‌های اصلی سازندهٔ ملاتونین.",
+        "noteEn": "Principal melatonin-producing cells.",
+        "labels": []
+      },
+      {
+        "id": "interstitial-glia",
+        "fa": "گلیای بینابینی",
+        "en": "Interstitial glia",
+        "noteFa": "حمایت بافتی پیرامون سلول‌های ترشحی.",
+        "noteEn": "Support tissue surrounding secretory cells.",
+        "labels": []
+      },
+      {
+        "id": "capillaries",
+        "fa": "مویرگ‌ها",
+        "en": "Capillaries",
+        "noteFa": "رساندن مواد اولیه و دریافت هورمون.",
+        "noteEn": "Deliver substrates and receive secreted hormone.",
+        "labels": []
+      }
+    ]
+  },
+  "nasal-cavity": {
+    "summaryFa": "مخاط بینی هوا را آماده و مولکول‌های بو را دریافت می‌کند.",
+    "summaryEn": "Nasal mucosa conditions inhaled air and detects odorants.",
+    "sources": [
+      {
+        "title": "University of Leeds · Conducting airways",
+        "url": "https://histology.leeds.ac.uk/home/respiratory/conducting/"
+      },
+      {
+        "title": "University of Leeds · Olfactory mucosa",
+        "url": "https://histology.leeds.ac.uk/home/respiratory/olfact_musoca/"
+      }
+    ],
+    "tree": [
+      {
+        "id": "nasal-mucosa",
+        "fa": "مخاط حفرهٔ بینی",
+        "en": "Nasal cavity mucosa",
+        "noteFa": "پوشش دارای نواحی تنفسی و بویایی.",
+        "noteEn": "Lining with respiratory and olfactory regions.",
+        "labels": [
+          "Mucosa of nasal cavity"
+        ]
+      },
+      {
+        "id": "respiratory-mucosa",
+        "fa": "مخاط تنفسی",
+        "en": "Respiratory mucosa",
+        "noteFa": "گرم‌کردن، مرطوب‌کردن و پاک‌سازی هوای ورودی.",
+        "noteEn": "Warms, humidifies and cleans incoming air.",
+        "labels": [],
+        "children": [
+          {
+            "id": "ciliated-cells",
+            "fa": "سلول‌های مژک‌دار",
+            "en": "Ciliated cells",
+            "noteFa": "رانش مخاط به سوی حلق.",
+            "noteEn": "Propel mucus toward the pharynx.",
+            "labels": []
+          },
+          {
+            "id": "goblet-cells",
+            "fa": "سلول‌های جامی",
+            "en": "Goblet cells",
+            "noteFa": "تولید مخاط به‌دام‌اندازندهٔ ذرات.",
+            "noteEn": "Produce particle-trapping mucus.",
+            "labels": []
+          },
+          {
+            "id": "vascular-plexus",
+            "fa": "شبکهٔ عروقی",
+            "en": "Vascular plexus",
+            "noteFa": "انتقال گرما به هوای ورودی.",
+            "noteEn": "Transfers heat to incoming air.",
+            "labels": []
+          }
+        ]
+      },
+      {
+        "id": "olfactory-mucosa",
+        "fa": "مخاط بویایی",
+        "en": "Olfactory mucosa",
+        "noteFa": "ناحیهٔ تخصصی دریافت مولکول‌های بو.",
+        "noteEn": "Specialized region detecting odorant molecules.",
+        "labels": [],
+        "children": [
+          {
+            "id": "receptor-neurons",
+            "fa": "نورون‌های گیرندهٔ بویایی",
+            "en": "Olfactory receptor neurons",
+            "noteFa": "تبدیل تماس مولکول بو به پیام عصبی.",
+            "noteEn": "Convert odorant binding into neural signals.",
+            "labels": []
+          },
+          {
+            "id": "sustentacular",
+            "fa": "سلول‌های پشتیبان",
+            "en": "Sustentacular cells",
+            "noteFa": "حمایت ساختاری و متابولیک گیرنده‌ها.",
+            "noteEn": "Provide structural and metabolic receptor support.",
+            "labels": []
+          },
+          {
+            "id": "olfactory-basal",
+            "fa": "سلول‌های قاعده‌ای بویایی",
+            "en": "Olfactory basal cells",
+            "noteFa": "تأمین سلول‌های جایگزین اپی‌تلیوم.",
+            "noteEn": "Provide replacement epithelial cells.",
+            "labels": []
+          },
+          {
+            "id": "bowman-glands",
+            "fa": "غدد بومن بینی",
+            "en": "Olfactory Bowman glands",
+            "noteFa": "ترشح مایع برای حل‌کردن و شست‌وشوی مواد بودار.",
+            "noteEn": "Secrete fluid dissolving and clearing odorants.",
+            "labels": []
+          }
+        ]
+      }
+    ]
+  },
+  "omenta": {
+    "summaryFa": "چادرینه‌ها چین‌های صفاقی حامل بافت چربی، عروق و بافت ایمنی هستند.",
+    "summaryEn": "Omenta are peritoneal folds carrying fat, vessels and immune tissue.",
+    "sources": [
+      {
+        "title": "OpenStax · Peritoneum",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system"
+      }
+    ],
+    "tree": [
+      {
+        "id": "greater",
+        "fa": "چادرینهٔ بزرگ",
+        "en": "Greater omentum",
+        "noteFa": "چین آویزان از انحنای بزرگ معده روی روده‌ها.",
+        "noteEn": "Fold descending from the greater gastric curvature over intestines.",
+        "labels": [
+          "Greater omentum"
+        ]
+      },
+      {
+        "id": "lesser",
+        "fa": "چادرینهٔ کوچک",
+        "en": "Lesser omentum",
+        "noteFa": "اتصال کبد به انحنای کوچک معده و ابتدای دوازدهه.",
+        "noteEn": "Connects liver to lesser gastric curvature and proximal duodenum.",
+        "labels": [
+          "Lesser omentum"
+        ]
+      },
+      {
+        "id": "mesothelium",
+        "fa": "مزوتلیوم",
+        "en": "Mesothelium",
+        "noteFa": "پوشش لغزندهٔ سطوح صفاقی.",
+        "noteEn": "Low-friction covering of peritoneal surfaces.",
+        "labels": []
+      },
+      {
+        "id": "connective-tissue",
+        "fa": "بافت همبند و چربی",
+        "en": "Connective and adipose tissue",
+        "noteFa": "پشتیبانی، ذخیرهٔ چربی و مسیر عروق.",
+        "noteEn": "Support, fat storage and a route for vessels.",
+        "labels": []
+      }
+    ]
+  }
+}

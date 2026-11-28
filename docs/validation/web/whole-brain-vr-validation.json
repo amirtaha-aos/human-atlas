@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "automated": [
+    "validated multi-part protocol up to 437 IDs",
+    "whole-brain and exact-subset visibility",
+    "blank state hides all",
+    "classroom collection transport",
+    "brain interaction regressions"
+  ],
+  "browser": [
+    "whole-brain page classroom controls",
+    "whole brain 271 active source IDs received",
+    "switch to Precentral gyrus only",
+    "ventricular subset 7 parts received",
+    "standalone whole brain without teacher",
+    "public whole-brain UI and standalone rendering"
+  ],
+  "physicalHeadsetTested": false,
+  "nativeAPKCreated": false,
+  "proof": "whole-brain-vr-preview.jpg"
+}

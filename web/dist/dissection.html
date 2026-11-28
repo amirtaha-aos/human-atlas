@@ -1,0 +1,35 @@
+<!doctype html><html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101917">
+<title>میز تشریح مغز · Human Atlas</title><meta name="description" content="Separate and explore the full-resolution anatomical parcels of a brain chapter in English or Persian.">
+<link rel="stylesheet" href="style.css?v=20261028d"><link rel="stylesheet" href="dissection.css?v=20261122f">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script></head>
+<body class="bench-page">
+<header class="bench-nav"><a class="brand" href="./"><span aria-hidden="true" class="brand-icon">◉</span><span>HUMAN<span class="light">ATLAS</span></span></a>
+<div><a id="backBrain" href="organ.html?organ=brain" data-fa="بازگشت به مغز" data-en="Back to brain">بازگشت به مغز</a><button id="benchLang" type="button">English</button></div></header>
+<main class="bench-main"><div class="bench-heading"><div><p class="overline" data-fa="اطلس مغز / میز تشریح" data-en="BRAIN ATLAS / DISSECTION BENCH"></p><h1 id="chapterTitle"></h1></div><p id="chapterMeta" class="chapter-meta"></p></div>
+<div class="bench-grid">
+<section class="bench-library bench-card" aria-labelledby="directoryTitle">
+<h2 id="directoryTitle" data-fa="زیرگروه‌ها" data-en="Subgroups"></h2>
+<div id="familyList" class="family-list"></div>
+<div class="list-head"><h2 data-fa="قطعات" data-en="Parts"></h2><span id="scopeCount"></span></div>
+<label class="bench-search"><span aria-hidden="true">⌕</span><input type="search" id="findPart" autocomplete="off"></label>
+<div id="partList" class="part-list"></div>
+</section>
+<section class="bench-stage bench-card" aria-labelledby="stageTitle">
+<div class="stage-head"><div><p class="overline" data-fa="نمونهٔ سه‌بعدی" data-en="3D SPECIMEN"></p><h2 id="stageTitle"></h2></div><span id="stageCount" class="count-pill" role="status"></span></div>
+<div class="stage-field" id="benchViewport"><div class="bench-loading" id="benchLoading" role="status"><span data-fa="در حال آماده‌سازی مدل…" data-en="Preparing specimen…">در حال آماده‌سازی مدل…</span></div><div class="bench-tip" id="benchTip" hidden></div></div>
+<div id="pieceCard" class="piece-card" hidden><strong id="pieceName"></strong><p id="pieceDescription"></p><small id="pieceSnap" role="status"></small><button id="pieceHome" data-fa="بازگشت به جای اصلی" data-en="Return to original position"></button></div><div class="move-strip"><button id="pieceMove" aria-pressed="true" data-fa="جابه‌جایی قطعات" data-en="Move parts"></button><button id="pieceRotate" aria-pressed="false" data-fa="چرخش نما" data-en="Rotate view"></button><button id="piecesReset" data-fa="بازنشانی جابه‌جایی‌ها" data-en="Reset moves"></button></div><p class="drag-help" id="dragHelp" data-fa="قطعه را بگیر و بکش؛ نزدیک جای اصلی رها کن تا سر جایش بنشیند. فضای خالی: چرخش." data-en="Drag a part; release near its original position to snap it home. Drag empty space to orbit."></p><div class="camera-strip"><label><input id="benchLight" type="checkbox" checked><span data-fa="نور مایل" data-en="Oblique light"></span></label>
+<div class="cam-buttons"><button id="benchMinus">−</button><button id="benchPlus">+</button><button id="benchFit" data-fa="نمای کامل" data-en="Fit view"></button></div></div>
+<div class="bench-tray"><div class="tray-label"><label for="benchSpread" data-fa="باز کردن نمونه" data-en="Separate specimen"></label><output id="spreadValue" for="benchSpread">0%</output></div>
+<input id="benchSpread" type="range" min="0" max="100" value="0">
+<div class="spread-stops"><button data-spread="0" data-fa="یکپارچه" data-en="Assembled"></button><button data-spread="50" data-fa="زیرگروه‌ها" data-en="Subgroups"></button><button data-spread="100" data-fa="قطعه‌به‌قطعه" data-en="Individual parts"></button></div></div>
+</section>
+<aside class="bench-inspector bench-card" aria-labelledby="inspectionLabel">
+<p class="overline" id="inspectionLabel" data-fa="شناسنامهٔ نمونه" data-en="SPECIMEN RECORD"></p>
+<div id="benchDetail" aria-live="polite"></div>
+<section class="vr-class"><h2 data-fa="کلاس VR مغز" data-en="Brain VR classroom"></h2><p data-fa="با شروع کلاس، لینک دانشجو را در مرورگر Quest باز کنید. دانشجو فقط قطعه‌ای را می‌بیند که اینجا انتخاب می‌کنید." data-en="Start a class and open the student link in Quest Browser. Only the part you select here is shown to the student."></p><button id="classStart" data-fa="شروع کلاس" data-en="Start class"></button><div id="classRoom" hidden><label for="classCode" data-fa="کد اتصال اپ هدست" data-en="Headset app pairing code"></label><input id="classCode" readonly dir="ltr" aria-label="Headset pairing code"><small data-fa="این کد را داخل اپ Brain Atlas در هدست وارد کنید؛ لینک لازم نیست." data-en="Enter this code inside the Brain Atlas headset app. No link is needed."></small><label for="classLink" data-fa="لینک دانشجو" data-en="Student link"></label><div class="class-link-row"><input id="classLink" readonly dir="ltr"><a id="classQuest" class="quest-launch" role="button" aria-disabled="true" target="_blank" rel="noopener noreferrer" data-fa="باز کردن در کوئست ↗" data-en="Open on Quest ↗"></a></div><small data-fa="ادامه در صفحهٔ Meta؛ اگر درخواست شد، حساب متصل به هدست را انتخاب کنید." data-en="Continue on Meta’s page; choose the account linked to your headset if prompted."></small><button id="classCopy" data-fa="کپی لینک" data-en="Copy link"></button><button id="classBlank" data-fa="خالی‌کردن نمایش دانشجو" data-en="Blank student view"></button><button id="classStop" data-fa="پایان کلاس" data-en="End class"></button></div><p id="classStatus" role="status"></p><small data-fa="کلاس آزمایشی با اتصال اینترنت؛ لینک را فقط به دانشجویان بدهید." data-en="Prototype classroom over the internet; share the link only with students."></small></section><div class="note-area"><label for="benchNote" data-fa="توضیح من" data-en="My annotation"></label><small id="noteScope"></small><textarea id="benchNote" dir="auto" maxlength="8000" rows="4"></textarea><small id="noteStatus" role="status"></small></div>
+<details class="bench-settings"><summary data-fa="تنظیمات نمایش و منبع" data-en="Display settings & source"></summary>
+<label for="benchQuality" data-fa="کیفیت تصویر" data-en="Image quality"></label><select id="benchQuality"><option value="balanced" data-fa="سبک" data-en="Balanced"></option><option value="high" data-fa="بالا" data-en="High"></option><option value="maximum" data-fa="حداکثر" data-en="Maximum"></option></select>
+<p data-fa="رنگ‌ها راهنمای تفکیک هستند. کوچک‌ترین قطعه، همان بخشی است که در مدل مرجع مرز مستقل دارد." data-en="Colors identify parts. Dissection stops at the smallest independently segmented parcel in the reference model."></p>
+<a href="assets/ASSET-NOTES.md" target="_blank" rel="noopener" data-fa="منبع مدل و مجوز ↗" data-en="Model provenance & license ↗"></a></details>
+</aside></div></main><script type="module" src="dissection.js?v=20261122f"></script></body></html>

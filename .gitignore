@@ -1,0 +1,47 @@
+# Credentials, local configuration and signing material
+**/.private/
+**/.env
+**/.env.*
+!**/.env.example
+**/*.jks
+**/*.keystore
+**/*.p12
+**/*.pfx
+**/local.properties
+**/.wrangler/
+**/.openai/
+# Generated Unity and Android data
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Oo]bj/
+**/[Ll]ogs/
+**/[Bb]uild/
+**/[Bb]uilds/
+**/UserSettings/
+**/.utmp/
+**/.gradle/
+**/node_modules/
+**/__pycache__/
+**/*.pyc
+**/Tools/
+unity/Setup/
+unity/Reports/
+web/quest-app/releases/
+# Distributions belong in GitHub Releases
+*.apk
+*.aab
+*.idsig
+*.zip
+*.dmg
+*.pkg
+*.app/
+.DS_Store
+.release/
+
+# Local test and packaging reports
+web/*validation.json
+web/*-validation.json
+web/*-status.json
+web/cloudflare-*.json
+
+/human-atlas-cloudflare-pages.json

@@ -1,0 +1,19 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import * as THREE from '../dist/vendor/three.module.js';
+const root=path.resolve(import.meta.dirname,'../dist/assets/body');
+const definitions={skeletal:['اسکلت و غضروف‌ها','Skeleton & cartilage','#ded4ba',true],joints:['مفاصل و رباط‌ها','Joints & ligaments','#d4c9b1',false],muscular:['عضلات و فاسیا','Muscles & fascia','#a75049',true],cardiovascular:['قلب و عروق','Heart & vessels','#a75149',false],lymphatic:['دستگاه لنفی','Lymphatic system','#a7ad7e',false],nervous:['دستگاه عصبی','Nervous system','#d7c4a6',false],visceral:['احشا و اندام‌ها','Viscera & organs','#ac7970',true]};
+const nodes=[],systems=[],bounds=new THREE.Box3();
+function region(label,c){const n=label.toLowerCase();if(/brachi|ulnar|radial|carpal|hand|finger of hand|humer|scapul|clavic|deltoid|shoulder|elbow|wrist|\baxill/.test(n))return 'upper';if(/femor|tibial|fibular|patell|foot|toe|finger of foot|metatars|tarsal|calcane|poplite|sural|saphen|soleus|gastrocnem|leg|knee|ankle/.test(n))return 'lower';if(Math.abs(c.x)>.22&&c.y>.55&&c.y<1.48)return 'upper';if(c.y>1.42)return 'head';if(c.y>1.08)return 'thorax';if(c.y>.88)return 'abdomen';if(c.y>.64)return 'pelvis';return 'lower';}
+for(const [id,[fa,en,color,def]]of Object.entries(definitions)){
+ const file=id+'.glb',b=fs.readFileSync(path.join(root,file));if(b.readUInt32LE(0)!==0x46546c67||b.readUInt32LE(8)!==b.length)throw Error('Incomplete GLB '+file);
+ const j=JSON.parse(b.subarray(20,20+b.readUInt32LE(12)).toString());const worlds=new Map();
+ function walk(index,parent){const n=j.nodes[index];const local=new THREE.Matrix4();if(n.matrix)local.fromArray(n.matrix);else local.compose(new THREE.Vector3(...(n.translation||[0,0,0])),new THREE.Quaternion(...(n.rotation||[0,0,0,1])),new THREE.Vector3(...(n.scale||[1,1,1])));const world=parent.clone().multiply(local);worlds.set(index,world);for(const child of n.children||[])walk(child,world);}
+ for(const i of j.scenes[j.scene||0].nodes)walk(i,new THREE.Matrix4());let count=0;
+ for(let i=0;i<j.nodes.length;i++){const n=j.nodes[i];if(n.mesh==null)continue;const name=n.extras?.za_name||n.name;if(!name)throw Error('Missing name '+file+':'+i);const box=new THREE.Box3();for(const p of j.meshes[n.mesh].primitives){const a=j.accessors[p.attributes.POSITION];box.union(new THREE.Box3(new THREE.Vector3(...a.min),new THREE.Vector3(...a.max)).applyMatrix4(worlds.get(i)));}bounds.union(box);const c=box.getCenter(new THREE.Vector3());const label=name.replace(/\.[lr]$/,'').trim();const side=/\.l$/.test(name)?'left':/\.r$/.test(name)?'right':'median';nodes.push({id:id+':'+i,name,label,system:id,side,region:region(label,c),source:'Z-Anatomy / BodyParts3D',center:c.toArray(),bounds:{min:box.min.toArray(),max:box.max.toArray()}});count++;}
+ systems.push({id,fa,en,color,file,count,default:def});
+}
+const out={version:1,source:'https://github.com/nqwrc/3d-anatomy',units:'metres',orientation:{up:'+Y',anterior:'+Z',anatomicalLeft:'+X'},bounds:{min:bounds.min.toArray(),max:bounds.max.toArray()},coverageFa:'۲۸۲۷ قطعه از نمونهٔ مرجع مرد بالغ؛ شامل ساختارهای تولیدمثلی مردانه. پوست خارجی، آناتومی زنانه، بافت‌شناسی و همهٔ ریزساختارها در این مدل نیست. عمق تفکیک ساختارها بین دستگاه‌ها متفاوت است.',coverageEn:'2,827 structures from an adult male reference, including male reproductive anatomy. External skin, female anatomy, histology and every microstructure are not included. Segmentation depth varies by system.',systems,nodes};
+fs.writeFileSync(path.join(root,'manifest.json'),JSON.stringify(out));
+fs.writeFileSync(path.join(root,'source-systems.json'),JSON.stringify(Object.fromEntries(systems.map(s=>[s.id,nodes.filter(n=>n.system===s.id).map(n=>n.name)]))));
+console.log(JSON.stringify({count:nodes.length,systems:systems.map(s=>[s.id,s.count]),bounds:out.bounds}));

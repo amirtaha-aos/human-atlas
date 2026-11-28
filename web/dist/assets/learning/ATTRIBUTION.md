@@ -1,0 +1,1 @@
+These lossless subsets retain Z-Anatomy / BodyParts3D geometry from the body atlas. See ../body/ATTRIBUTION.md and ../body/LICENSE-source.txt for full source and license details. Educational paths and animations are original, qualitative additions; they are not measured physiology.

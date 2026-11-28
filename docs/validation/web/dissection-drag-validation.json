@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "publicBrowserDrag": true,
+  "anatomicalSnap": true,
+  "multiPrimitiveMovement": true,
+  "cancelRestoresOffset": true,
+  "bilingualFloatingDescription": true,
+  "drawingBufferBeforeAndAfterZoom": [
+    1974,
+    1290
+  ],
+  "screenshot": "dissection-drag-preview.jpg"
+}

@@ -1,0 +1,17 @@
+* text=auto
+*.cs text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.py text eol=lf
+*.mjs text eol=lf
+*.cjs text eol=lf
+*.command text eol=lf
+*.fbx -text
+*.glb -text
+*.wasm -text
+*.dll -text
+*.ttf -text
+*.png -text
+*.jpg -text
+*.jar -text
