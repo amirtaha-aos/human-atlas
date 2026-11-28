@@ -4,7 +4,7 @@ An educational 3D anatomy atlas for the web, macOS and Meta Quest. Explore the b
 
 **[فارسی](README.fa.md) · [Downloads](https://github.com/amirtaha-aos/human-atlas/releases) · [Live web atlas](https://human-atlas-amir.pages.dev/) · [Build guide](docs/BUILDING.md)**
 
-This private repository contains the complete active web atlas, the English Unity brain application for Mac and Quest, and the earlier WebXR Android shell for reference. The native Unity applications focus on the **brain**; the full-body atlas and physiology/disease learning lab are in the **web application**.
+This public repository contains the complete active web atlas, the English Unity brain application for Mac and Quest, and the earlier WebXR Android shell for reference. The native Unity applications focus on the **brain**; the full-body atlas and physiology/disease learning lab are in the **web application**.
 
 ![Web dissection bench with colored temporal-lobe subgroups](docs/images/dissection-preview.jpg)
 
@@ -136,7 +136,7 @@ This is an educational reference with source-dependent segmentation. Body organs
 
 The atlas has no diagnostic, treatment-planning or surgical validation. Physiological/disease animations illustrate mechanisms; they are not patient-specific or quantitative biological simulations.
 
-Model, font and software licenses are **separate**. Brain geometry is primarily CC BY-SA 4.0, the combined body package includes noncommercial licenses, and the HRA eye reference is CC BY 4.0. Original application code has no additional public reuse license in this private repository. Read [LICENSE.md](LICENSE.md) and [third-party attribution](docs/THIRD_PARTY.md) before redistributing assets or using the combined dataset commercially.
+Model, font and software licenses are **separate**. Brain geometry is primarily CC BY-SA 4.0, the combined body package includes noncommercial licenses, and the HRA eye reference is CC BY 4.0. Original application code has no additional public reuse license in this repository. Read [LICENSE.md](LICENSE.md) and [third-party attribution](docs/THIRD_PARTY.md) before redistributing assets or using the combined dataset commercially.
 
 ## Releases and deployment
 
@@ -144,4 +144,4 @@ Release assets contain signed/native installable files and the static Cloudflare
 
 The live website remains hosted on Cloudflare Pages at [human-atlas-amir.pages.dev](https://human-atlas-amir.pages.dev/). Publishing this repository does not change that deployment. The project supports Direct Upload of `web/dist`; the packaged web ZIP is also included in Releases.
 
-[Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Release notes](CHANGELOG.md)
+[Update and release process](docs/RELEASING.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Release notes](CHANGELOG.md)

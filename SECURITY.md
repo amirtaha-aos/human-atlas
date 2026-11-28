@@ -8,4 +8,4 @@ Classroom routing uses a public prototype broker and shared session code. Keep l
 
 Do not attach secrets, patient information, user notes, raw environment dumps or private device details to bug reports. If a credential is accidentally committed, remove its exposure and revoke/rotate it through the relevant service; changing the visible file alone does not revoke a credential.
 
-For this private repository, report issues directly to the owner through the normal private collaboration channel. No public security-report mailbox is configured.
+Report sensitive issues directly to the owner through an existing private channel; do not post credentials or exploitable details in public issues. No dedicated security-report mailbox is configured.

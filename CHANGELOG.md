@@ -1,5 +1,11 @@
 # Changelog
 
+## Repository publication — 2026-11-28
+
+- Made the existing repository and release downloads publicly accessible at the owner's request.
+- Recorded ongoing source synchronization and versioned Mac/Quest release instructions.
+- Updated documentation to reflect public visibility without changing component licenses or application binaries.
+
 ## 1.1.0 — repository snapshot, 2026-11-28
 
 - Collected the complete active web atlas and native Unity Mac/Quest brain application in one private repository.

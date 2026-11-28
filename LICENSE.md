@@ -1,6 +1,6 @@
 # Licensing scope
 
-This is a private application source repository. No additional open-source or public reuse license is granted here for original application code; rights remain with the respective rights holders.
+This application source repository is publicly visible. No additional open-source or public reuse license is granted here for original application code; rights remain with the respective rights holders.
 
 Third-party anatomy, fonts, libraries and Unity components retain their own licenses. In particular:
 
@@ -10,4 +10,4 @@ Third-party anatomy, fonts, libraries and Unity components retain their own lice
 - Fonts: their SIL Open Font License notices.
 - Vendored software and restored dependencies: their respective MIT, Apache, Bouncy Castle or Unity terms.
 
-Read [docs/THIRD_PARTY.md](docs/THIRD_PARTY.md) and the original asset-adjacent notices for the exact component terms. This file does not supersede those notices or grant rights over third-party content. A private repository setting does not remove those obligations.
+Read [docs/THIRD_PARTY.md](docs/THIRD_PARTY.md) and the original asset-adjacent notices for the exact component terms. This file does not supersede those notices or grant rights over third-party content. Repository visibility does not remove those obligations or change the component licenses.

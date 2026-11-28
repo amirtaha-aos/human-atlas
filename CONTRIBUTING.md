@@ -1,6 +1,6 @@
 # Contributing
 
-This repository is currently private and maintained by its owner. Keep source edits focused and preserve the existing anatomical reference IDs, source notices and Unity `.meta` GUIDs.
+This repository is public and maintained by its owner. Keep source edits focused and preserve the existing anatomical reference IDs, source notices and Unity `.meta` GUIDs.
 
 1. Create a branch for the change.
 2. Edit the appropriate application under `web/` or `unity/`.

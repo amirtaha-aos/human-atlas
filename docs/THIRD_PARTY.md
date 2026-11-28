@@ -1,6 +1,6 @@
 # Attribution and third-party licensing
 
-Licenses apply per component. This private source repository does not replace, relax or unify them. Original notices are retained alongside each dataset/library.
+Licenses apply per component. This source repository does not replace, relax or unify them. Original notices are retained alongside each dataset/library.
 
 | Component | Source / authors | License and retained notice |
 | --- | --- | --- |
@@ -26,4 +26,4 @@ The eye optimization repacks vertex colors while preserving the decoded original
 
 Medical explanations and sources are listed in the web educational JSON/source files. Source references identify educational evidence; they do not establish endorsement, expert validation of the whole application, or permission to republish an external paper in full. User-supplied research PDFs are not bundled in this repository.
 
-No additional public reuse license is granted for original application code by this private publication. Contact the repository owner before reusing it beyond applicable existing rights. See the repository [LICENSE.md](../LICENSE.md).
+No additional public reuse license is granted for original application code by publishing this repository. Contact the repository owner before reusing it beyond applicable existing rights. See the repository [LICENSE.md](../LICENSE.md).
